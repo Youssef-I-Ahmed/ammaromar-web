@@ -120,7 +120,7 @@
 .mx-card-lift:hover {
   transform: none;
   translate: 0 calc(-10 * var(--u));
-  box-shadow: 0 calc(24 * var(--u)) calc(48 * var(--u)) calc(-18 * var(--u)) rgba(80, 64, 40, .35);
+  box-shadow: 0 calc(24 * var(--u)) calc(48 * var(--u)) calc( 0 * var(--u)) rgba(80, 64, 40, .35);
 }
 .mx-card-lift .ao-btn::after {
   content: "→";
