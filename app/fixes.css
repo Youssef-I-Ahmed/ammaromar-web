@@ -1,0 +1,260 @@
+/* Additions on top of the original stylesheet (site.css). Keep design changes here so they're easy to review. */
+
+/* Spam honeypot field on the contact form */
+.ao-hp {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Phone / email in the contact block are now tappable, same look as before */
+.ao-ct-link {
+  color: inherit;
+  text-decoration: none;
+}
+.ao-ct-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Form status message */
+.ao-form__msg[data-state="error"] {
+  color: #a3261b;
+}
+.ao-form button[type="submit"]:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+/* Visible keyboard focus */
+.ao-site a:focus-visible,
+.ao-site button:focus-visible,
+.ao-site input:focus-visible,
+.ao-site textarea:focus-visible {
+  outline: 2px solid #252729;
+  outline-offset: 3px;
+}
+
+/* 404 page */
+.ao-404 {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  gap: 12px;
+  font-family: "Inter", sans-serif;
+  color: #252729;
+  background: #ece7df;
+}
+.ao-404__code {
+  font-family: "Alexandria", sans-serif;
+  font-weight: 900;
+  font-size: 96px;
+  margin: 0;
+  line-height: 1;
+}
+.ao-404 h1 {
+  font-weight: 500;
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+.ao-404__link {
+  color: #f2ece0;
+  background: #252729;
+  padding: 12px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  justify-self: center;
+}
+
+/* ================= Motion layer (lib/fx/motion.js) ================= */
+
+/* Headline mask reveal */
+.mx-w {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+.mx-i {
+  display: inline-block;
+  transform-origin: 0 100%;
+  will-change: transform;
+}
+
+/* Header auto-hide */
+.ao-hd {
+  transition: background-color .3s, box-shadow .3s, backdrop-filter .3s, transform .45s cubic-bezier(.2, .8, .2, 1);
+}
+.ao-hd.mx-hd-hide {
+  transform: translateY(-105%);
+}
+
+/* Progress line */
+.mx-progress {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2px;
+  background: #b09b78;
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  z-index: 1001;
+  pointer-events: none;
+}
+
+/* Card tilt */
+.ao-carousel__track,
+.ao-cos {
+  perspective: 900px;
+}
+.mx-tilt {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+.mx-tilt::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--mx-gx, 50%) var(--mx-gy, 50%), rgba(255, 255, 255, .35), transparent 55%);
+  opacity: 0;
+  transition: opacity .3s;
+}
+.mx-tilt:hover::after {
+  opacity: 1;
+}
+
+/* Custom cursor (desktop) */
+.mx-cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 12px;
+  height: 12px;
+  margin: -6px 0 0 -6px;
+  border-radius: 50%;
+  background: #b09b78;
+  pointer-events: none;
+  z-index: 3000;
+  opacity: 0;
+  transition: opacity .25s, width .3s cubic-bezier(.2, .8, .2, 1), height .3s cubic-bezier(.2, .8, .2, 1), margin .3s cubic-bezier(.2, .8, .2, 1), background-color .3s;
+  mix-blend-mode: multiply;
+}
+.mx-cursor.is-on {
+  opacity: .9;
+}
+.mx-cursor.is-link {
+  width: 44px;
+  height: 44px;
+  margin: -22px 0 0 -22px;
+  background: rgba(176, 155, 120, .35);
+}
+.mx-cursor.is-down {
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+}
+
+/* Page curtain */
+.mx-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 4000;
+  background: #252729;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.mx-curtain img {
+  width: 84px;
+  filter: invert(92%) sepia(10%) saturate(300%) hue-rotate(350deg);
+}
+
+.mx-w--line {
+  display: block;
+}
+
+/* ================= Language switch + Arabic ================= */
+
+/* Arabic glyphs: Inter / Poppins / Alexandria have no Arabic, so Arabic characters fall back
+   to Alexandria Arabic automatically (unicode-range: only downloaded on Arabic pages). */
+@font-face { font-family: "Inter"; src: url("/fonts/alexandria-arabic.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC; }
+@font-face { font-family: "Poppins"; src: url("/fonts/alexandria-arabic.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC; }
+@font-face { font-family: "Alexandria"; src: url("/fonts/alexandria-arabic.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC; }
+
+.mx-lang {
+  position: absolute;
+  top: 50%;
+  right: calc(30 * var(--u));
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: rgba(37, 39, 41, .06);
+  color: #252729;
+  font: 500 14px/1 "Inter", sans-serif;
+  text-decoration: none;
+  transition: background-color .25s, color .25s;
+}
+.mx-lang:hover {
+  background: #252729;
+  color: #f2ece0;
+}
+.ao-hd__in {
+  position: relative;
+}
+@media (max-width: 767px) {
+  .mx-lang {
+    right: auto;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 32px;
+    font-size: 13px;
+  }
+}
+
+/* Arabic pages: the layout grid stays exactly as designed (left-to-right positions);
+   only the text itself runs right-to-left. */
+html[dir="rtl"] body {
+  direction: ltr;
+}
+html[dir="rtl"] .ao-site :is(.ao-t, p, h1, h2, h3, h4, label, input, textarea, .ao-btn, .ofs__card, .aod__head, .aod__item, .ao-mbook, .ao-ft__left, .ao-ft__col, .ao-form__msg, .aos-next) {
+  direction: rtl;
+}
+html[dir="rtl"] .ao-hd__nav,
+html[dir="rtl"] .ao-menu {
+  direction: rtl;
+}
+/* letter-spacing breaks Arabic letter joining */
+html[dir="rtl"] .ao-site,
+html[dir="rtl"] .ao-site * {
+  letter-spacing: 0 !important;
+}
+.ao-404__ar {
+  margin: 0 0 12px;
+}
+/* Chrome otherwise justifies Arabic by opening gaps inside words */
+html[dir="rtl"] .ao-site * {
+  text-justify: inter-word;
+}
+/* phone / email / address stay left-to-right on Arabic pages */
+html[dir="rtl"] .ao-site .ao-t:has(> .ao-ct-link),
+html[dir="rtl"] .ao-site .ao-t:has(> span > .ao-ct-link) {
+  direction: ltr;
+}
+/* address follows its own language (Arabic or Latin) */
+.mx-bidi {
+  unicode-bidi: plaintext;
+  display: block;
+}
