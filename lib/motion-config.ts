@@ -14,12 +14,27 @@ export const MOTION = {
   headerAutoHide: true,
   /** Thin reading-progress line at the top. */
   progressBar: true,
-  /** Buttons lean toward the mouse (desktop only). */
-  magneticButtons: true,
-  /** Company cards tilt in 3D under the mouse (desktop only). */
-  cardTilt: true,
-  /** Small custom cursor (desktop only). */
-  cursor: true,
+  /** Long paragraphs fill in word by word while scrolling (Story / About). Off: felt like too much. */
+  inkReveal: false,
+  /** Buttons lean toward the mouse (desktop only). Off: felt like too much. */
+  magneticButtons: false,
+  /**
+   * Company cards on hover (desktop only):
+   * - 'lift'      : card rises with a soft long shadow, the Read More button gets a sliding arrow.
+   * - 'spotlight' : a soft warm light follows the mouse over the card and its edge lights up.
+   * - 'tilt'      : 3D tilt + glare (old one).
+   * - false       : the original design hover.
+   */
+  cardHover: 'lift' as 'lift' | 'spotlight' | 'tilt' | false,
+  /**
+   * Custom cursor (desktop only):
+   * - 'arrow' : small rounded arrow that turns toward the direction you move (Curzr-style).
+   * - 'dot'   : small dot that grows over links (old one).
+   * - false   : normal system cursor.
+   */
+  cursor: 'arrow' as 'arrow' | 'dot' | false,
+  /** "Start your journey": rotating light on the border all the time, zoom + warm fill + sparkles on hover. */
+  ctaGlow: true,
   /**
    * Page transition between pages:
    * - 'stairs'  : "double stairs" — columns close in from top and bottom alternately, then open the same way.

@@ -108,27 +108,72 @@
   pointer-events: none;
 }
 
-/* Card tilt */
-.ao-carousel__track,
-.ao-cos {
-  perspective: 900px;
+/* Company card hovers (pick one in lib/motion-config.ts → cardHover) */
+.ao-ccard[class*="mx-card-"] {
+  --mx-r: calc(37.5 * var(--u)); /* same corner radius as the card artwork */
+  border-radius: var(--mx-r);
 }
-.mx-tilt {
-  transform-style: preserve-3d;
-  will-change: transform;
+/* lift: rises with a long soft shadow, Read More gets an arrow */
+.mx-card-lift {
+  transition: transform .5s cubic-bezier(.2, .8, .2, 1), box-shadow .5s cubic-bezier(.2, .8, .2, 1) !important;
 }
-.mx-tilt::after {
+.mx-card-lift:hover {
+  transform: translateY(calc(-10 * var(--u))) !important;
+  box-shadow: 0 calc(24 * var(--u)) calc(48 * var(--u)) calc(-18 * var(--u)) rgba(80, 64, 40, .35);
+}
+.mx-card-lift .ao-btn::after {
+  content: "→";
+  display: inline-block;
+  width: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: width .35s ease, opacity .35s ease, transform .35s ease, margin .35s ease;
+}
+.mx-card-lift:hover .ao-btn::after {
+  width: 1em;
+  margin-left: .45em;
+  opacity: 1;
+  transform: none;
+}
+/* spotlight: warm light follows the mouse, the edge lights up near it */
+.mx-card-spotlight::after,
+.mx-card-tilt::after {
   content: "";
   position: absolute;
   inset: 0;
-  border-radius: inherit;
+  border-radius: var(--mx-r);
   pointer-events: none;
-  background: radial-gradient(circle at var(--mx-gx, 50%) var(--mx-gy, 50%), rgba(255, 255, 255, .35), transparent 55%);
   opacity: 0;
-  transition: opacity .3s;
+  transition: opacity .35s;
+  background: radial-gradient(calc(260 * var(--u)) circle at var(--mx-gx, 50%) var(--mx-gy, 50%), rgba(176, 155, 120, .22), transparent 70%);
 }
-.mx-tilt:hover::after {
+.mx-card-spotlight::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--mx-r);
+  padding: 1.5px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .35s;
+  background: radial-gradient(calc(180 * var(--u)) circle at var(--mx-gx, 50%) var(--mx-gy, 50%), rgba(176, 155, 120, .95), transparent 70%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: 1;
+}
+.mx-card-spotlight:hover::after,
+.mx-card-spotlight:hover::before,
+.mx-card-tilt:hover::after {
   opacity: 1;
+}
+.ao-carousel__track:has(.mx-card-tilt) {
+  perspective: 900px;
+}
+.mx-card-tilt {
+  transform-style: preserve-3d;
+  will-change: transform;
 }
 
 /* Custom cursor (desktop) */
@@ -285,4 +330,148 @@ html[dir="rtl"] .ao-site .ao-t:has(> span > .ao-ct-link) {
   margin: -32px 0 0 -42px;
   opacity: 0;
   filter: invert(92%) sepia(10%) saturate(300%) hue-rotate(350deg);
+}
+
+/* Arrow cursor (Curzr-style) */
+html.mx-no-cursor,
+html.mx-no-cursor * {
+  cursor: none !important;
+}
+html.mx-no-cursor input,
+html.mx-no-cursor textarea,
+html.mx-no-cursor select {
+  cursor: text !important;
+}
+.mx-arrow {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 26px;
+  height: 26px;
+  margin: -6px 0 0 -20px; /* the arrow tip sits on the mouse point */
+  pointer-events: none;
+  z-index: 3000;
+  opacity: 0;
+  transform-origin: 20px 6px;
+  transition: opacity .2s;
+}
+.mx-arrow svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transition: transform .3s cubic-bezier(.2, .8, .2, 1);
+  transform-origin: 20px 6px;
+}
+.mx-arrow path {
+  fill: #f2ece0;
+  stroke: #252729;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  transition: fill .25s;
+}
+.mx-arrow.is-on {
+  opacity: 1;
+}
+.mx-arrow.is-link path {
+  fill: #b09b78;
+}
+.mx-arrow.is-link svg {
+  transform: scale(1.25);
+}
+.mx-arrow.is-down svg {
+  transform: scale(.85);
+}
+.mx-arrow.is-field {
+  opacity: 0;
+}
+
+/* "Start your journey" button (idea from Uiverse.io, MIT, re-coloured for this site) */
+@property --mx-a {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+.ao-btn.mx-cta {
+  background: transparent !important;
+  isolation: isolate;
+  gap: .45em;
+  overflow: visible;
+  transition: transform .35s cubic-bezier(.2, .8, .2, 1);
+}
+.mx-cta__ring,
+.mx-cta__fill {
+  position: absolute;
+  border-radius: inherit;
+  pointer-events: none;
+}
+/* always on: a soft light travels around the border */
+.mx-cta__ring {
+  inset: -2px;
+  z-index: -2;
+  background: conic-gradient(from var(--mx-a), transparent 0 62%, rgba(233, 217, 184, .25) 72%, #e9d9b8 82%, rgba(176, 155, 120, .9) 88%, transparent 96%);
+  animation: mx-spin 3.2s linear infinite;
+  transition: box-shadow .35s ease;
+}
+.mx-cta__fill {
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(at 50% 120%, rgba(176, 155, 120, 0) 0, transparent 60%),
+    #252729;
+  box-shadow: inset 0 .5px rgba(255, 255, 255, .35), inset 0 -1px 2px rgba(0, 0, 0, .6), 0 6px 14px -6px rgba(0, 0, 0, .45);
+  transition: background .45s ease;
+}
+.mx-cta__fill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity .45s ease;
+  background:
+    radial-gradient(at 50% 95%, #d9c7a3 0, transparent 55%),
+    radial-gradient(at 100% 100%, #b09b78 0, transparent 55%),
+    radial-gradient(at 0% 100%, #9c8664 0, transparent 55%),
+    #3a3529;
+}
+.mx-cta__spark {
+  width: 1.05em;
+  height: 1.05em;
+  flex: none;
+}
+.mx-cta__spark path {
+  fill: #e9d9b8;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+.mx-cta__label {
+  position: relative;
+}
+.ao-btn.mx-cta:is(:hover, :focus-visible) {
+  transform: scale(1.06);
+}
+.ao-btn.mx-cta:active {
+  transform: scale(1.01);
+}
+.mx-cta:is(:hover, :focus-visible) .mx-cta__fill::after {
+  opacity: 1;
+}
+.mx-cta:is(:hover, :focus-visible) .mx-cta__ring {
+  box-shadow: 0 0 0 5px rgba(176, 155, 120, .35);
+  animation-duration: 1.6s;
+}
+.mx-cta:is(:hover, :focus-visible) .mx-cta__spark path {
+  animation: mx-twinkle 1.5s linear .2s infinite;
+}
+.mx-cta:is(:hover, :focus-visible) .mx-cta__spark path:nth-child(2) { animation-delay: .7s; }
+.mx-cta:is(:hover, :focus-visible) .mx-cta__spark path:nth-child(3) { animation-delay: 1.2s; }
+@keyframes mx-spin {
+  to { --mx-a: 360deg; }
+}
+@keyframes mx-twinkle {
+  0%, 34%, 100% { transform: scale(1); }
+  17% { transform: scale(1.3); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx-cta__ring { animation: none; }
 }
