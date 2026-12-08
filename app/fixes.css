@@ -401,6 +401,11 @@ html.mx-no-cursor select {
   overflow: visible;
   transition: transform .35s cubic-bezier(.2, .8, .2, 1);
 }
+/* Buttons that sit in normal flow (site.css sets them to position: static) must still be the
+   containing block for the ring/fill layers below, or those layers stretch over the whole section. */
+:is(.ao-hd__act, .aod-end, .ofs__end) .ao-btn.mx-cta {
+  position: relative;
+}
 .mx-cta__ring,
 .mx-cta__fill {
   position: absolute;
