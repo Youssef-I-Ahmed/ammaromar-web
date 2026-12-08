@@ -25,7 +25,7 @@ export const MOTION = {
    * - 'tilt'      : 3D tilt + glare (old one).
    * - false       : the original design hover.
    */
-  cardHover: 'lift' as 'lift' | 'spotlight' | 'tilt' | false,
+  cardHover: 'spotlight' as 'lift' | 'spotlight' | 'tilt' | false,
   /**
    * Custom cursor (desktop only):
    * - 'arrow' : small rounded arrow that turns toward the direction you move (Curzr-style).
@@ -35,6 +35,13 @@ export const MOTION = {
   cursor: 'arrow' as 'arrow' | 'dot' | false,
   /** "Start your journey": rotating light on the border all the time, zoom + warm fill + sparkles on hover. */
   ctaGlow: true,
+  /**
+   * Section to section on the Home page: the About section lifts up and fades while the companies
+   * section rises into place and owns the screen (it pins right under the header, no empty space above).
+   */
+  sectionTransitions: true,
+  /** Read More buttons: a lighter hover from the same family (zoom + warm gold fill), no always-on light. */
+  readMoreHover: true,
   /**
    * Page transition between pages:
    * - 'stairs'  : "double stairs" — columns close in from top and bottom alternately, then open the same way.

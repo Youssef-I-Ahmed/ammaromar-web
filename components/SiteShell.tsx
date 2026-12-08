@@ -44,7 +44,7 @@ export default function SiteShell({
       else window.scrollTo(0, 0);
     }
     const entering = !firstPage;
-    const cleanups = [mountSite(root, { typewriter: !MOTION.textReveal }), mountScroll(root, { ink: MOTION.inkReveal })];
+    const cleanups = [mountSite(root, { typewriter: !MOTION.textReveal }), mountScroll(root, { ink: MOTION.inkReveal, hsAlign: MOTION.sectionTransitions ? 'top' : 'center' })];
     if (root.classList.contains('aoc-page')) cleanups.push(mountDial(root));
     cleanups.push(mountMotion(root, MOTION, { entering }));
     // Fade the page in on client-side navigation (not on the first load, so it never delays the first paint).

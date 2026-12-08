@@ -475,3 +475,37 @@ html.mx-no-cursor select {
 @media (prefers-reduced-motion: reduce) {
   .mx-cta__ring { animation: none; }
 }
+
+/* Read More: lighter hover from the same family as Start Your Journey */
+.ao-btn.mx-rm {
+  isolation: isolate;
+  overflow: hidden;
+  transition: transform .35s cubic-bezier(.2, .8, .2, 1), box-shadow .35s ease, color .35s ease;
+}
+.ao-btn.mx-rm::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity .4s ease;
+  background:
+    radial-gradient(at 50% 110%, #d9c7a3 0, transparent 60%),
+    radial-gradient(at 100% 100%, #b09b78 0, transparent 55%),
+    #3a3529;
+}
+.ao-btn.mx-rm:is(:hover, :focus-visible) {
+  transform: scale(1.04);
+  box-shadow: 0 0 0 4px rgba(176, 155, 120, .28);
+}
+.ao-btn.mx-rm:is(:hover, :focus-visible)::before {
+  opacity: 1;
+}
+
+/* Headings stay on the lines they were designed with on laptop/desktop */
+@media (min-width: 768px) {
+  .ao-site .ao-t[data-tw] {
+    white-space: pre !important;
+  }
+}
