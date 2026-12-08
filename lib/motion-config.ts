@@ -20,12 +20,13 @@ export const MOTION = {
   magneticButtons: false,
   /**
    * Company cards on hover (desktop only):
-   * - 'lift'      : card rises with a soft long shadow, the Read More button gets a sliding arrow.
+   * - 'lift'      : card rises with a soft long shadow, the Read More button gets a sliding arrow,
+   *                 and a thin gold light runs along the card's edge following the mouse.
    * - 'spotlight' : a soft warm light follows the mouse over the card and its edge lights up.
    * - 'tilt'      : 3D tilt + glare (old one).
    * - false       : the original design hover.
    */
-  cardHover: 'spotlight' as 'lift' | 'spotlight' | 'tilt' | false,
+  cardHover: 'lift' as 'lift' | 'spotlight' | 'tilt' | false,
   /**
    * Custom cursor (desktop only):
    * - 'arrow' : small rounded arrow that turns toward the direction you move (Curzr-style).
@@ -33,6 +34,13 @@ export const MOTION = {
    * - false   : normal system cursor.
    */
   cursor: 'arrow' as 'arrow' | 'dot' | false,
+  /**
+   * Home companies section (desktop): 'deck' = the 9 cards wait as a pile and deal out into a grid while you scroll,
+   * 'scroll' = the original sideways scroll. Mobile always keeps the sideways scroll.
+   */
+  companiesLayout: 'deck' as 'deck' | 'scroll',
+  /** Loading screen on the first visit, until fonts and first-screen images are ready. */
+  preloader: true,
   /** "Start your journey": rotating light on the border all the time, zoom + warm fill + sparkles on hover. */
   ctaGlow: true,
   /**
