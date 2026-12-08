@@ -20,8 +20,13 @@ export const MOTION = {
   cardTilt: true,
   /** Small custom cursor (desktop only). */
   cursor: true,
-  /** Curtain wipe with the logo between pages. */
-  pageCurtain: true,
+  /**
+   * Page transition between pages:
+   * - 'stairs'  : "double stairs" — columns close in from top and bottom alternately, then open the same way.
+   * - 'curtain' : "curtain wipe / slide-up reveal" — one dark panel with the logo slides up off the new page.
+   * - false     : no transition.
+   */
+  pageTransition: 'stairs' as 'stairs' | 'curtain' | false,
   /** Footer brand and links reveal. */
   footerReveal: true,
 };

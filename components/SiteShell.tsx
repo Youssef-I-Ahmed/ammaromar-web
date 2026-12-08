@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, type CSSProperties, type ReactNode } from 'react';
+import { useRouter } from 'next/navigation';
 import { mountSite } from '@/lib/fx/site';
 import { mountScroll } from '@/lib/fx/scroll';
 import { mountDial } from '@/lib/fx/dial';
@@ -27,6 +28,12 @@ export default function SiteShell({
   children: ReactNode;
 }) {
   const ref = useRef<HTMLDivElement>(null);
+  const router = useRouter();
+
+  useEffect(() => {
+    // used by the page transition to navigate after its closing animation
+    (window as unknown as { __aoNavigate?: (href: string) => void }).__aoNavigate = (href) => router.push(href);
+  }, [router]);
 
   useEffect(() => {
     const root = ref.current;
@@ -42,7 +49,7 @@ export default function SiteShell({
     cleanups.push(mountMotion(root, MOTION, { entering }));
     // Fade the page in on client-side navigation (not on the first load, so it never delays the first paint).
     let t: ReturnType<typeof setTimeout> | undefined;
-    if (!MOTION.pageCurtain && !firstPage && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    if (!MOTION.pageTransition && !firstPage && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       root.classList.add('is-entering');
       t = setTimeout(() => root.classList.remove('is-entering'), 700);
     }
