@@ -629,3 +629,56 @@ html.mx-pre-out .mx-pre__c {
   .mx-pre__c img { animation: none; }
   html.mx-pre-out .mx-pre { opacity: 0; transition: opacity 0.3s; }
 }
+
+/* Geometric band (home): the pattern image is transparent between its lines, so the big logo
+   shape behind it showed through. Give the band the page colour so it reads as a solid strip. */
+.ao-canvas > .ao-band {
+  background-color: var(--page-bg, #f1ede4);
+}
+
+/* Contact: looping pattern strip (motion.js 3c) */
+.mx-loop {
+  overflow: hidden;
+  pointer-events: none;
+}
+.mx-loop__strip {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 300%;
+  display: flex;
+  flex-direction: column;
+  animation: mx-loop-up 48s linear infinite;
+  will-change: transform;
+}
+.mx-loop__strip > img {
+  display: block;
+  width: 100%;
+  height: calc(100% / 3);
+  flex: none;
+}
+.mx-loop__strip > img.is-flip {
+  transform: scaleY(-1);
+}
+@keyframes mx-loop-up {
+  to { transform: translateY(-66.6667%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx-loop__strip { animation: none; }
+}
+
+/* Every screen sees the design the way it looks on the 1280 × 814 frame it was drawn for:
+   the scale follows the width or the height, whichever runs out first, so the hero always fills
+   the first screen (and grows on big monitors instead of staying 1280px wide with empty space below).
+   Floor at 80% of the width scale so short landscape screens don't shrink too far. */
+@media (min-width: 768px) {
+  .ao-site {
+    --u: max(calc(var(--vw, 100vw) / 1280 * .8), min(calc(var(--vw, 100vw) / 1280), calc(var(--vh, 100vh) / 814)));
+  }
+}
+/* ...and the big AO mark behind the hero sits under the band (it was painted on top of it). */
+.ao-view--d .ao-canvas {
+  isolation: isolate;
+}
+.ao-view--d .ao-canvas > img[data-a="vector-abcaf9cb17.svg"] {
+  z-index: -1;
+}

@@ -39,6 +39,8 @@ export const MOTION = {
    * 'scroll' = the original sideways scroll. Mobile always keeps the sideways scroll.
    */
   companiesLayout: 'deck' as 'deck' | 'scroll',
+  /** Contact page: the geometric pattern on the left panel flows up on its own, in a seamless loop. */
+  contactPatternLoop: true,
   /** Loading screen on the first visit, until fonts and first-screen images are ready. */
   preloader: true,
   /** "Start your journey": rotating light on the border all the time, zoom + warm fill + sparkles on hover. */
