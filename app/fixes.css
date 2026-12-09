@@ -682,3 +682,20 @@ html.mx-pre-out .mx-pre__c {
 .ao-view--d .ao-canvas > img[data-a="vector-abcaf9cb17.svg"] {
   z-index: -1;
 }
+
+/* Contact (desktop): the tan panel, its colour fill and the looping pattern run all the way down
+   to the footer line, instead of stopping short of it (and the pattern no longer peeks out below). */
+[data-page="contact"] .ao-view--d img[data-a="rectangle-3841-7393825bc3.svg"] {
+  /* the SVG keeps its own aspect ratio, so draw the same rounded tan panel in CSS instead */
+  height: calc(869 * var(--u)) !important;
+  object-position: -99999px 0;
+  background: #b09b78;
+  border-radius: calc(11.34 * var(--u));
+}
+[data-page="contact"] .ao-view--d .ao-fill-l {
+  height: calc(868 * var(--u)) !important;
+}
+[data-page="contact"] .ao-view--d .mx-loop,
+[data-page="contact"] .ao-view--d img[data-a="frame-23-39dc89bc66.webp"] {
+  height: calc(854.31 * var(--u)) !important;
+}
