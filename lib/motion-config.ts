@@ -36,7 +36,7 @@ export const MOTION = {
   cursor: 'arrow' as 'arrow' | 'dot' | false,
   /**
    * Home companies section (desktop): 'deck' = the 9 cards wait as a pile and deal out into a grid while you scroll,
-   * 'scroll' = the original sideways scroll. Mobile always keeps the sideways scroll.
+   * 'scroll' = the original sideways scroll. Phones get the same deck in 2 columns.
    */
   companiesLayout: 'deck' as 'deck' | 'scroll',
   /** Contact page: the geometric pattern on the left panel flows up on its own, in a seamless loop. */
@@ -61,5 +61,20 @@ export const MOTION = {
   pageTransition: 'stairs' as 'stairs' | 'curtain' | false,
   /** Footer brand and links reveal. */
   footerReveal: true,
+  /**
+   * Footer ideas: all five are on so you can compare, switch off the ones you don't want.
+   * revealFooter: the page slides up and uncovers a footer that waits underneath (laptop/desktop only).
+   * wordmark: huge "AMMAR OMAR" across the bottom; a gold light follows the mouse over the letters.
+   * pattern: the site's geometric pattern, very faint, behind the footer.
+   * ctaBand: "Let's connect" band with the Start Your Journey button right before the footer (not on Contact).
+   * extras: social icons turn gold on hover, copyright line, Back to top button.
+   */
+  footer: {
+    revealFooter: true,
+    wordmark: true,
+    pattern: true,
+    ctaBand: true,
+    extras: true,
+  },
 };
 export type MotionConfig = typeof MOTION;

@@ -403,7 +403,7 @@ html.mx-no-cursor select {
 }
 /* Buttons that sit in normal flow (site.css sets them to position: static) must still be the
    containing block for the ring/fill layers below, or those layers stretch over the whole section. */
-:is(.ao-hd__act, .aod-end, .ofs__end) .ao-btn.mx-cta {
+:is(.ao-hd__act, .aod-end, .ofs__end, .mx-fcta) .ao-btn.mx-cta {
   position: relative;
 }
 .mx-cta__ring,
@@ -698,4 +698,206 @@ html.mx-pre-out .mx-pre__c {
 [data-page="contact"] .ao-view--d .mx-loop,
 [data-page="contact"] .ao-view--d img[data-a="frame-23-39dc89bc66.webp"] {
   height: calc(854.31 * var(--u)) !important;
+}
+
+/* ================= Footer ideas (MOTION.footer in lib/motion-config.ts) ================= */
+
+/* (4) CTA band right before the footer */
+.mx-fcta {
+  max-width: calc(1177 * var(--u));
+  margin: 0 auto;
+  padding: calc(110 * var(--u)) calc(20 * var(--u)) calc(120 * var(--u));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border-top: 1px solid rgba(0, 0, 0, .1);
+}
+.mx-fcta__kicker {
+  font-size: max(11px, calc(13 * var(--u)));
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: #b09b78;
+}
+.mx-fcta__title {
+  margin-top: calc(14 * var(--u));
+  font: 800 calc(64 * var(--u))/1.05 "Inter", sans-serif;
+  letter-spacing: -.02em;
+  text-transform: uppercase;
+  color: #000;
+}
+.mx-fcta__text {
+  margin-top: calc(18 * var(--u));
+  max-width: calc(560 * var(--u));
+  font-size: max(15px, calc(18 * var(--u)));
+  line-height: 1.5;
+  color: rgba(0, 0, 0, .6);
+}
+.mx-fcta .ao-btn {
+  position: relative;
+  margin-top: calc(40 * var(--u));
+  height: calc(56 * var(--u));
+  min-height: 46px;
+  padding: 0 calc(34 * var(--u));
+  border-radius: calc(14 * var(--u));
+  font-weight: 500;
+  font-size: max(15px, calc(18 * var(--u)));
+  text-transform: uppercase;
+}
+html[dir="rtl"] .mx-fcta__kicker,
+html[dir="rtl"] .mx-fcta__title {
+  letter-spacing: 0;
+}
+
+/* footer wrapper */
+.mx-foot {
+  position: relative;
+  background: var(--page-bg, #ece7df);
+  isolation: isolate;
+}
+.mx-foot .ao-ft {
+  background: transparent;
+}
+
+/* (3) faint geometric pattern behind the footer, fading in from the top */
+.mx-foot--pattern::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url(/assets/vector-9a9bc11331.webp) repeat 0 0 / calc(606 * var(--u)) calc(258 * var(--u));
+  opacity: .14;
+  -webkit-mask: linear-gradient(to bottom, transparent, #000 45%);
+  mask: linear-gradient(to bottom, transparent, #000 45%);
+}
+
+/* (5) small touches: gold social icons, copyright line, back to top */
+.mx-foot--extras .ao-ft__social a:hover {
+  color: #b8925a;
+}
+.mx-fbar {
+  max-width: calc(1177 * var(--u));
+  margin: 0 auto;
+  padding: calc(18 * var(--u)) 0 calc(22 * var(--u));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid rgba(0, 0, 0, .08);
+  font-size: max(12px, calc(13.5 * var(--u)));
+  color: rgba(0, 0, 0, .5);
+}
+.mx-totop {
+  display: inline-flex;
+  align-items: center;
+  gap: .5em;
+  padding: .5em .9em;
+  border: 1px solid rgba(0, 0, 0, .15);
+  border-radius: 999px;
+  background: transparent;
+  font: inherit;
+  color: rgba(0, 0, 0, .7);
+  cursor: pointer;
+  transition: color .25s, border-color .25s, background .25s;
+}
+.mx-totop svg {
+  width: 1.1em;
+  height: 1.1em;
+  transition: transform .35s cubic-bezier(.2, .8, .2, 1);
+}
+.mx-totop:is(:hover, :focus-visible) {
+  color: #fff;
+  background: #252729;
+  border-color: #252729;
+}
+.mx-totop:is(:hover, :focus-visible) svg {
+  transform: translateY(-3px);
+}
+
+/* (2) huge wordmark; a gold light follows the mouse across the letters */
+.mx-wordmark {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  white-space: nowrap;
+  direction: ltr;
+  font: 800 calc(158 * var(--u))/.82 "Alexandria", sans-serif;
+  letter-spacing: -.035em;
+  color: rgba(176, 155, 120, .2);
+  padding: calc(10 * var(--u)) 0 calc(18 * var(--u));
+  user-select: none;
+}
+.mx-wordmark::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: calc(10 * var(--u)) 0 calc(18 * var(--u));
+  color: transparent;
+  background: radial-gradient(calc(260 * var(--u)) circle at var(--wx, 50%) var(--wy, 50%), #b8925a 0%, #e2c896 30%, transparent 70%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  opacity: 0;
+  transition: opacity .4s;
+}
+.mx-wordmark.is-lit::after {
+  opacity: 1;
+}
+
+/* (1) reveal footer: the page slides up and uncovers the footer waiting underneath (laptop/desktop) */
+@media (min-width: 768px) and (min-height: 560px) {
+  .ao-site:has(.mx-foot--reveal) main,
+  .ao-site:has(.mx-foot--reveal) .mx-fcta {
+    position: relative;
+    z-index: 1;
+    background: var(--page-bg, #ece7df);
+  }
+  .ao-site:has(.mx-foot--reveal) .mx-fcta {
+    max-width: none;
+    padding-left: calc((100% - 1177 * var(--u)) / 2);
+    padding-right: calc((100% - 1177 * var(--u)) / 2);
+    border-top: 0;
+    background-image: linear-gradient(rgba(0, 0, 0, .1), rgba(0, 0, 0, .1));
+    background-size: calc(1177 * var(--u)) 1px;
+    background-position: top center;
+    background-repeat: no-repeat;
+  }
+  .ao-site:has(.mx-foot--reveal) main:not(:has(+ .mx-fcta)),
+  .ao-site:has(.mx-foot--reveal) .mx-fcta {
+    box-shadow: 0 calc(30 * var(--u)) calc(50 * var(--u)) calc(-20 * var(--u)) rgba(60, 45, 25, .22);
+    border-radius: 0 0 calc(28 * var(--u)) calc(28 * var(--u));
+  }
+  .mx-foot--reveal {
+    position: sticky;
+    bottom: 0;
+    z-index: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .mx-fcta {
+    padding: calc(40 * var(--u)) calc(20 * var(--u)) calc(64 * var(--u));
+    margin: 0 calc(19 * var(--u));
+    border-top: 0;
+  }
+  .mx-fcta__title {
+    font-size: calc(34 * var(--u));
+  }
+  .mx-fcta__text {
+    max-width: none;
+  }
+  .mx-fbar {
+    margin: 0 calc(19 * var(--u));
+    font-size: 11px;
+  }
+  .mx-wordmark,
+  .mx-wordmark::after {
+    font-size: calc(41 * var(--u));
+  }
+  .mx-foot--pattern::before {
+    background-size: calc(303 * var(--u)) calc(129 * var(--u));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx-wordmark::after { transition: none; }
 }
