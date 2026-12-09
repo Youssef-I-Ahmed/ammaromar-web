@@ -68,6 +68,7 @@ export const MOTION = {
    * pattern: the site's geometric pattern, very faint, behind the footer.
    * ctaBand: "Let's connect" band with the Start Your Journey button right before the footer (not on Contact).
    * extras: social icons turn gold on hover, copyright line, Back to top button.
+   * boldBrand: bigger left block (AO mark + larger name, tagline and icons) so it balances the link columns.
    */
   footer: {
     revealFooter: true,
@@ -75,6 +76,7 @@ export const MOTION = {
     pattern: true,
     ctaBand: true,
     extras: true,
+    boldBrand: true,
   },
 };
 export type MotionConfig = typeof MOTION;

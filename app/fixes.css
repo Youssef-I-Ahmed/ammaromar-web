@@ -901,3 +901,77 @@ html[dir="rtl"] .mx-fcta__title {
 @media (prefers-reduced-motion: reduce) {
   .mx-wordmark::after { transition: none; }
 }
+
+/* (6) bold brand block: AO mark next to a bigger name, bigger tagline and icons, so the left side
+   carries as much weight as the Companies / Support columns and the middle no longer looks empty */
+.mx-foot--bold .ao-ft__in {
+  align-items: flex-start;
+}
+.mx-foot--bold .ao-ft__brand {
+  display: flex;
+  align-items: center;
+  gap: calc(18 * var(--u));
+  font-size: calc(52 * var(--u));
+  line-height: 1.1;
+  letter-spacing: -.03em;
+}
+.mx-foot--bold .ao-ft__brand::before {
+  content: "";
+  flex: none;
+  width: calc(96 * var(--u));
+  height: calc(50 * var(--u));
+  background: #b09b78;
+  -webkit-mask: url(/assets/logo-mark.svg) no-repeat center / contain;
+  mask: url(/assets/logo-mark.svg) no-repeat center / contain;
+}
+.mx-foot--bold .ao-ft__tag {
+  margin-top: calc(18 * var(--u));
+  font-size: calc(21 * var(--u));
+  letter-spacing: .04em;
+}
+html[dir="rtl"] .mx-foot--bold .ao-ft__tag {
+  letter-spacing: 0;
+}
+.mx-foot--bold .ao-ft__social {
+  margin-top: calc(44 * var(--u));
+  gap: calc(16 * var(--u));
+}
+.mx-foot--bold .ao-ft__social a {
+  width: calc(50 * var(--u));
+  height: calc(50 * var(--u));
+  padding: calc(12 * var(--u));
+  border: 1px solid rgba(0, 0, 0, .14);
+  border-radius: 50%;
+}
+.mx-foot--bold.mx-foot--extras .ao-ft__social a:hover {
+  border-color: #b8925a;
+}
+@media (max-width: 767px) {
+  .mx-foot--bold .ao-ft__left {
+    width: calc(130 * var(--u));
+  }
+  .mx-foot--bold .ao-ft__brand {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: calc(8 * var(--u));
+    font-size: calc(17 * var(--u));
+  }
+  .mx-foot--bold .ao-ft__brand::before {
+    width: calc(40 * var(--u));
+    height: calc(21 * var(--u));
+  }
+  .mx-foot--bold .ao-ft__tag {
+    font-size: max(10px, calc(9.5 * var(--u)));
+    margin-top: calc(6 * var(--u));
+    letter-spacing: 0;
+  }
+  .mx-foot--bold .ao-ft__social {
+    margin-top: calc(14 * var(--u));
+    gap: calc(8 * var(--u));
+  }
+  .mx-foot--bold .ao-ft__social a {
+    width: calc(26 * var(--u));
+    height: calc(26 * var(--u));
+    padding: calc(6 * var(--u));
+  }
+}

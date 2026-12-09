@@ -33,7 +33,7 @@ export default function SiteFooter({ lang, page }: { lang: Lang; page: PageKey }
   const f = MOTION.footer;
   const t = T[lang];
   const year = new Date().getFullYear();
-  const cls = ['mx-foot', f.revealFooter && 'mx-foot--reveal', f.pattern && 'mx-foot--pattern', f.extras && 'mx-foot--extras']
+  const cls = ['mx-foot', f.revealFooter && 'mx-foot--reveal', f.pattern && 'mx-foot--pattern', f.extras && 'mx-foot--extras', f.boldBrand && 'mx-foot--bold']
     .filter(Boolean)
     .join(' ');
   return (
