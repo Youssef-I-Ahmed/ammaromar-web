@@ -447,7 +447,7 @@
   border-top: 1px solid rgba(0, 0, 0, .1);
   padding: calc(55 * var(--u)) 0 calc(30 * var(--u));
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   gap: calc(40 * var(--u));
 }
 .ao-ft__brand {
