@@ -844,8 +844,8 @@ html[dir="rtl"] .mx-fcta__title {
   opacity: 1;
 }
 
-/* (1) reveal footer: the page slides up and uncovers the footer waiting underneath (laptop/desktop) */
-@media (min-width: 768px) and (min-height: 560px) {
+/* (1) reveal footer: the page slides up and uncovers the footer waiting underneath (laptop and phone) */
+@media (min-height: 560px) {
   .ao-site:has(.mx-foot--reveal) main,
   .ao-site:has(.mx-foot--reveal) .mx-fcta {
     position: relative;
@@ -871,6 +871,14 @@ html[dir="rtl"] .mx-fcta__title {
     position: sticky;
     bottom: 0;
     z-index: 0;
+  }
+}
+@media (max-width: 767px) and (min-height: 560px) {
+  /* phone: the CTA band spans the full width so the footer can't peek out at its sides */
+  .ao-site:has(.mx-foot--reveal) .mx-fcta {
+    margin: 0;
+    padding: calc(40 * var(--u)) calc(39 * var(--u)) calc(64 * var(--u));
+    background-image: none;
   }
 }
 
@@ -974,4 +982,13 @@ html[dir="rtl"] .mx-foot--bold .ao-ft__tag {
     height: calc(26 * var(--u));
     padding: calc(6 * var(--u));
   }
+}
+
+/* Offerings: no "Start your journey" button under the offerings deck (the footer CTA band has one),
+   and the books section ends right under the two book cards instead of leaving a big empty band. */
+.ofs__end {
+  display: none;
+}
+.ofs-books .ao-canvas {
+  height: calc(4850 * var(--u)) !important;
 }
