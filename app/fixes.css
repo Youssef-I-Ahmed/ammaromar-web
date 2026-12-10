@@ -1077,3 +1077,76 @@ html[dir="rtl"] .mx-foot--bold .ao-ft__tag {
   .mx-toast__icon i { animation-duration: 2s; }
 }
 form .is-sending { opacity: 0.7; cursor: progress; }
+
+/* ---------- Preloader: split reveal (MOTION.preloader = 'split') ---------- */
+.mx-pre--split {
+  --lw: 132px;          /* logo width */
+  --k: 0.356;           /* cut slope (dx/dy), parallel to the triangle's right leg */
+  display: block;
+}
+@media (max-width: 767px) {
+  .mx-pre--split { --lw: 104px; }
+}
+.mx-ps__half {
+  position: absolute;
+  inset: 0;
+  background: #252729;
+  transition: transform 1s cubic-bezier(0.76, 0, 0.24, 1) 0.45s;
+  will-change: transform;
+}
+.mx-ps__half--a {
+  clip-path: polygon(0 0, calc(50% - var(--k) * 50vh + 0.5px) 0, calc(50% + var(--k) * 50vh + 0.5px) 100%, 0 100%);
+}
+.mx-ps__half--b {
+  clip-path: polygon(calc(50% - var(--k) * 50vh) 0, 100% 0, 100% 100%, calc(50% + var(--k) * 50vh) 100%);
+}
+html.mx-pre-out .mx-ps__half--a { transform: translateX(-105%); }
+html.mx-pre-out .mx-ps__half--b { transform: translateX(105%); }
+.mx-ps__logo {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--lw);
+  transform: translate(-50%, -50%);
+}
+.mx-ps__logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: brightness(0) invert(1);
+  opacity: 0.14;
+}
+.mx-ps__logo .mx-ps__fill {
+  position: absolute;
+  inset: 0;
+  opacity: 1;
+  filter: brightness(0) invert(78%) sepia(28%) saturate(420%) hue-rotate(358deg) brightness(98%);
+  clip-path: inset(calc((1 - var(--mx-pre, 0)) * 100%) 0 0 0);
+}
+/* once full, the logo settles to cream just before it splits */
+html.mx-pre-out .mx-ps__logo .mx-ps__fill {
+  filter: brightness(0) invert(94%) sepia(8%) saturate(250%) hue-rotate(350deg);
+  transition: filter 0.3s ease;
+}
+.mx-ps__cut {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1.5px;
+  height: calc(100vh / cos(19.6deg) + 4px);
+  margin-left: -0.75px;
+  background: linear-gradient(#c5a67900, #d9c08f 20%, #f1e3c4 50%, #d9c08f 80%, #c5a67900);
+  transform: translateY(-50%) rotate(-19.6deg) scaleY(0);
+  transform-origin: center;
+  opacity: 1;
+  transition: transform 0.45s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.35s ease 0.55s;
+  box-shadow: 0 0 12px rgba(233, 210, 160, 0.55);
+}
+html.mx-pre-out .mx-ps__cut {
+  transform: translateY(-50%) rotate(-19.6deg) scaleY(1);
+  opacity: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx-ps__half, .mx-ps__cut { transition: none; }
+  html.mx-pre-out .mx-ps__half--a, html.mx-pre-out .mx-ps__half--b { transform: none; }
+}

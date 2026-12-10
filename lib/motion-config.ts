@@ -42,7 +42,8 @@ export const MOTION = {
   /** Contact page: the geometric pattern on the left panel flows up on its own, in a seamless loop. */
   contactPatternLoop: true,
   /** Loading screen on the first visit, until fonts and first-screen images are ready. */
-  preloader: true,
+  /** 'split' = logo panel that splits diagonally (Yousef's sketch); 'stairs' = old counter + dark columns; false = off */
+  preloader: 'split' as 'split' | 'stairs' | false,
   /** "Start your journey": rotating light on the border all the time, zoom + warm fill + sparkles on hover. */
   ctaGlow: true,
   /**

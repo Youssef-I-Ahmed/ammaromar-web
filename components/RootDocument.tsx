@@ -29,7 +29,7 @@ export default function RootDocument({ lang, children }: { lang: Lang; children:
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personLd) }} />
       </head>
       <body style={{ margin: 0, background: '#ece7df' }}>
-        {MOTION.preloader && <Preloader />}
+        {MOTION.preloader && <Preloader variant={MOTION.preloader} />}
         <SmoothScroll />
         {children}
       </body>
