@@ -1080,12 +1080,12 @@ form .is-sending { opacity: 0.7; cursor: progress; }
 
 /* ---------- Preloader: split reveal (MOTION.preloader = 'split') ---------- */
 .mx-pre--split {
-  --lw: 132px;          /* logo width */
+  --lw: clamp(220px, 18vw, 300px); /* logo width */
   --k: 0.356;           /* cut slope (dx/dy), parallel to the triangle's right leg */
   display: block;
 }
 @media (max-width: 767px) {
-  .mx-pre--split { --lw: 104px; }
+  .mx-pre--split { --lw: 170px; }
 }
 .mx-ps__half {
   position: absolute;
