@@ -35,15 +35,45 @@ export function pathOf(page: PageKey, lang: Lang): string {
 }
 
 const LABELS: Record<Lang, Record<PageKey, string>> = {
-  en: { home: 'Home', about: 'About', story: 'Story', companies: 'Companies', offerings: 'Offerings', contact: 'Contact Us' },
-  ar: { home: 'الرئيسية', about: 'عن د. عمار', story: 'القصة', companies: 'الشركات', offerings: 'الخدمات', contact: 'تواصل معنا' },
+  en: {
+    home: 'Home',
+    about: 'About',
+    story: 'Story',
+    companies: 'Companies',
+    offerings: 'Offerings',
+    contact: 'Contact Us',
+  },
+  ar: {
+    home: 'الرئيسية',
+    about: 'عن د. عمار',
+    story: 'القصة',
+    companies: 'الشركات',
+    offerings: 'الخدمات',
+    contact: 'تواصل معنا',
+  },
 };
 
 export const nav = (lang: Lang) => PAGE_KEYS.map((key) => ({ key, href: pathOf(key, lang), label: LABELS[lang][key] }));
 
 export const UI = {
-  en: { home: 'Ammar Omar — Home', main: 'Main', mobile: 'Mobile', open: 'Open menu', close: 'Close menu', switchTo: 'العربية', switchLabel: 'اقرأ الموقع بالعربية' },
-  ar: { home: 'عمار عمر — الرئيسية', main: 'القائمة الرئيسية', mobile: 'قائمة الموبايل', open: 'فتح القائمة', close: 'إغلاق القائمة', switchTo: 'EN', switchLabel: 'View the site in English' },
+  en: {
+    home: 'Ammar Omar — Home',
+    main: 'Main',
+    mobile: 'Mobile',
+    open: 'Open menu',
+    close: 'Close menu',
+    switchTo: 'العربية',
+    switchLabel: 'اقرأ الموقع بالعربية',
+  },
+  ar: {
+    home: 'عمار عمر — الرئيسية',
+    main: 'القائمة الرئيسية',
+    mobile: 'قائمة الموبايل',
+    open: 'فتح القائمة',
+    close: 'إغلاق القائمة',
+    switchTo: 'EN',
+    switchLabel: 'View the site in English',
+  },
 } as const;
 
 /**
@@ -69,7 +99,8 @@ export const PAGES: Record<PageKey, { bg: string; className: string } & Record<L
     className: 'ao-site ao-page',
     en: {
       title: 'Ammar Omar — Decode Life, Connect to More',
-      description: 'Dr. Ammar Omar — entrepreneur, coach and author. Decode life, connect to more: his story, the Connected group of companies, coaching programs and books.',
+      description:
+        'Dr. Ammar Omar — entrepreneur, coach and author. Decode life, connect to more: his story, the Connected group of companies, coaching programs and books.',
     },
     ar: {
       title: 'عمار عمر — فُكّ شفرة الحياة، واتصل بالمزيد',
@@ -79,26 +110,55 @@ export const PAGES: Record<PageKey, { bg: string; className: string } & Record<L
   about: {
     bg: '#ece7df',
     className: 'ao-site ao-page',
-    en: { title: 'About Dr. Ammar Omar', description: 'Who Dr. Ammar Omar is: a life decoder and business, executive and wealth coach with 14 years of experience.' },
-    ar: { title: 'عن د. عمار عمر', description: 'من هو د. عمار عمر: مُفكِّك شفرات الحياة ومدرب أعمال وقيادة وثروة بخبرة 14 عاماً.' },
+    en: {
+      title: 'About Dr. Ammar Omar',
+      description:
+        'Who Dr. Ammar Omar is: a life decoder and business, executive and wealth coach with 14 years of experience.',
+    },
+    ar: {
+      title: 'عن د. عمار عمر',
+      description: 'من هو د. عمار عمر: مُفكِّك شفرات الحياة ومدرب أعمال وقيادة وثروة بخبرة 14 عاماً.',
+    },
   },
   story: {
     bg: '#ece7df',
     className: 'ao-site ao-page',
-    en: { title: 'Story — Ammar Omar', description: 'The story of Dr. Ammar Omar, from a first course of 68 people to a mission of helping people decode life.' },
-    ar: { title: 'القصة — عمار عمر', description: 'قصة د. عمار عمر، من أول دورة حضرها 68 شخصاً إلى رسالة لمساعدة الناس على فك شفرة الحياة.' },
+    en: {
+      title: 'Story — Ammar Omar',
+      description:
+        'The story of Dr. Ammar Omar, from a first course of 68 people to a mission of helping people decode life.',
+    },
+    ar: {
+      title: 'القصة — عمار عمر',
+      description: 'قصة د. عمار عمر، من أول دورة حضرها 68 شخصاً إلى رسالة لمساعدة الناس على فك شفرة الحياة.',
+    },
   },
   companies: {
     bg: '#ece7df',
     className: 'ao-site ao-page aoc-page',
-    en: { title: 'Companies — Ammar Omar', description: 'The Connected group: Connected Capital, Ventures, Systems, Identity, Potential, Conversions, Knowledge and Flow.' },
-    ar: { title: 'الشركات — عمار عمر', description: 'مجموعة Connected: Connected Capital وVentures وSystems وIdentity وPotential وConversions وKnowledge وFlow.' },
+    en: {
+      title: 'Companies — Ammar Omar',
+      description:
+        'The Connected group: Connected Capital, Ventures, Systems, Identity, Potential, Conversions, Knowledge and Flow.',
+    },
+    ar: {
+      title: 'الشركات — عمار عمر',
+      description:
+        'مجموعة Connected: Connected Capital وVentures وSystems وIdentity وPotential وConversions وKnowledge وFlow.',
+    },
   },
   offerings: {
     bg: '#ece7df',
     className: 'ao-site ao-page',
-    en: { title: 'Offerings — Ammar Omar', description: 'Courses, coaching, done-for-you and done-with-you e-commerce, digital innovations, The Connected Coach program and books by Dr. Ammar Omar.' },
-    ar: { title: 'الخدمات — عمار عمر', description: 'دورات وتدريب ومتاجر إلكترونية وابتكارات رقمية وبرنامج المدرب المتصل وكتب د. عمار عمر.' },
+    en: {
+      title: 'Offerings — Ammar Omar',
+      description:
+        'Courses, coaching, done-for-you and done-with-you e-commerce, digital innovations, The Connected Coach program and books by Dr. Ammar Omar.',
+    },
+    ar: {
+      title: 'الخدمات — عمار عمر',
+      description: 'دورات وتدريب ومتاجر إلكترونية وابتكارات رقمية وبرنامج المدرب المتصل وكتب د. عمار عمر.',
+    },
   },
   contact: {
     bg: '#ece7df',

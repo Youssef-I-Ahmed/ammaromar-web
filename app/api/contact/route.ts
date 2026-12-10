@@ -9,9 +9,17 @@ import { Resend } from 'resend';
  */
 const DEFAULT_TO = 'Connect@ammaromar.com';
 const FIELDS = ['name', 'email', 'phone', 'company', 'interest', 'message'] as const;
-const LIMITS: Record<(typeof FIELDS)[number], number> = { name: 120, email: 200, phone: 40, company: 160, interest: 300, message: 5000 };
+const LIMITS: Record<(typeof FIELDS)[number], number> = {
+  name: 120,
+  email: 200,
+  phone: 40,
+  company: 160,
+  interest: 300,
+  message: 5000,
+};
 
-const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+const esc = (s: string) =>
+  s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 
 export async function POST(req: Request) {
   let form: FormData;
@@ -25,7 +33,12 @@ export async function POST(req: Request) {
   if (String(form.get('website') || '').trim()) return Response.json({ ok: true });
 
   const data = Object.fromEntries(
-    FIELDS.map((k) => [k, String(form.get(k) || '').trim().slice(0, LIMITS[k])]),
+    FIELDS.map((k) => [
+      k,
+      String(form.get(k) || '')
+        .trim()
+        .slice(0, LIMITS[k]),
+    ]),
   ) as Record<(typeof FIELDS)[number], string>;
 
   if (!data.name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
@@ -41,7 +54,10 @@ export async function POST(req: Request) {
   }
 
   const rows = FIELDS.filter((k) => data[k])
-    .map((k) => `<tr><td style="padding:6px 12px 6px 0;color:#666;vertical-align:top">${k}</td><td style="padding:6px 0;white-space:pre-wrap">${esc(data[k])}</td></tr>`)
+    .map(
+      (k) =>
+        `<tr><td style="padding:6px 12px 6px 0;color:#666;vertical-align:top">${k}</td><td style="padding:6px 0;white-space:pre-wrap">${esc(data[k])}</td></tr>`,
+    )
     .join('');
 
   const { error } = await new Resend(key).emails.send({
@@ -50,7 +66,9 @@ export async function POST(req: Request) {
     replyTo: data.email,
     subject: `Website enquiry from ${data.name}`,
     html: `<h2 style="font-family:sans-serif">New message from ammaromar.com</h2><table style="font-family:sans-serif;font-size:14px">${rows}</table>`,
-    text: FIELDS.filter((k) => data[k]).map((k) => `${k}: ${data[k]}`).join('\n'),
+    text: FIELDS.filter((k) => data[k])
+      .map((k) => `${k}: ${data[k]}`)
+      .join('\n'),
   });
 
   if (error) {

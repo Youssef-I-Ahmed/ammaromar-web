@@ -18,11 +18,24 @@ export default function Header({ current, lang }: { current: PageKey; lang: Lang
     <header className="ao-hd">
       <div className="ao-hd__in">
         <Link className="ao-hd__logo" href={pathOf('home', lang)} prefetch={false} aria-label={t.home}>
-          <img decoding="async" src="/assets/logo-mark.svg" data-a="logo-mark.svg" alt={lang === 'ar' ? 'عمار عمر' : 'Ammar Omar'} />
+          <img
+            decoding="async"
+            src="/assets/logo-mark.svg"
+            data-a="logo-mark.svg"
+            alt={lang === 'ar' ? 'عمار عمر' : 'Ammar Omar'}
+          />
         </Link>
-        <nav className="ao-hd__nav" aria-label={t.main}>{links}</nav>
+        <nav className="ao-hd__nav" aria-label={t.main}>
+          {links}
+        </nav>
         {switcher}
-        <button className="ao-hd__burger" type="button" aria-label={t.open} aria-expanded="false" aria-controls={`ao-menu-${current}`}>
+        <button
+          className="ao-hd__burger"
+          type="button"
+          aria-label={t.open}
+          aria-expanded="false"
+          aria-controls={`ao-menu-${current}`}
+        >
           <span></span>
           <span></span>
           <span></span>

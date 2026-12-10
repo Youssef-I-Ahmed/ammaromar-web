@@ -33,7 +33,13 @@ export default function SiteFooter({ lang, page }: { lang: Lang; page: PageKey }
   const f = MOTION.footer;
   const t = T[lang];
   const year = new Date().getFullYear();
-  const cls = ['mx-foot', f.revealFooter && 'mx-foot--reveal', f.pattern && 'mx-foot--pattern', f.extras && 'mx-foot--extras', f.boldBrand && 'mx-foot--bold']
+  const cls = [
+    'mx-foot',
+    f.revealFooter && 'mx-foot--reveal',
+    f.pattern && 'mx-foot--pattern',
+    f.extras && 'mx-foot--extras',
+    f.boldBrand && 'mx-foot--bold',
+  ]
     .filter(Boolean)
     .join(' ');
   return (
@@ -56,7 +62,14 @@ export default function SiteFooter({ lang, page }: { lang: Lang; page: PageKey }
             <button type="button" className="mx-totop" data-mx-totop="">
               {t.top}
               <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                <path
+                  d="M12 19V5M5 12l7-7 7 7"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
               </svg>
             </button>
           </div>

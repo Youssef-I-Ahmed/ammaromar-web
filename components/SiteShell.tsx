@@ -44,11 +44,22 @@ export default function SiteShell({
       else window.scrollTo(0, 0);
     }
     const entering = !firstPage;
-    const cleanups = [mountSite(root, { typewriter: !MOTION.textReveal }), mountScroll(root, { ink: MOTION.inkReveal, hsAlign: MOTION.sectionTransitions ? 'top' : 'center', deck: MOTION.companiesLayout === 'deck' })];
+    const cleanups = [
+      mountSite(root, { typewriter: !MOTION.textReveal }),
+      mountScroll(root, {
+        ink: MOTION.inkReveal,
+        hsAlign: MOTION.sectionTransitions ? 'top' : 'center',
+        deck: MOTION.companiesLayout === 'deck',
+      }),
+    ];
     if (root.classList.contains('aoc-page')) cleanups.push(mountDial(root));
     // First load with the preloader: the motion layer (text reveal, hero intro…) waits until the
     // preloader starts opening, so its intro plays in view instead of behind the loading screen.
-    const w = window as unknown as { __aoReady?: boolean; __aoHydrated?: boolean; __aoLenis?: { stop: () => void; start: () => void } };
+    const w = window as unknown as {
+      __aoReady?: boolean;
+      __aoHydrated?: boolean;
+      __aoLenis?: { stop: () => void; start: () => void };
+    };
     let offReady: (() => void) | undefined;
     const startMotion = () => cleanups.push(mountMotion(root, MOTION, { entering }));
     if (MOTION.preloader && !entering && !w.__aoReady && document.querySelector('.mx-pre')) {

@@ -11,8 +11,12 @@ export default function GlobalNotFound() {
         <div className="ao-404">
           <p className="ao-404__code">404</p>
           <h1>This page doesn’t exist.</h1>
-          <p className="ao-404__ar" lang="ar" dir="rtl">هذه الصفحة غير موجودة.</p>
-          <a className="ao-404__link" href="/">Back to the home page</a>
+          <p className="ao-404__ar" lang="ar" dir="rtl">
+            هذه الصفحة غير موجودة.
+          </p>
+          <a className="ao-404__link" href="/">
+            Back to the home page
+          </a>
         </div>
       </body>
     </html>

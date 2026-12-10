@@ -22,7 +22,13 @@ export default function RootDocument({ lang, children }: { lang: Lang; children:
       <head>
         <link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         {lang === 'ar' ? (
-          <link rel="preload" href="/fonts/alexandria-arabic.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+          <link
+            rel="preload"
+            href="/fonts/alexandria-arabic.woff2"
+            as="font"
+            type="font/woff2"
+            crossOrigin="anonymous"
+          />
         ) : (
           <link rel="preload" href="/fonts/alexandria-800.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         )}
