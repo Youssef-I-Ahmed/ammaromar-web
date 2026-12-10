@@ -11,7 +11,7 @@ export const SITE = {
     // TODO(Yousef): phone and address are still the design placeholders. Get the real ones from Dr. Ammar.
     phone: '+1012 3456 789',
     phoneHref: '+10123456789',
-    email: 'info@ammaromar.com', // from the old site's contact page
+    email: 'Connect@ammaromar.com', // shown (and mailto) on the Contact page; the form sends here too
     address: {
       en: '132 Dartmouth Street Boston, Massachusetts 02156 United States',
       ar: '132 Dartmouth Street Boston, Massachusetts 02156 United States',

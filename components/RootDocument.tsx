@@ -12,7 +12,7 @@ const personLd = {
   honorificPrefix: 'Dr.',
   url: SITE.url,
   image: `${SITE.url}/og.jpg`,
-  email: SITE.contact.email,
+  email: 'info@ammaromar.com', // unchanged on purpose: only the Contact page shows Connect@
   sameAs: Object.values(SITE.social),
 };
 
