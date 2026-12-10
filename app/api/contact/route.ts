@@ -4,9 +4,10 @@ import { Resend } from 'resend';
  * Contact form endpoint. The form on /contact posts here.
  * Set these in Vercel (Project → Settings → Environment Variables):
  *   RESEND_API_KEY      API key from resend.com
- *   CONTACT_TO_EMAIL    where enquiries go (Dr. Ammar's inbox)
+ *   CONTACT_TO_EMAIL    optional: where enquiries go (default Connect@ammaromar.com; comma-separate several)
  *   CONTACT_FROM_EMAIL  a sender on a domain verified in Resend, e.g. "Website <hello@ammaromar.com>"
  */
+const DEFAULT_TO = 'Connect@ammaromar.com';
 const FIELDS = ['name', 'email', 'phone', 'company', 'interest', 'message'] as const;
 const LIMITS: Record<(typeof FIELDS)[number], number> = { name: 120, email: 200, phone: 40, company: 160, interest: 300, message: 5000 };
 
@@ -32,10 +33,10 @@ export async function POST(req: Request) {
   }
 
   const key = process.env.RESEND_API_KEY;
-  const to = process.env.CONTACT_TO_EMAIL;
+  const to = process.env.CONTACT_TO_EMAIL || DEFAULT_TO;
   const from = process.env.CONTACT_FROM_EMAIL || 'Website <onboarding@resend.dev>';
-  if (!key || !to) {
-    console.error('[contact] RESEND_API_KEY or CONTACT_TO_EMAIL is not set');
+  if (!key) {
+    console.error('[contact] RESEND_API_KEY is not set');
     return Response.json({ error: 'Email is not configured' }, { status: 500 });
   }
 

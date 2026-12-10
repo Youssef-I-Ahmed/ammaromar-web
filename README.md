@@ -35,8 +35,11 @@ if the design file itself changes.
 
 - [ ] Real phone number and address in `lib/site.ts` (still the design placeholders).
 - [ ] Dr. Ammar's team reviews the Arabic copy (`tools/ar.py` / `components/pages/ar`).
-- [ ] Contact form: create a Resend account, verify the domain, then set
-      `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL` in Vercel. Until then the form shows an error on send.
+- [ ] Contact form: messages go to Connect@ammaromar.com (override with `CONTACT_TO_EMAIL`).
+      Create a Resend account, add and verify ammaromar.com there (it adds DNS records on a `send.` subdomain
+      and a DKIM TXT record; the Google Workspace MX records stay as they are), then set `RESEND_API_KEY` and
+      `CONTACT_FROM_EMAIL` (e.g. `Ammar Omar Website <website@ammaromar.com>`) in Vercel and redeploy.
+      Until the key is set, the form shows an error on send.
 - [ ] "Read More" on the two books opens the contact form with the book pre-filled. Swap in store links in `BOOK_LINKS` if they exist.
 - [ ] Move the old site to `old.ammaromar.com` (set `OLD_SITE_URL`), keep `images.ammaromar.com` working, and set it to `noindex`.
 - [ ] Set `NEXT_PUBLIC_SITE_URL=https://www.ammaromar.com` in Vercel.
