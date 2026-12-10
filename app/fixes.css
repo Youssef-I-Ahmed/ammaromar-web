@@ -1150,3 +1150,20 @@ html.mx-pre-out .mx-ps__cut {
   .mx-ps__half, .mx-ps__cut { transition: none; }
   html.mx-pre-out .mx-ps__half--a, html.mx-pre-out .mx-ps__half--b { transform: none; }
 }
+/* the same panel reused as the page transition (animated by GSAP, so no CSS transitions) */
+.mx-split {
+  position: fixed;
+  inset: 0;
+  z-index: 4000;
+  pointer-events: none;
+}
+html .mx-split .mx-ps__half,
+html .mx-split .mx-ps__cut,
+html .mx-split .mx-ps__fill {
+  transition: none !important;
+  transform: none;
+}
+.mx-split .mx-ps__logo .mx-ps__fill {
+  clip-path: none;
+  filter: brightness(0) invert(94%) sepia(8%) saturate(250%) hue-rotate(350deg);
+}
