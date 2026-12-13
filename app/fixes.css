@@ -1431,43 +1431,70 @@ html .mx-split .mx-ps__fill {
     max-width: min(100%, 40em);
     font-size: clamp(14px, 1.65vw, 26px);
   }
+  /* Preserve the original sticky stack and GSAP transforms. Budget space
+     for the fixed header, all five stack offsets and the viewport edges. */
   .ao-site .ofs__deck {
-    display: grid;
-    gap: clamp(16px, 5vh, 48px);
-    perspective: none;
+    --ofs-header: min(calc(82 * var(--u)), 28dvh);
+    --ofs-inset: clamp(8px, 2.4dvh, 24px);
+    --ofs-step: clamp(3px, 1.4dvh, 12px);
+    --ofs-pad: clamp(8px, min(1.7vw, 3dvh), 26px);
+    --h: min(calc(500 * var(--u)), calc(100dvh - var(--ofs-header) - 2 * var(--ofs-inset) - 5 * var(--ofs-step)));
+    --ofs-top: calc(var(--ofs-header) + (100dvh - var(--ofs-header) - var(--h) - 5 * var(--ofs-step)) / 2);
+    max-width: calc(1140 * var(--u));
   }
-  .ao-site .ofs__gap { display: none; }
+  .ao-site .ofs__gap {
+    height: clamp(72px, 36dvh, 340px);
+  }
   .ao-site .ofs__card {
-    position: relative;
-    top: auto;
-    height: auto;
+    position: sticky;
+    top: calc(var(--ofs-top) + var(--i) * var(--ofs-step));
+    height: var(--h);
     min-height: 0;
     grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-    grid-template-rows: auto;
+    grid-template-rows: minmax(0, 1fr);
     align-items: center;
-    gap: clamp(12px, 2.6vw, 42px);
-    padding: clamp(12px, 2vw, 32px);
+    gap: clamp(10px, min(2.6vw, 5dvh), 42px);
+    padding: var(--ofs-pad);
     border-radius: clamp(14px, 2.2vw, 32px);
-    transform: none !important;
-    will-change: auto;
   }
-  .ao-site .ofs__art { max-height: none; }
+  .ao-site .ofs__art {
+    width: min(100%, calc((var(--h) - 2 * var(--ofs-pad)) * 1896 / 1416));
+    max-height: 100%;
+    min-height: 0;
+  }
   .ao-site .ofs__art img { object-fit: contain; }
   .ao-site .ofs__body {
     min-width: 0;
-    max-height: none;
+    min-height: 0;
+    max-height: 100%;
     padding: 0;
+    overflow: auto;
     overflow-wrap: anywhere;
+    scrollbar-width: thin;
   }
-  .ao-site .ofs__tab { font-size: clamp(11px, 1.25vw, 20px); }
-  .ao-site .ofs__name { font-size: clamp(18px, 2.65vw, 42px); }
-  .ao-site .ofs__tag { font-size: clamp(13px, 1.7vw, 25px); }
+  .ao-site .ofs__body > * { flex-shrink: 0; }
+  .ao-site .ofs__tab {
+    font-size: clamp(11px, min(1.25vw, 3.2dvh), 20px);
+  }
+  .ao-site .ofs__tab b {
+    height: clamp(20px, 5.4dvh, 42px);
+    min-width: clamp(42px, 4vw, 80px);
+    padding-inline: 8px;
+  }
+  .ao-site .ofs__name {
+    margin-top: clamp(5px, 2dvh, 16px);
+    font-size: clamp(17px, min(2.65vw, 6.2dvh), 42px);
+  }
+  .ao-site .ofs__tag {
+    margin-top: clamp(3px, 1dvh, 8px);
+    font-size: clamp(13px, min(1.7vw, 4dvh), 25px);
+  }
   .ao-site .ofs__text {
+    margin-top: clamp(6px, 2dvh, 14px);
     overflow: visible;
-    font-size: clamp(14px, 1.65vw, 26px);
-    line-height: 1.5;
+    font-size: clamp(13px, min(1.65vw, 4.1dvh), 26px);
+    line-height: 1.45;
   }
-  .ao-site .ofs__shade { opacity: 0 !important; }
 
   .aod-on .aod__pin { height: 100dvh; }
   .aod-on .aod__head {
@@ -1498,6 +1525,9 @@ html .mx-split .mx-ps__fill {
   .ao-site { --u: calc(var(--vw, 100vw) / 1280); }
 }
 
-@media (orientation: landscape) and (max-width: 500px) {
-  .ao-site .ofs__card { grid-template-columns: minmax(0, 1fr); }
+@media (orientation: landscape) and (max-width: 767px) and (any-pointer: coarse),
+       (orientation: landscape) and (max-width: 767px) and (max-height: 550px) {
+  .ao-site .ofs__deck {
+    --ofs-header: min(calc(58 * var(--u)), 28dvh);
+  }
 }
