@@ -1404,3 +1404,100 @@ html .mx-split .mx-ps__fill {
   clip-path: none;
   filter: brightness(0) invert(94%) sepia(8%) saturate(250%) hue-rotate(350deg);
 }
+
+
+/* Short landscape viewports: reflow rather than shrinking/clipping content.
+   Keep this query in sync with the scroll and dial geometry. */
+@media (orientation: landscape) and (any-pointer: coarse), (orientation: landscape) and (max-height: 550px) {
+  .ao-site .ofs {
+    padding: clamp(64px, 19vh, 150px) 0 clamp(24px, 6vh, 60px);
+  }
+  .ao-site .ofs__head,
+  .ao-site .ofs__deck {
+    width: 92%;
+    max-width: none;
+    margin-inline: auto;
+  }
+  .ao-site .ofs__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px 4vw;
+    margin-bottom: clamp(20px, 5vh, 48px);
+    padding: 0;
+  }
+  .ao-site .ofs__title { font-size: clamp(24px, 3.6vw, 56px); }
+  .ao-site .ofs__lede {
+    max-width: min(100%, 40em);
+    font-size: clamp(14px, 1.65vw, 26px);
+  }
+  .ao-site .ofs__deck {
+    display: grid;
+    gap: clamp(16px, 5vh, 48px);
+    perspective: none;
+  }
+  .ao-site .ofs__gap { display: none; }
+  .ao-site .ofs__card {
+    position: relative;
+    top: auto;
+    height: auto;
+    min-height: 0;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    grid-template-rows: auto;
+    align-items: center;
+    gap: clamp(12px, 2.6vw, 42px);
+    padding: clamp(12px, 2vw, 32px);
+    border-radius: clamp(14px, 2.2vw, 32px);
+    transform: none !important;
+    will-change: auto;
+  }
+  .ao-site .ofs__art { max-height: none; }
+  .ao-site .ofs__art img { object-fit: contain; }
+  .ao-site .ofs__body {
+    min-width: 0;
+    max-height: none;
+    padding: 0;
+    overflow-wrap: anywhere;
+  }
+  .ao-site .ofs__tab { font-size: clamp(11px, 1.25vw, 20px); }
+  .ao-site .ofs__name { font-size: clamp(18px, 2.65vw, 42px); }
+  .ao-site .ofs__tag { font-size: clamp(13px, 1.7vw, 25px); }
+  .ao-site .ofs__text {
+    overflow: visible;
+    font-size: clamp(14px, 1.65vw, 26px);
+    line-height: 1.5;
+  }
+  .ao-site .ofs__shade { opacity: 0 !important; }
+
+  .aod-on .aod__pin { height: 100dvh; }
+  .aod-on .aod__head {
+    top: max(30px, min(calc(110 * var(--u)), 21dvh));
+    padding-inline: 4vw;
+  }
+  .aod-on .aod__title { font-size: clamp(10px, 2.7dvh, 18px); }
+  .aod-on .aod__name {
+    margin-top: clamp(3px, 1.4dvh, 10px);
+    font-size: clamp(16px, min(4.4vw, 7dvh), 56px);
+    overflow-wrap: anywhere;
+  }
+  .aod-on .aod__tag {
+    margin-top: clamp(3px, 1dvh, 10px);
+    font-size: clamp(12px, min(2.2vw, 3.6dvh), 25px);
+    line-height: 1.25;
+  }
+  .aod-on .aod__hint {
+    bottom: 2.5dvh;
+    font-size: clamp(10px, 2.6dvh, 17px);
+  }
+  .ao-carousel.is-deck .ao-ccard { transition: none !important; }
+}
+
+@media (orientation: landscape) and (any-pointer: coarse) and (min-width: 768px),
+       (orientation: landscape) and (max-height: 550px) and (min-width: 768px) {
+  /* Width-driven exported canvas; let tall content scroll naturally. */
+  .ao-site { --u: calc(var(--vw, 100vw) / 1280); }
+}
+
+@media (orientation: landscape) and (max-width: 500px) {
+  .ao-site .ofs__card { grid-template-columns: minmax(0, 1fr); }
+}
