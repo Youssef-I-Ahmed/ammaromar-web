@@ -1539,7 +1539,7 @@ html .mx-split .mx-ps__fill {
   left: 0;
   top: calc(454 * var(--u));
   width: calc(519 * var(--u));
-  transform: translateY(-50%);
+  transform: translateY(-71%);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1551,10 +1551,10 @@ html .mx-split .mx-ps__fill {
   font-family: 'Inter', sans-serif;
   font-size: calc(41.93 * var(--u));
   font-weight: 800;
-  line-height: 1.2;
+  line-height: 2.2;
   letter-spacing: -0.01em;
   text-transform: uppercase;
-  text-align: center;
+  text-align: inherit;
   color: #f2ece0;
 }
 [data-page='contact'] .ao-contact-details__links {
@@ -1585,11 +1585,14 @@ html .mx-split .mx-ps__fill {
 }
 [data-page='contact'] .ao-view--m .ao-contact-details {
   top: calc(198 * var(--u));
+  transform: translateY(-50%);
   width: calc(375 * var(--u));
   gap: calc(18 * var(--u));
 }
 [data-page='contact'] .ao-view--m .ao-contact-details__title {
   font-size: calc(21.27 * var(--u));
+  line-height: 1.2;
+  text-align: center;
 }
 [data-page='contact'] .ao-view--m .ao-contact-details__links {
   gap: calc(12 * var(--u));
