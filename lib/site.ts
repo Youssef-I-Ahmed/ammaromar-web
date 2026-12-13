@@ -8,14 +8,9 @@ export const SITE = {
   name: 'Ammar Omar',
   url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.ammaromar.com').replace(/\/$/, ''),
   contact: {
-    // TODO(Yousef): phone and address are still the design placeholders. Get the real ones from Dr. Ammar.
     phone: '+971 54 447 7308',
     phoneHref: '+971544477308',
     email: 'Connect@ammaromar.com', // shown (and mailto) on the Contact page; the form sends here too
-    //address: {
-      //en: '132 Dartmouth Street Boston, Massachusetts 02156 United States',
-      //ar: '132 Dartmouth Street Boston, Massachusetts 02156 United States',
-    //},
   },
   social: {
     instagram: 'https://www.instagram.com/ammaromar1/',

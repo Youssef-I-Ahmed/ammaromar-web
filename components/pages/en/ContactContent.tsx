@@ -50,20 +50,6 @@ export default function ContactContent() {
           />
           {'\n'}
           <img
-            src="/assets/carbon-location-filled-f7b78a4521.svg"
-            decoding="async"
-            className="ao-i"
-            alt=""
-            data-a="carbon-location-filled-f7b78a4521.svg"
-            style={{
-              left: 'calc(44.16 * var(--u))',
-              top: 'calc(525.86 * var(--u))',
-              width: 'calc(29.22 * var(--u))',
-              height: 'calc(29.22 * var(--u))',
-            }}
-          />
-          {'\n'}
-          <img
             src="/assets/bxs-phone-call-265a62f6fe.svg"
             decoding="async"
             className="ao-i"
@@ -71,7 +57,7 @@ export default function ContactContent() {
             data-a="bxs-phone-call-265a62f6fe.svg"
             style={{
               left: 'calc(44.16 * var(--u))',
-              top: 'calc(357.99 * var(--u))',
+              top: 'calc(399.96 * var(--u))',
               width: 'calc(29.22 * var(--u))',
               height: 'calc(29.22 * var(--u))',
             }}
@@ -81,7 +67,7 @@ export default function ContactContent() {
             className="ao-t"
             style={{
               left: 'calc(100.74 * var(--u))',
-              top: 'calc(358.99 * var(--u))',
+              top: 'calc(400.96 * var(--u))',
               width: 'calc(138 * var(--u))',
               fontFamily: "'Poppins',sans-serif",
               fontWeight: '400',
@@ -105,7 +91,7 @@ export default function ContactContent() {
             data-a="ic-sharp-email-6fad676703.svg"
             style={{
               left: 'calc(44.16 * var(--u))',
-              top: 'calc(441.92 * var(--u))',
+              top: 'calc(483.89 * var(--u))',
               width: 'calc(29.22 * var(--u))',
               height: 'calc(29.22 * var(--u))',
             }}
@@ -115,7 +101,7 @@ export default function ContactContent() {
             className="ao-t"
             style={{
               left: 'calc(100.74 * var(--u))',
-              top: 'calc(442.92 * var(--u))',
+              top: 'calc(484.89 * var(--u))',
               width: 'calc(174 * var(--u))',
               fontFamily: "'Poppins',sans-serif",
               fontWeight: '400',
@@ -129,24 +115,6 @@ export default function ContactContent() {
             <a className="ao-ct-link" dir="ltr" href={`mailto:${SITE.contact.email}`}>
               {SITE.contact.email}
             </a>
-          </div>
-          {'\n'}
-          <div
-            className="ao-t"
-            style={{
-              left: 'calc(100.74 * var(--u))',
-              top: 'calc(526.86 * var(--u))',
-              width: 'calc(330.65 * var(--u))',
-              fontFamily: "'Poppins',sans-serif",
-              fontWeight: '400',
-              fontSize: 'calc(18.15 * var(--u))',
-              lineHeight: '1.21',
-              color: '#ffffff',
-              textAlign: 'left',
-              whiteSpace: 'pre-wrap',
-            }}
-          >
-            <span className="mx-bidi">{SITE.contact.address.en}</span>
           </div>
           {'\n'}
           <div
@@ -685,20 +653,6 @@ export default function ContactContent() {
           </div>
           {'\n'}
           <img
-            src="/assets/carbon-location-filled-e8a3cd000e.svg"
-            decoding="async"
-            className="ao-i"
-            alt=""
-            data-a="carbon-location-filled-e8a3cd000e.svg"
-            style={{
-              left: 'calc(55 * var(--u))',
-              top: 'calc(255.01 * var(--u))',
-              width: 'calc(18.06 * var(--u))',
-              height: 'calc(18.06 * var(--u))',
-            }}
-          />
-          {'\n'}
-          <img
             src="/assets/bxs-phone-call-dc54b29db5.svg"
             decoding="async"
             className="ao-i"
@@ -706,7 +660,7 @@ export default function ContactContent() {
             data-a="bxs-phone-call-dc54b29db5.svg"
             style={{
               left: 'calc(55 * var(--u))',
-              top: 'calc(156 * var(--u))',
+              top: 'calc(180.75 * var(--u))',
               width: 'calc(18.06 * var(--u))',
               height: 'calc(18.06 * var(--u))',
             }}
@@ -716,7 +670,7 @@ export default function ContactContent() {
             className="ao-t"
             style={{
               left: 'calc(88.78 * var(--u))',
-              top: 'calc(157 * var(--u))',
+              top: 'calc(181.75 * var(--u))',
               width: 'calc(83 * var(--u))',
               fontFamily: "'Poppins',sans-serif",
               fontWeight: '400',
@@ -740,7 +694,7 @@ export default function ContactContent() {
             data-a="ic-sharp-email-25d696192f.svg"
             style={{
               left: 'calc(55 * var(--u))',
-              top: 'calc(205.51 * var(--u))',
+              top: 'calc(230.26 * var(--u))',
               width: 'calc(18.06 * var(--u))',
               height: 'calc(18.06 * var(--u))',
             }}
@@ -750,7 +704,7 @@ export default function ContactContent() {
             className="ao-t"
             style={{
               left: 'calc(88.78 * var(--u))',
-              top: 'calc(206.51 * var(--u))',
+              top: 'calc(231.26 * var(--u))',
               width: 'calc(104 * var(--u))',
               fontFamily: "'Poppins',sans-serif",
               fontWeight: '400',
@@ -764,24 +718,6 @@ export default function ContactContent() {
             <a className="ao-ct-link" dir="ltr" href={`mailto:${SITE.contact.email}`}>
               {SITE.contact.email}
             </a>
-          </div>
-          {'\n'}
-          <div
-            className="ao-t"
-            style={{
-              left: 'calc(88.78 * var(--u))',
-              top: 'calc(256.01 * var(--u))',
-              width: 'calc(196.67 * var(--u))',
-              fontFamily: "'Poppins',sans-serif",
-              fontWeight: '400',
-              fontSize: 'calc(10.7 * var(--u))',
-              lineHeight: '1.21',
-              color: '#ffffff',
-              textAlign: 'left',
-              whiteSpace: 'pre-wrap',
-            }}
-          >
-            <span className="mx-bidi">{SITE.contact.address.en}</span>
           </div>
           {'\n'}
           <div
