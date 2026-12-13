@@ -1531,3 +1531,74 @@ html .mx-split .mx-ps__fill {
     --ofs-header: min(calc(58 * var(--u)), 28dvh);
   }
 }
+
+
+/* Contact: keep the title and both contact rows as one centered group.
+   The form and the animated background retain their original geometry. */
+[data-page='contact'] .ao-contact-details {
+  left: 0;
+  top: calc(454 * var(--u));
+  width: calc(519 * var(--u));
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(32 * var(--u));
+  padding-inline: calc(24 * var(--u));
+  color: #fff;
+}
+[data-page='contact'] .ao-contact-details__title {
+  font-family: 'Inter', sans-serif;
+  font-size: calc(41.93 * var(--u));
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #f2ece0;
+}
+[data-page='contact'] .ao-contact-details__links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(20 * var(--u));
+  max-width: 100%;
+}
+[data-page='contact'] .ao-contact-details__row {
+  display: flex;
+  align-items: center;
+  gap: calc(18 * var(--u));
+  font-family: 'Poppins', sans-serif;
+  font-size: calc(18.15 * var(--u));
+  font-weight: 400;
+  line-height: 1.4;
+  color: #fff;
+}
+[data-page='contact'] .ao-contact-details__row img {
+  width: calc(29.22 * var(--u));
+  height: calc(29.22 * var(--u));
+  flex: 0 0 auto;
+}
+[data-page='contact'] .ao-contact-details__row span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+[data-page='contact'] .ao-view--m .ao-contact-details {
+  top: calc(198 * var(--u));
+  width: calc(375 * var(--u));
+  gap: calc(18 * var(--u));
+}
+[data-page='contact'] .ao-view--m .ao-contact-details__title {
+  font-size: calc(21.27 * var(--u));
+}
+[data-page='contact'] .ao-view--m .ao-contact-details__links {
+  gap: calc(12 * var(--u));
+}
+[data-page='contact'] .ao-view--m .ao-contact-details__row {
+  font-size: calc(12 * var(--u));
+  gap: calc(12 * var(--u));
+}
+[data-page='contact'] .ao-view--m .ao-contact-details__row img {
+  width: calc(18.06 * var(--u));
+  height: calc(18.06 * var(--u));
+}

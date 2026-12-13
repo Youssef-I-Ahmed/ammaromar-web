@@ -49,92 +49,18 @@ export default function ContactContent() {
             }}
           />
           {'\n'}
-          <img
-            src="/assets/bxs-phone-call-265a62f6fe.svg"
-            decoding="async"
-            className="ao-i"
-            alt=""
-            data-a="bxs-phone-call-265a62f6fe.svg"
-            style={{
-              left: 'calc(44.16 * var(--u))',
-              top: 'calc(399.96 * var(--u))',
-              width: 'calc(29.22 * var(--u))',
-              height: 'calc(29.22 * var(--u))',
-            }}
-          />
-          {'\n'}
-          <div
-            className="ao-t"
-            style={{
-              left: 'calc(100.74 * var(--u))',
-              top: 'calc(400.96 * var(--u))',
-              width: 'calc(138 * var(--u))',
-              fontFamily: "'Poppins',sans-serif",
-              fontWeight: '400',
-              fontSize: 'calc(18.15 * var(--u))',
-              lineHeight: '1.21',
-              color: '#ffffff',
-              textAlign: 'left',
-              whiteSpace: 'pre',
-            }}
-          >
-            <a className="ao-ct-link" dir="ltr" href={`tel:${SITE.contact.phoneHref}`}>
-              {SITE.contact.phone}
-            </a>
-          </div>
-          {'\n'}
-          <img
-            src="/assets/ic-sharp-email-6fad676703.svg"
-            decoding="async"
-            className="ao-i"
-            alt=""
-            data-a="ic-sharp-email-6fad676703.svg"
-            style={{
-              left: 'calc(44.16 * var(--u))',
-              top: 'calc(483.89 * var(--u))',
-              width: 'calc(29.22 * var(--u))',
-              height: 'calc(29.22 * var(--u))',
-            }}
-          />
-          {'\n'}
-          <div
-            className="ao-t"
-            style={{
-              left: 'calc(100.74 * var(--u))',
-              top: 'calc(484.89 * var(--u))',
-              width: 'calc(174 * var(--u))',
-              fontFamily: "'Poppins',sans-serif",
-              fontWeight: '400',
-              fontSize: 'calc(18.15 * var(--u))',
-              lineHeight: '1.21',
-              color: '#ffffff',
-              textAlign: 'left',
-              whiteSpace: 'pre',
-            }}
-          >
-            <a className="ao-ct-link" dir="ltr" href={`mailto:${SITE.contact.email}`}>
-              {SITE.contact.email}
-            </a>
-          </div>
-          {'\n'}
-          <div
-            className="ao-t"
-            style={{
-              left: 'calc(49.08 * var(--u))',
-              top: 'calc(170 * var(--u))',
-              width: 'calc(353 * var(--u))',
-              fontFamily: "'Inter',sans-serif",
-              fontWeight: '800',
-              fontSize: 'calc(41.93 * var(--u))',
-              lineHeight: '1.45',
-              letterSpacing: '-0.01em',
-              textTransform: 'uppercase',
-              color: '#f2ece0',
-              textAlign: 'left',
-              whiteSpace: 'pre',
-            }}
-          >
-            Let’s CONNECT!
+          <div className="ao-contact-details">
+            <h2 className="ao-contact-details__title">Let’s CONNECT!</h2>
+            <div className="ao-contact-details__links" dir="ltr">
+              <a className="ao-contact-details__row ao-ct-link" href={`tel:${SITE.contact.phoneHref}`}>
+                <img src="/assets/bxs-phone-call-265a62f6fe.svg" alt="" decoding="async" />
+                <span>{SITE.contact.phone}</span>
+              </a>
+              <a className="ao-contact-details__row ao-ct-link" href={`mailto:${SITE.contact.email}`}>
+                <img src="/assets/ic-sharp-email-6fad676703.svg" alt="" decoding="async" />
+                <span>{SITE.contact.email}</span>
+              </a>
+            </div>
           </div>
           {'\n'}
           <form className="ao-form" data-ao-form="" data-action="/api/contact">
@@ -632,92 +558,18 @@ export default function ContactContent() {
             }}
           />
           {'\n'}
-          <div
-            className="ao-t"
-            style={{
-              left: 'calc(58 * var(--u))',
-              top: 'calc(104 * var(--u))',
-              width: 'calc(181 * var(--u))',
-              fontFamily: "'Inter',sans-serif",
-              fontWeight: '800',
-              fontSize: 'calc(21.27 * var(--u))',
-              lineHeight: '1.45',
-              letterSpacing: '-0.01em',
-              textTransform: 'uppercase',
-              color: '#f2ece0',
-              textAlign: 'left',
-              whiteSpace: 'pre',
-            }}
-          >
-            Let’s CONNECT!
-          </div>
-          {'\n'}
-          <img
-            src="/assets/bxs-phone-call-dc54b29db5.svg"
-            decoding="async"
-            className="ao-i"
-            alt=""
-            data-a="bxs-phone-call-dc54b29db5.svg"
-            style={{
-              left: 'calc(55 * var(--u))',
-              top: 'calc(180.75 * var(--u))',
-              width: 'calc(18.06 * var(--u))',
-              height: 'calc(18.06 * var(--u))',
-            }}
-          />
-          {'\n'}
-          <div
-            className="ao-t"
-            style={{
-              left: 'calc(88.78 * var(--u))',
-              top: 'calc(181.75 * var(--u))',
-              width: 'calc(83 * var(--u))',
-              fontFamily: "'Poppins',sans-serif",
-              fontWeight: '400',
-              fontSize: 'calc(10.7 * var(--u))',
-              lineHeight: '1.21',
-              color: '#ffffff',
-              textAlign: 'left',
-              whiteSpace: 'pre',
-            }}
-          >
-            <a className="ao-ct-link" dir="ltr" href={`tel:${SITE.contact.phoneHref}`}>
-              {SITE.contact.phone}
-            </a>
-          </div>
-          {'\n'}
-          <img
-            src="/assets/ic-sharp-email-25d696192f.svg"
-            decoding="async"
-            className="ao-i"
-            alt=""
-            data-a="ic-sharp-email-25d696192f.svg"
-            style={{
-              left: 'calc(55 * var(--u))',
-              top: 'calc(230.26 * var(--u))',
-              width: 'calc(18.06 * var(--u))',
-              height: 'calc(18.06 * var(--u))',
-            }}
-          />
-          {'\n'}
-          <div
-            className="ao-t"
-            style={{
-              left: 'calc(88.78 * var(--u))',
-              top: 'calc(231.26 * var(--u))',
-              width: 'calc(104 * var(--u))',
-              fontFamily: "'Poppins',sans-serif",
-              fontWeight: '400',
-              fontSize: 'calc(10.7 * var(--u))',
-              lineHeight: '1.21',
-              color: '#ffffff',
-              textAlign: 'left',
-              whiteSpace: 'pre',
-            }}
-          >
-            <a className="ao-ct-link" dir="ltr" href={`mailto:${SITE.contact.email}`}>
-              {SITE.contact.email}
-            </a>
+          <div className="ao-contact-details">
+            <h2 className="ao-contact-details__title">Let’s CONNECT!</h2>
+            <div className="ao-contact-details__links" dir="ltr">
+              <a className="ao-contact-details__row ao-ct-link" href={`tel:${SITE.contact.phoneHref}`}>
+                <img src="/assets/bxs-phone-call-dc54b29db5.svg" alt="" decoding="async" />
+                <span>{SITE.contact.phone}</span>
+              </a>
+              <a className="ao-contact-details__row ao-ct-link" href={`mailto:${SITE.contact.email}`}>
+                <img src="/assets/ic-sharp-email-25d696192f.svg" alt="" decoding="async" />
+                <span>{SITE.contact.email}</span>
+              </a>
+            </div>
           </div>
           {'\n'}
           <div
