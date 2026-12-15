@@ -1,4 +1,4 @@
-/* Companies list in the footer: each name is filled with its company's pattern (solid on hover)
+/* Companies list in the footer: on hover each name turns bold in its company colour
    and a hand-drawn badge with its one-line description appears beside it on hover / focus. */
 import Link from 'next/link';
 import type { Lang } from '@/lib/site';
