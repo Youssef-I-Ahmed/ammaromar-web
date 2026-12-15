@@ -21,7 +21,9 @@ export default function FooterCompanies({ lang }: { lang: Lang }) {
     <>
       {FOOTER_COMPANIES.map((c) => (
         <Link key={c.id} className="ao-ft__co" data-co={c.id} href={`${base}#${c.id}`} prefetch={false}>
-          <span className="ao-ft__co-name">{c.name}</span>
+          <span className="ao-ft__co-name" data-text={c.name}>
+            {c.name}
+          </span>
           <span className="ao-ft__doodle" dir="ltr">
             <span className="ao-ft__doodle-txt">{c.line}</span>
             <svg className="ao-ft__doodle-arrow" viewBox="0 0 40 24" aria-hidden="true">

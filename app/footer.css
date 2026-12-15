@@ -61,10 +61,21 @@
   position: relative;
   align-self: flex-start;
 }
+/* The name always takes the width of its bold (hover) version, via an invisible bold copy,
+   so turning bold on hover never changes the column width or moves anything else. */
 .ao-ft__co-name {
-  transition:
-    color 0.2s,
-    font-weight 0.2s;
+  display: inline-flex;
+  flex-direction: column;
+  transition: color 0.2s;
+}
+.ao-ft__co-name::after {
+  content: attr(data-text);
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  font-weight: 800;
+  pointer-events: none;
+  user-select: none;
 }
 .ao-ft__co:is(:hover, :focus-visible) .ao-ft__co-name {
   font-weight: 800;
