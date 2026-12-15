@@ -1,54 +1,7 @@
-/* ================= Unified footer (reference design for every Connected site) =================
-   1. one font for the whole footer (Alexandria, every weight)
-   2. no background pattern behind the footer
-   3. brand name + company names filled with their company pattern, solid on hover
-   4. brand block pushed to the left edge for breathing room
-   5. hand-drawn badge with the company's one-line description on hover / focus
-   Patterns live in /public/assets/ft-pat/<id>.svg (one small tile per company). */
+/* ================= Footer: company hover patterns + doodles, patterned wordmark =================
+   Everything else in the footer is unchanged. Company pattern tiles: /public/assets/ft-pat/<id>.svg */
 
-/* 1. Font: Alexandria variable (100-900) so the light weights match the bold brand name */
-@font-face {
-  font-family: 'AO Footer';
-  src: url('/fonts/alexandria-latin-var.woff2') format('woff2');
-  font-weight: 100 900;
-  font-display: swap;
-  unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F,
-    U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'AO Footer';
-  src: url('/fonts/alexandria-arabic.woff2') format('woff2');
-  font-weight: 100 900;
-  font-display: swap;
-  unicode-range:
-    U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F,
-    U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
-}
-.mx-foot,
-.mx-foot :is(.ao-ft__brand, .mx-wordmark, .mx-wordmark::after, button) {
-  font-family: 'AO Footer', 'Alexandria', sans-serif;
-}
-.mx-foot .ao-ft__tag {
-  font-weight: 400;
-  letter-spacing: 0.02em;
-}
-.mx-foot .ao-ft__col h4 {
-  font-weight: 700;
-  letter-spacing: 0;
-}
-.mx-foot .ao-ft__col a {
-  font-weight: 400;
-  letter-spacing: 0;
-}
-
-/* Per-company colour (solid), light tint (badge shadow) and pattern tile */
-.mx-foot {
-  --c: #252729;
-  --tint: rgba(176, 155, 120, 0.35);
-  --pat: url(/assets/ft-pat/ao.svg);
-  --ps: 0.42em;
-}
+/* ---------- 1. Company links: on hover the name fills with the company pattern ---------- */
 .ao-ft__co[data-co='group'] {
   --c: #9c845d;
   --tint: #e3d8c4;
@@ -104,73 +57,38 @@
   --ps: 0.9em;
 }
 
-/* 3. Pattern-filled letters; on hover a solid fill wipes across them */
-.ao-ft__brand-txt,
-.ao-ft__co-name {
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-  background:
-    linear-gradient(var(--c), var(--c)) no-repeat 0 0 / 0% 100%,
-    var(--pat) repeat 0 0 / var(--ps) auto,
-    var(--c);
-  -webkit-background-clip: text;
-  background-clip: text;
-  transition: background-size 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-}
-html[dir='rtl'] :is(.ao-ft__brand-txt, .ao-ft__co-name) {
-  background-position:
-    100% 0,
-    0 0,
-    0 0;
-}
-.ao-ft__brand:hover .ao-ft__brand-txt,
-.ao-ft__co:is(:hover, :focus-visible) .ao-ft__co-name {
-  background-size:
-    100% 100%,
-    var(--ps) auto,
-    auto;
-}
-.mx-foot .ao-ft__brand {
-  color: var(--c);
-}
-.mx-foot .ao-ft__brand-txt {
-  padding-block: 0.06em; /* keeps descenders/diacritics inside the clipped background */
-}
-
-/* Company links */
-.mx-foot .ao-ft__col a.ao-ft__co {
+.ao-ft__col a.ao-ft__co {
   position: relative;
   align-self: flex-start;
+}
+.ao-ft__co-name {
+  transition:
+    color 0.2s,
+    font-weight 0.2s;
+}
+.ao-ft__co:is(:hover, :focus-visible) .ao-ft__co-name {
   font-weight: 800;
-  font-size: calc(18 * var(--u));
-  line-height: 1.45;
-  letter-spacing: 0;
-  color: var(--c);
-}
-.mx-foot .ao-ft__col:has(.ao-ft__co) {
-  gap: calc(6 * var(--u));
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  background: var(--pat) repeat 0 50% / var(--ps) auto, var(--c);
+  -webkit-background-clip: text;
+  background-clip: text;
 }
 
-/* 4. Spacing: brand block sits on the container's left edge, links on the right edge */
-.mx-foot .ao-ft__in {
-  justify-content: space-between;
-}
-.mx-foot .ao-ft__nav {
-  gap: calc(64 * var(--u));
-}
-
-/* 5. Hover doodle: a hand-drawn badge to the left of the name with an arrow pointing at it */
+/* ---------- 2. Doodle badge with the one-line description, beside the name ---------- */
 .ao-ft__doodle {
   position: absolute;
   top: 50%;
-  right: calc(100% + 46 * var(--u));
+  right: calc(100% + 40 * var(--u));
   z-index: 2;
   width: max-content;
-  max-width: calc(230 * var(--u));
-  padding: calc(8 * var(--u)) calc(14 * var(--u)) calc(9 * var(--u));
+  max-width: calc(190 * var(--u));
+  padding: calc(7 * var(--u)) calc(13 * var(--u)) calc(8 * var(--u));
   font-weight: 500;
-  font-size: max(12px, calc(13 * var(--u)));
+  font-size: max(12px, calc(12.5 * var(--u)));
   line-height: 1.35;
+  letter-spacing: 0;
+  white-space: normal;
   text-align: left;
   color: var(--c);
   -webkit-text-fill-color: currentColor;
@@ -189,9 +107,9 @@ html[dir='rtl'] :is(.ao-ft__brand-txt, .ao-ft__co-name) {
 .ao-ft__doodle-arrow {
   position: absolute;
   top: 50%;
-  left: calc(100% + 4 * var(--u));
-  width: calc(40 * var(--u));
-  height: calc(24 * var(--u));
+  left: calc(100% + 3 * var(--u));
+  width: calc(36 * var(--u));
+  height: calc(22 * var(--u));
   margin-top: calc(-10 * var(--u));
   fill: none;
   stroke: var(--c);
@@ -209,117 +127,87 @@ html[dir='rtl'] :is(.ao-ft__brand-txt, .ao-ft__co-name) {
 .ao-ft__co:is(:hover, :focus-visible) .ao-ft__doodle-arrow {
   stroke-dashoffset: 0;
 }
-@media (hover: none) {
-  .ao-ft__co:hover .ao-ft__doodle {
-    opacity: 0;
-  }
-  .ao-ft__co:hover .ao-ft__co-name {
-    background-size:
-      0% 100%,
-      var(--ps) auto,
-      auto;
-  }
-  .ao-ft__co:is(:active, :focus) .ao-ft__doodle {
-    opacity: 1;
-    transform: translateY(-50%) rotate(-2.5deg) scale(1);
-  }
-}
-
-/* Phone: brand block on top, then Companies + Support side by side, badge pops up above the name */
 @media (max-width: 767px) {
-  .mx-foot .ao-ft__in {
-    flex-direction: column;
-    gap: calc(30 * var(--u));
-    padding-top: calc(28 * var(--u));
-  }
-  .mx-foot.mx-foot--bold .ao-ft__left {
-    width: auto;
-  }
-  .mx-foot.mx-foot--bold .ao-ft__brand {
-    flex-direction: row;
-    align-items: center;
-    gap: calc(12 * var(--u));
-    font-size: calc(26 * var(--u));
-  }
-  .mx-foot.mx-foot--bold .ao-ft__brand::before {
-    width: calc(48 * var(--u));
-    height: calc(26 * var(--u));
-  }
-  .mx-foot.mx-foot--bold .ao-ft__tag {
-    font-size: calc(11.5 * var(--u));
-    margin-top: calc(8 * var(--u));
-  }
-  .mx-foot.mx-foot--bold .ao-ft__social {
-    margin-top: calc(18 * var(--u));
-    gap: calc(12 * var(--u));
-  }
-  .mx-foot.mx-foot--bold .ao-ft__social a {
-    width: calc(36 * var(--u));
-    height: calc(36 * var(--u));
-    padding: calc(9 * var(--u));
-  }
-  .mx-foot .ao-ft__nav {
-    justify-content: space-between;
-    gap: calc(16 * var(--u));
-  }
-  .mx-foot .ao-ft__col {
-    flex: none;
-  }
-  .mx-foot .ao-ft__col h4 {
-    font-size: calc(12 * var(--u));
-  }
-  .mx-foot .ao-ft__col a {
-    font-size: calc(12 * var(--u));
-  }
-  .mx-foot .ao-ft__col a.ao-ft__co {
-    font-size: calc(14 * var(--u));
-  }
-  .mx-foot .ao-ft__col:has(.ao-ft__co) {
-    gap: calc(5 * var(--u));
-  }
-  .ao-ft__doodle,
-  .ao-ft__co:is(:hover, :focus-visible, :active, :focus) .ao-ft__doodle {
+  /* phone: the badge pops up above the name */
+  .ao-ft__doodle {
     top: auto;
     right: auto;
-    bottom: calc(100% + 6 * var(--u));
-    inset-inline-start: 0;
-    max-width: calc(220 * var(--u));
-    font-size: 11.5px;
-    padding: 6px 11px 7px;
-    transform-origin: 0 100%;
-  }
-  .ao-ft__doodle {
+    bottom: calc(100% + 5px);
+    inset-inline-end: 0;
+    max-width: calc(200 * var(--u));
+    padding: 5px 10px 6px;
+    font-size: 11px;
     transform: rotate(-2deg) scale(0.86);
+    transform-origin: 50% 100%;
   }
-  .ao-ft__co:is(:hover, :focus-visible, :active, :focus) .ao-ft__doodle {
+  .ao-ft__co:is(:hover, :focus-visible) .ao-ft__doodle {
     transform: rotate(-2deg) scale(1);
   }
   .ao-ft__doodle-arrow {
     display: none;
   }
-  html[dir='rtl'] .mx-foot :is(.ao-ft__in, .ao-ft__nav, .ao-ft__social) {
-    direction: rtl;
+}
+
+/* ---------- 3. Big AMMAR OMAR: letters filled with the site's geometric pattern ---------- */
+@property --wx {
+  syntax: '<percentage>';
+  inherits: true;
+  initial-value: 50%;
+}
+.mx-wordmark {
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  background:
+    url(/assets/vector-9a9bc11331.webp) repeat 0 0 / calc(404 * var(--u)) calc(172 * var(--u)),
+    rgba(176, 155, 120, 0.16);
+  background-origin: content-box;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.mx-wordmark::after {
+  -webkit-text-fill-color: transparent;
+}
+@media (max-width: 767px) {
+  .mx-wordmark {
+    background-size:
+      calc(202 * var(--u)) calc(86 * var(--u)),
+      auto;
   }
 }
-@media (max-width: 767px) and (hover: none) {
-  .ao-ft__co:hover:not(:focus):not(:active) .ao-ft__doodle {
+
+/* Touch screens have no hover: the gold light sweeps across the whole wordmark every few seconds */
+@keyframes mx-wm-sweep {
+  0% {
+    --wx: -25%;
+    opacity: 0;
+  }
+  6% {
+    opacity: 1;
+  }
+  40% {
+    opacity: 1;
+  }
+  46% {
+    --wx: 125%;
+    opacity: 0;
+  }
+  100% {
+    --wx: 125%;
     opacity: 0;
   }
 }
-
+@media (hover: none) {
+  .mx-wordmark::after {
+    --wy: 50%;
+    animation: mx-wm-sweep 5s ease-in-out 1s infinite;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
-  .ao-ft__brand-txt,
-  .ao-ft__co-name,
+  .mx-wordmark::after {
+    animation: none;
+  }
   .ao-ft__doodle,
   .ao-ft__doodle-arrow {
     transition: none;
-  }
-}
-
-/* The phone footer is taller now (stacked layout): on short screens let it scroll normally instead of
-   sticking under the page, so its top (brand name) can never be cut off. */
-@media (max-width: 767px) and (max-height: 700px) {
-  .mx-foot--reveal {
-    position: relative;
   }
 }

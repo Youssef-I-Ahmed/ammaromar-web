@@ -901,6 +901,19 @@ html[dir='rtl'] .mx-fcta__title {
   background: transparent;
 }
 
+/* (3) faint geometric pattern behind the footer, fading in from the top */
+.mx-foot--pattern::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url(/assets/vector-9a9bc11331.webp) repeat 0 0 / calc(606 * var(--u)) calc(258 * var(--u));
+  opacity: 0.14;
+  -webkit-mask: linear-gradient(to bottom, transparent, #000 45%);
+  mask: linear-gradient(to bottom, transparent, #000 45%);
+}
+
 /* (5) small touches: gold social icons, copyright line, back to top */
 .mx-foot--extras .ao-ft__social a:hover {
   color: #b8925a;
@@ -1039,6 +1052,9 @@ html[dir='rtl'] .mx-fcta__title {
   .mx-wordmark,
   .mx-wordmark::after {
     font-size: calc(41 * var(--u));
+  }
+  .mx-foot--pattern::before {
+    background-size: calc(303 * var(--u)) calc(129 * var(--u));
   }
 }
 @media (prefers-reduced-motion: reduce) {
