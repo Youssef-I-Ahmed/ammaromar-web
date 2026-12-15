@@ -64,10 +64,9 @@ export const MOTION = {
   /** Footer brand and links reveal. */
   footerReveal: true,
   /**
-   * Footer ideas: all five are on so you can compare, switch off the ones you don't want.
+   * Footer ideas: all are on so you can compare, switch off the ones you don't want.
    * revealFooter: the page slides up and uncovers a footer that waits underneath (laptop/desktop only).
    * wordmark: huge "AMMAR OMAR" across the bottom; a gold light follows the mouse over the letters.
-   * pattern: the site's geometric pattern, very faint, behind the footer.
    * ctaBand: "Let's connect" band with the Start Your Journey button right before the footer (not on Contact).
    * extras: social icons turn gold on hover, copyright line, Back to top button.
    * boldBrand: bigger left block (AO mark + larger name, tagline and icons) so it balances the link columns.
@@ -75,7 +74,6 @@ export const MOTION = {
   footer: {
     revealFooter: true,
     wordmark: true,
-    pattern: true,
     ctaBand: true,
     extras: true,
     boldBrand: true,

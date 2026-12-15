@@ -5,7 +5,7 @@ import { MOTION } from '@/lib/motion-config';
 import { pathOf, type Lang, type PageKey } from '@/lib/site';
 
 /**
- * The footer and the five optional footer ideas (switches in lib/motion-config.ts → MOTION.footer).
+ * The footer and the optional footer ideas (switches in lib/motion-config.ts → MOTION.footer).
  * The original footer markup (FooterContent) is untouched; everything new wraps around it.
  */
 const T = {
@@ -36,7 +36,6 @@ export default function SiteFooter({ lang, page }: { lang: Lang; page: PageKey }
   const cls = [
     'mx-foot',
     f.revealFooter && 'mx-foot--reveal',
-    f.pattern && 'mx-foot--pattern',
     f.extras && 'mx-foot--extras',
     f.boldBrand && 'mx-foot--bold',
   ]
