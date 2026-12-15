@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import './site.css';
 import './fixes.css';
+import './footer.css';
 
 export const metadata: Metadata = { title: '404 — Ammar Omar', robots: { index: false } };
 

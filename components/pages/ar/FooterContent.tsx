@@ -1,5 +1,6 @@
 /* Shared footer, converted from the original HTML export. */
 import Link from 'next/link';
+import FooterCompanies from '@/components/FooterCompanies';
 
 export default function FooterContent() {
   return (
@@ -73,33 +74,7 @@ export default function FooterContent() {
         <nav className="ao-ft__nav" aria-label="تذييل الصفحة">
           <div className="ao-ft__col">
             <h4>الشركات</h4>
-            <Link href="/ar/companies#group" prefetch={false}>
-              Connected Group
-            </Link>
-            <Link href="/ar/companies#capital" prefetch={false}>
-              Connected Capital
-            </Link>
-            <Link href="/ar/companies#ventures" prefetch={false}>
-              Connected Ventures
-            </Link>
-            <Link href="/ar/companies#systems" prefetch={false}>
-              Connected Systems
-            </Link>
-            <Link href="/ar/companies#identity" prefetch={false}>
-              Connected Identity
-            </Link>
-            <Link href="/ar/companies#potential" prefetch={false}>
-              Connected Potential
-            </Link>
-            <Link href="/ar/companies#conversions" prefetch={false}>
-              Connected Conversions
-            </Link>
-            <Link href="/ar/companies#knowledge" prefetch={false}>
-              Connected Knowledge
-            </Link>
-            <Link href="/ar/companies#flow" prefetch={false}>
-              Connected Flow
-            </Link>
+            <FooterCompanies lang="ar" />
           </div>
           <div className="ao-ft__col">
             <h4>الدعم</h4>

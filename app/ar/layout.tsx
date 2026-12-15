@@ -3,6 +3,7 @@ import RootDocument from '@/components/RootDocument';
 import { rootMetadata, rootViewport } from '@/lib/root-metadata';
 import '../site.css';
 import '../fixes.css';
+import '../footer.css';
 
 export const metadata = rootMetadata('ar');
 export const viewport = rootViewport;
