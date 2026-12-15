@@ -1,60 +1,42 @@
-/* ================= Footer: company hover patterns + doodles, patterned wordmark =================
-   Everything else in the footer is unchanged. Company pattern tiles: /public/assets/ft-pat/<id>.svg */
+/* ================= Footer: company hover colour + doodles, wordmark pattern on hover =================
+   Everything else in the footer is unchanged. */
 
-/* ---------- 1. Company links: on hover the name fills with the company pattern ---------- */
+/* ---------- 1. Company links: on hover the name turns bold in the company colour ---------- */
 .ao-ft__co[data-co='group'] {
   --c: #9c845d;
   --tint: #e3d8c4;
-  --pat: url(/assets/ft-pat/group.svg);
-  --ps: 0.5em;
 }
 .ao-ft__co[data-co='capital'] {
   --c: #173f35;
   --tint: #c9d6d1;
-  --pat: url(/assets/ft-pat/capital.svg);
-  --ps: 1em;
 }
 .ao-ft__co[data-co='ventures'] {
   --c: #33201a;
   --tint: #d6ccc8;
-  --pat: url(/assets/ft-pat/ventures.svg);
-  --ps: 0.7em;
 }
 .ao-ft__co[data-co='systems'] {
   --c: #151e89;
   --tint: #cdd0ef;
-  --pat: url(/assets/ft-pat/systems.svg);
-  --ps: 0.6em;
 }
 .ao-ft__co[data-co='identity'] {
   --c: #c08f22;
   --tint: #f3e3bb;
-  --pat: url(/assets/ft-pat/identity.svg);
-  --ps: 0.7em;
 }
 .ao-ft__co[data-co='potential'] {
   --c: #4c3c70;
   --tint: #d9d3ea;
-  --pat: url(/assets/ft-pat/potential.svg);
-  --ps: 0.66em;
 }
 .ao-ft__co[data-co='conversions'] {
   --c: #491017;
   --tint: #e6cfd1;
-  --pat: url(/assets/ft-pat/conversions.svg);
-  --ps: 0.85em;
 }
 .ao-ft__co[data-co='knowledge'] {
   --c: #034545;
   --tint: #c4ece0;
-  --pat: url(/assets/ft-pat/knowledge.svg);
-  --ps: 0.72em;
 }
 .ao-ft__co[data-co='flow'] {
   --c: #505a60;
   --tint: #d7dadc;
-  --pat: url(/assets/ft-pat/flow.svg);
-  --ps: 0.9em;
 }
 
 .ao-ft__col a.ao-ft__co {
@@ -79,11 +61,7 @@
 }
 .ao-ft__co:is(:hover, :focus-visible) .ao-ft__co-name {
   font-weight: 800;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-  background: var(--pat) repeat 0 50% / var(--ps) auto, var(--c);
-  -webkit-background-clip: text;
-  background-clip: text;
+  color: var(--c);
 }
 
 /* ---------- 2. Doodle badge with the one-line description, beside the name ---------- */
@@ -159,34 +137,36 @@
   }
 }
 
-/* ---------- 3. Big AMMAR OMAR: letters filled with the site's geometric pattern ---------- */
+/* ---------- 3. Big AMMAR OMAR: plain letters; the geometric pattern shows only under the mouse ---------- */
 @property --wx {
   syntax: '<percentage>';
   inherits: true;
   initial-value: 50%;
 }
-.mx-wordmark {
-  color: transparent;
-  -webkit-text-fill-color: transparent;
+.mx-wordmark::after {
   background:
     url(/assets/vector-9a9bc11331.webp) repeat 0 0 / calc(404 * var(--u)) calc(172 * var(--u)),
-    rgba(176, 155, 120, 0.16);
-  background-origin: content-box;
+    rgba(176, 155, 120, 0.45);
   -webkit-background-clip: text;
   background-clip: text;
-}
-.mx-wordmark::after {
   -webkit-text-fill-color: transparent;
+  -webkit-mask: radial-gradient(
+    calc(260 * var(--u)) circle at var(--wx, 50%) var(--wy, 50%),
+    #000 0%,
+    #000 35%,
+    transparent 70%
+  );
+  mask: radial-gradient(calc(260 * var(--u)) circle at var(--wx, 50%) var(--wy, 50%), #000 0%, #000 35%, transparent 70%);
 }
 @media (max-width: 767px) {
-  .mx-wordmark {
+  .mx-wordmark::after {
     background-size:
       calc(202 * var(--u)) calc(86 * var(--u)),
       auto;
   }
 }
 
-/* Touch screens have no hover: the gold light sweeps across the whole wordmark every few seconds */
+/* Touch screens have no hover: the pattern spot sweeps across the whole wordmark every 5 seconds */
 @keyframes mx-wm-sweep {
   0% {
     --wx: -25%;
