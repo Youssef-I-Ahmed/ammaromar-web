@@ -1,42 +1,33 @@
-/* ================= Footer: company hover colour + doodles, wordmark pattern on hover =================
+/* ================= Footer: company hover colour, wordmark pattern on hover =================
    Everything else in the footer is unchanged. */
 
 /* ---------- 1. Company links: on hover the name turns bold in the company colour ---------- */
 .ao-ft__co[data-co='group'] {
   --c: #9c845d;
-  --tint: #e3d8c4;
 }
 .ao-ft__co[data-co='capital'] {
   --c: #173f35;
-  --tint: #c9d6d1;
 }
 .ao-ft__co[data-co='ventures'] {
   --c: #33201a;
-  --tint: #d6ccc8;
 }
 .ao-ft__co[data-co='systems'] {
   --c: #151e89;
-  --tint: #cdd0ef;
 }
 .ao-ft__co[data-co='identity'] {
   --c: #c08f22;
-  --tint: #f3e3bb;
 }
 .ao-ft__co[data-co='potential'] {
   --c: #4c3c70;
-  --tint: #d9d3ea;
 }
 .ao-ft__co[data-co='conversions'] {
   --c: #491017;
-  --tint: #e6cfd1;
 }
 .ao-ft__co[data-co='knowledge'] {
   --c: #034545;
-  --tint: #c4ece0;
 }
 .ao-ft__co[data-co='flow'] {
   --c: #505a60;
-  --tint: #d7dadc;
 }
 
 .ao-ft__col a.ao-ft__co {
@@ -62,79 +53,6 @@
 .ao-ft__co:is(:hover, :focus-visible) .ao-ft__co-name {
   font-weight: 800;
   color: var(--c);
-}
-
-/* ---------- 2. Doodle badge with the one-line description, beside the name ---------- */
-.ao-ft__doodle {
-  position: absolute;
-  top: 50%;
-  right: calc(100% + 40 * var(--u));
-  z-index: 2;
-  width: max-content;
-  max-width: calc(190 * var(--u));
-  padding: calc(7 * var(--u)) calc(13 * var(--u)) calc(8 * var(--u));
-  font-weight: 500;
-  font-size: max(12px, calc(12.5 * var(--u)));
-  line-height: 1.35;
-  letter-spacing: 0;
-  white-space: normal;
-  text-align: left;
-  color: var(--c);
-  -webkit-text-fill-color: currentColor;
-  background: #fbf8f2;
-  border: 1.8px solid var(--c);
-  border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px;
-  box-shadow: calc(4 * var(--u)) calc(4 * var(--u)) 0 var(--tint);
-  opacity: 0;
-  transform: translateY(-50%) rotate(-2.5deg) scale(0.86);
-  transform-origin: 100% 50%;
-  pointer-events: none;
-  transition:
-    opacity 0.25s,
-    transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
-}
-.ao-ft__doodle-arrow {
-  position: absolute;
-  top: 50%;
-  left: calc(100% + 3 * var(--u));
-  width: calc(36 * var(--u));
-  height: calc(22 * var(--u));
-  margin-top: calc(-10 * var(--u));
-  fill: none;
-  stroke: var(--c);
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-dasharray: 60;
-  stroke-dashoffset: 60;
-  transition: stroke-dashoffset 0.5s 0.12s ease-out;
-}
-.ao-ft__co:is(:hover, :focus-visible) .ao-ft__doodle {
-  opacity: 1;
-  transform: translateY(-50%) rotate(-2.5deg) scale(1);
-}
-.ao-ft__co:is(:hover, :focus-visible) .ao-ft__doodle-arrow {
-  stroke-dashoffset: 0;
-}
-@media (max-width: 767px) {
-  /* phone: the badge pops up above the name */
-  .ao-ft__doodle {
-    top: auto;
-    right: auto;
-    bottom: calc(100% + 5px);
-    inset-inline-end: 0;
-    max-width: calc(200 * var(--u));
-    padding: 5px 10px 6px;
-    font-size: 11px;
-    transform: rotate(-2deg) scale(0.86);
-    transform-origin: 50% 100%;
-  }
-  .ao-ft__co:is(:hover, :focus-visible) .ao-ft__doodle {
-    transform: rotate(-2deg) scale(1);
-  }
-  .ao-ft__doodle-arrow {
-    display: none;
-  }
 }
 
 /* ---------- 3. Big AMMAR OMAR: plain letters; the geometric pattern shows only under the mouse ---------- */
@@ -196,9 +114,5 @@
 @media (prefers-reduced-motion: reduce) {
   .mx-wordmark::after {
     animation: none;
-  }
-  .ao-ft__doodle,
-  .ao-ft__doodle-arrow {
-    transition: none;
   }
 }
