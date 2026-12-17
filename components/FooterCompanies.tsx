@@ -1,5 +1,5 @@
-/* Companies list in the footer: on hover each name turns bold in its company colour
-   and a hand-drawn badge with its one-line description appears beside it on hover / focus. */
+/* Companies list in the footer: on hover each name turns bold in its company colour.
+   `line` (one-line description) is kept as data but not shown. */
 import Link from 'next/link';
 import type { Lang } from '@/lib/site';
 
@@ -23,12 +23,6 @@ export default function FooterCompanies({ lang }: { lang: Lang }) {
         <Link key={c.id} className="ao-ft__co" data-co={c.id} href={`${base}#${c.id}`} prefetch={false}>
           <span className="ao-ft__co-name" data-text={c.name}>
             {c.name}
-          </span>
-          <span className="ao-ft__doodle" dir="ltr">
-            <span className="ao-ft__doodle-txt">{c.line}</span>
-            <svg className="ao-ft__doodle-arrow" viewBox="0 0 40 24" aria-hidden="true">
-              <path d="M2 18c8-1 16-5 22-11M24 7c-.5 3 0 5 .8 7M24 7c-3 .3-5 1.2-6.6 2.4" />
-            </svg>
           </span>
         </Link>
       ))}
