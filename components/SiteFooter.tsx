@@ -40,6 +40,7 @@ export default function SiteFooter({ lang, page }: { lang: Lang; page: PageKey }
     f.extras && 'mx-foot--extras',
     f.boldBrand && 'mx-foot--bold',
     MOTION.standard.footerSizes && 'mx-foot--std',
+    MOTION.standard.footerWord && 'mx-foot--word',
     MOTION.standard.hoverLoop8 && 'mx-foot--loop8',
   ]
     .filter(Boolean)
