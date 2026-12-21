@@ -288,22 +288,21 @@
 }
 
 .mx-lang {
+  /* the language pill of Connected Group: 500 at 12, padding 10 / 16, 40 from the edge */
   position: absolute;
   top: 50%;
-  right: calc(30 * var(--u));
+  right: calc(40 * var(--hu));
   transform: translateY(-50%);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 44px;
-  height: 36px;
-  padding: 0 14px;
+  padding: calc(10 * var(--hu)) calc(16 * var(--hu));
   border-radius: 999px;
   background: rgba(37, 39, 41, 0.06);
   color: #252729;
   font:
-    500 14px/1 'Inter',
-    sans-serif;
+    500 calc(12 * var(--hu)) / 1 'Inter',
+    sans-serif; /* Arabic letters come from Alexandria (see the @font-face above), as on Connected Group */
   text-decoration: none;
   transition:
     background-color 0.25s,
@@ -321,8 +320,8 @@
     right: auto;
     left: 50%;
     transform: translate(-50%, -50%);
-    height: 32px;
-    font-size: 13px;
+    padding: calc(10 * var(--hm)) calc(16 * var(--hm));
+    font-size: calc(12 * var(--hm));
   }
 }
 
