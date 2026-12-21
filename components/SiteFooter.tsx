@@ -39,6 +39,8 @@ export default function SiteFooter({ lang, page }: { lang: Lang; page: PageKey }
     f.pattern && 'mx-foot--pattern',
     f.extras && 'mx-foot--extras',
     f.boldBrand && 'mx-foot--bold',
+    MOTION.standard.footerSizes && 'mx-foot--std',
+    MOTION.standard.hoverLoop8 && 'mx-foot--loop8',
   ]
     .filter(Boolean)
     .join(' ');

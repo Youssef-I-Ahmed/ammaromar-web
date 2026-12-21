@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { MOTION } from '@/lib/motion-config';
 import { nav, pathOf, UI, type Lang, type PageKey } from '@/lib/site';
 
 export default function Header({ current, lang }: { current: PageKey; lang: Lang }) {
@@ -14,8 +15,10 @@ export default function Header({ current, lang }: { current: PageKey; lang: Lang
       {t.switchTo}
     </a>
   );
+  const std = MOTION.standard;
+  const cls = ['ao-hd', std.activeTab === 'soft' && 'ao-hd--soft', std.fullMenu && 'ao-hd--full'].filter(Boolean).join(' ');
   return (
-    <header className="ao-hd">
+    <header className={cls}>
       <div className="ao-hd__in">
         <Link className="ao-hd__logo" href={pathOf('home', lang)} prefetch={false} aria-label={t.home}>
           <img
@@ -41,8 +44,13 @@ export default function Header({ current, lang }: { current: PageKey; lang: Lang
           <span></span>
         </button>
         <nav className="ao-menu" id={`ao-menu-${current}`} aria-label={t.mobile}>
-          <button className="ao-menu__close" type="button" aria-label={t.close}></button>
+          <button className="ao-menu__close" type="button" aria-label={t.close} data-open={t.open}></button>
           {links}
+          {std.fullMenu && (
+            <a className="ao-menu__lang" href={pathOf(current, other)} hrefLang={other} lang={other} aria-label={t.switchLabel}>
+              {other === 'ar' ? t.switchTo : 'English'}
+            </a>
+          )}
         </nav>
       </div>
     </header>

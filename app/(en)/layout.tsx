@@ -4,6 +4,7 @@ import { rootMetadata, rootViewport } from '@/lib/root-metadata';
 import '../site.css';
 import '../fixes.css';
 import '../footer.css';
+import '../standard.css';
 
 export const metadata = rootMetadata('en');
 export const viewport = rootViewport;
