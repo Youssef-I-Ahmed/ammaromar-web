@@ -181,6 +181,10 @@
   outline-offset: 3px;
 }
 .ao-hd {
+  /* Header sizes are shared with Connected Group and Connected Systems: --hu is Connected Group's header unit
+     (design units of the 1280 frame), --hm the phone unit (a 390 wide screen). */
+  --hu: min(calc(var(--vw, 100vw) / 1280), max(0.9px, min(1.2px, 100vh / 812)));
+  --hm: calc(var(--vw, 100vw) / 390);
   position: fixed;
   inset: 0 0 auto 0;
   z-index: 1000;
@@ -192,11 +196,11 @@
 .ao-hd__in {
   position: relative;
   margin: 0 auto;
-  height: calc(107 * var(--u));
+  height: calc(119 * var(--hu));
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 calc(30 * var(--u));
+  padding: 0 calc(40 * var(--hu)) 0 calc(30 * var(--hu));
   transition: height 0.3s var(--ease);
 }
 .ao-hd.is-scrolled {
@@ -206,7 +210,7 @@
   box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06);
 }
 .ao-hd.is-scrolled .ao-hd__in {
-  height: calc(82 * var(--u));
+  height: calc(82 * var(--hu));
 }
 .ao-hd.is-scrolled .ao-hd__nav {
   -webkit-backdrop-filter: none;
@@ -214,7 +218,7 @@
 }
 .ao-hd__logo {
   display: block;
-  width: calc(87 * var(--u));
+  width: calc(77 * var(--hu));
   transition: opacity 0.2s;
 }
 .ao-hd__logo img {
@@ -230,9 +234,10 @@
   transform: translateX(-50%);
   display: flex;
   align-items: center;
-  gap: calc(40 * var(--u));
-  padding: calc(16 * var(--u)) calc(40 * var(--u));
-  border-radius: calc(40 * var(--u));
+  gap: calc(40 * var(--hu));
+  height: calc(47 * var(--hu));
+  padding: 0 calc(40 * var(--hu));
+  border-radius: calc(40 * var(--hu));
   background: rgba(0, 0, 0, 0.05);
   -webkit-backdrop-filter: blur(35px);
   backdrop-filter: blur(35px);
@@ -241,10 +246,9 @@
   display: inline-block;
   transition: transform 0.111s cubic-bezier(0.55, 0.055, 0.675, 0.19);
   position: relative;
-  font-weight: 500;
-  font-size: calc(16 * var(--u));
-  line-height: 1.45;
-  letter-spacing: -0.005em;
+  font-weight: 400;
+  font-size: calc(12 * var(--hu));
+  line-height: calc(15 * var(--hu));
   text-transform: uppercase;
   color: #000;
   white-space: nowrap;
@@ -541,31 +545,30 @@
   .ao-view--m {
     display: block;
   }
-  .ao-hd__in {
-    height: calc(66 * var(--u));
-    padding: 0 calc(20 * var(--u)) 0 calc(30 * var(--u));
-  }
+  .ao-hd__in,
   .ao-hd.is-scrolled .ao-hd__in {
-    height: calc(58 * var(--u));
+    height: calc(88 * var(--hm));
+    padding: 0 calc(20 * var(--hm));
   }
   .ao-hd__logo {
-    width: calc(45 * var(--u));
+    width: calc(64 * var(--hm));
   }
   .ao-hd__nav,
   .ao-hd__act {
     display: none;
   }
   .ao-hd__burger {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: calc(5 * var(--u));
-    width: calc(54 * var(--u));
-    height: calc(38 * var(--u));
-    padding: 0 calc(14 * var(--u));
+    display: grid;
+    place-content: center;
+    gap: calc(5 * var(--hm));
+    width: calc(44 * var(--hm));
+    height: calc(44 * var(--hm));
+    padding: 0;
     border: 0;
-    border-radius: 100px;
-    background: transparent;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.35);
+    -webkit-backdrop-filter: blur(35px);
+    backdrop-filter: blur(35px);
     cursor: pointer;
     transition: background-color 0.2s;
   }
@@ -582,7 +585,8 @@
   }
   .ao-hd__burger span {
     display: block;
-    height: calc(3 * var(--u));
+    width: calc(20 * var(--hm));
+    height: 2px;
     border-radius: 2px;
     background: var(--ink);
   }
