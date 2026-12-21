@@ -14,6 +14,21 @@ export const MOTION = {
   headerAutoHide: true,
   /** Thin reading-progress line at the top. */
   progressBar: true,
+  /**
+   * Shared site standard (docs/SITE-STANDARDS.md in connectedgroup-web), in app/standard.css:
+   * activeTab: 'soft' = soft tinted pill behind the current tab, 'line' = the old 1.5px line. 'soft' also sets hover to 1.1 (was 1.15).
+   * fullMenu: phone menu fills the screen, the burger turns into an X, the language button is at its bottom. false = the old small card.
+   * footerSizes: top row of the desktop footer in the shared sizes (name 49px, columns 268 / 55).
+   * footerWord: the big AMMAR OMAR has the same letter size as Connected Group's (117 desktop, 30.3 phone, name 12.4 on phones). false = as wide as it (158 / 41 / 17).
+   * hoverLoop8: touch screens play the wordmark light and the company colours every 8s. false = the light only, every 5s.
+   */
+  standard: {
+    activeTab: 'soft' as 'soft' | 'line',
+    fullMenu: true,
+    footerSizes: true,
+    footerWord: true,
+    hoverLoop8: true,
+  },
   /** Long paragraphs fill in word by word while scrolling (Story / About). Off: felt like too much. */
   inkReveal: false,
   /** Buttons lean toward the mouse (desktop only). Off: felt like too much. */

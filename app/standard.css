@@ -1,0 +1,255 @@
+/* ================= Shared site standard =================
+   Sizes and behaviour every site takes from Connected Group (docs/SITE-STANDARDS.md in connectedgroup-web).
+   Switches: MOTION.standard in lib/motion-config.ts. */
+
+/* ---------- Active tab: a soft gold pill behind the word (33 high, 14 each side); hover scales 1.1 ---------- */
+.ao-hd--soft .ao-hd__nav a {
+  isolation: isolate;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.ao-hd--soft .ao-hd__nav a:hover {
+  transform: scale(1.1);
+}
+.ao-hd--soft .ao-hd__nav a::after {
+  content: none;
+}
+.ao-hd--soft .ao-hd__nav a[aria-current]::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: calc(-9 * var(--hu)) calc(-14 * var(--hu));
+  border-radius: 999px;
+  background: rgba(176, 155, 120, 0.38);
+}
+
+/* ---------- Phone menu: full screen, 22px links, language button at the bottom ---------- */
+.ao-menu__lang {
+  display: none;
+}
+@media (max-width: 767px) {
+  .ao-hd--full .mx-lang,
+  .ao-hd--full .ao-menu__close {
+    display: none;
+  }
+  .ao-hd--full .ao-hd__logo,
+  .ao-hd--full .ao-hd__burger {
+    position: relative;
+    z-index: 2;
+  }
+  .ao-hd--full .ao-menu {
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+    width: auto;
+    height: 100vh;
+    height: 100dvh;
+    padding: calc(110 * var(--hm)) calc(28 * var(--hm)) calc(40 * var(--hm));
+    gap: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: var(--page-bg, #ece7df);
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    transform: none;
+    transition:
+      opacity 0.35s ease,
+      visibility 0.35s;
+  }
+  .ao-hd--full .ao-menu a:not(.ao-menu__lang) {
+    display: block;
+    flex: none;
+    height: auto;
+    padding: calc(14 * var(--hm)) 0;
+    border-radius: 0;
+    border-bottom: 1px solid rgba(176, 155, 120, 0.35);
+    background: none;
+    color: #252729;
+    font:
+      800 calc(22 * var(--hm)) / 1.21 'Alexandria',
+      sans-serif;
+    letter-spacing: -0.01em;
+    opacity: 0;
+    translate: 0 calc(12 * var(--hm));
+    transition:
+      opacity 0.4s,
+      translate 0.4s;
+  }
+  .ao-hd--full .ao-menu.is-open a:not(.ao-menu__lang) {
+    opacity: 1;
+    translate: 0 0;
+  }
+  .ao-hd--full .ao-menu a:nth-of-type(2) {
+    transition-delay: 45ms;
+  }
+  .ao-hd--full .ao-menu a:nth-of-type(3) {
+    transition-delay: 90ms;
+  }
+  .ao-hd--full .ao-menu a:nth-of-type(4) {
+    transition-delay: 135ms;
+  }
+  .ao-hd--full .ao-menu a:nth-of-type(5) {
+    transition-delay: 180ms;
+  }
+  .ao-hd--full .ao-menu a:nth-of-type(6) {
+    transition-delay: 225ms;
+  }
+  .ao-hd--full .ao-menu a[aria-current] {
+    color: #9c845d;
+  }
+  .ao-hd--full .ao-menu__lang {
+    display: inline-flex;
+    flex: none;
+    align-self: flex-start;
+    height: auto;
+    margin-top: auto;
+    padding: calc(10 * var(--hm)) calc(20 * var(--hm));
+    border-radius: 999px;
+    background: #b09b78;
+    color: #fff;
+    font:
+      500 calc(15 * var(--hm)) / 1.25 'Inter',
+      'Alexandria',
+      sans-serif;
+    text-transform: none;
+  }
+  .ao-hd--full .ao-menu__lang:hover {
+    background: #9c845d;
+  }
+  /* the burger's three lines fold into an X */
+  .ao-hd--full .ao-hd__burger span {
+    transition:
+      transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+      opacity 0.2s;
+  }
+  .ao-hd--full.is-menu .ao-hd__burger span:nth-child(1) {
+    transform: translateY(calc(5 * var(--hm) + 2px)) rotate(45deg);
+  }
+  .ao-hd--full.is-menu .ao-hd__burger span:nth-child(2) {
+    opacity: 0;
+  }
+  .ao-hd--full.is-menu .ao-hd__burger span:nth-child(3) {
+    transform: translateY(calc(-5 * var(--hm) - 2px)) rotate(-45deg);
+  }
+  html.ao-menu-open {
+    overflow: hidden;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ao-hd--full .ao-menu,
+  .ao-hd--full .ao-menu a {
+    transition: none !important;
+  }
+}
+
+/* ---------- Desktop footer, top row: 1177 wide, columns 1fr / 268 / 55, name 49px; plain px from 1280 up ---------- */
+@media (min-width: 768px) {
+  .mx-foot--std .ao-ft {
+    --u: min(1px, calc(var(--vw, 100vw) / 1280));
+  }
+  .mx-foot--std .ao-ft__in {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) calc(268 * var(--u)) calc(55 * var(--u));
+    gap: 0;
+  }
+  .mx-foot--std .ao-ft__nav {
+    display: contents;
+  }
+  .mx-foot--std .ao-ft__col {
+    width: auto;
+    padding-top: calc(7 * var(--u));
+  }
+  .mx-foot--std .ao-ft__col h4 {
+    padding-bottom: calc(12 * var(--u));
+  }
+  .mx-foot--std .ao-ft__brand {
+    font-size: calc(49 * var(--u));
+  }
+  .mx-foot--std .ao-ft__tag {
+    margin-top: calc(15 * var(--u));
+  }
+  .mx-foot--std .ao-ft__social {
+    margin-top: calc(40 * var(--u));
+  }
+}
+
+/* ---------- Big wordmark: same letter size as CONNECTED GROUP, not the same width ---------- */
+.mx-foot--word .mx-wordmark {
+  font-size: calc(117 * var(--u));
+}
+@media (max-width: 767px) {
+  .mx-foot--word .mx-wordmark {
+    font-size: calc(30.3 * var(--u));
+  }
+  .mx-foot--word .ao-ft__brand {
+    font-size: calc(12.4 * var(--u));
+  }
+}
+
+/* ---------- Touch screens: what hover plays on desktop plays by itself every 8 seconds ---------- */
+@keyframes mx-wm-sweep-8 {
+  0% {
+    --wx: -25%;
+    opacity: 0;
+  }
+  4% {
+    opacity: 1;
+  }
+  25% {
+    opacity: 1;
+  }
+  29% {
+    --wx: 125%;
+    opacity: 0;
+  }
+  100% {
+    --wx: 125%;
+    opacity: 0;
+  }
+}
+@keyframes mx-co-pass {
+  0%,
+  9%,
+  100% {
+    color: inherit;
+    font-weight: inherit;
+  }
+  2%,
+  7% {
+    color: var(--c);
+    font-weight: 800;
+  }
+}
+@media (hover: none) and (prefers-reduced-motion: no-preference) {
+  .mx-foot--loop8 .mx-wordmark::after {
+    animation: mx-wm-sweep-8 8s ease-in-out 1s infinite;
+  }
+  .mx-foot--loop8 .ao-ft__co-name {
+    animation: mx-co-pass 8s ease calc(4.2s + var(--i, 0) * 0.45s) infinite;
+  }
+  .ao-ft__co:nth-of-type(2) {
+    --i: 1;
+  }
+  .ao-ft__co:nth-of-type(3) {
+    --i: 2;
+  }
+  .ao-ft__co:nth-of-type(4) {
+    --i: 3;
+  }
+  .ao-ft__co:nth-of-type(5) {
+    --i: 4;
+  }
+  .ao-ft__co:nth-of-type(6) {
+    --i: 5;
+  }
+  .ao-ft__co:nth-of-type(7) {
+    --i: 6;
+  }
+  .ao-ft__co:nth-of-type(8) {
+    --i: 7;
+  }
+  .ao-ft__co:nth-of-type(9) {
+    --i: 8;
+  }
+}
