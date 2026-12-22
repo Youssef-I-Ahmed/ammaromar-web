@@ -13,7 +13,6 @@ export const rootMetadata = (lang: Lang): Metadata => ({
     images: [{ url: '/og.jpg', width: 1200, height: 630, alt: lang === 'ar' ? 'د. عمار عمر' : 'Dr. Ammar Omar' }],
   },
   twitter: { card: 'summary_large_image' },
-  icons: { icon: '/assets/logo-mark.svg' },
 });
 
 export const rootViewport: Viewport = { themeColor: '#ece7df' };

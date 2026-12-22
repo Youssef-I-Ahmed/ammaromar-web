@@ -22,6 +22,20 @@
   background: rgba(176, 155, 120, 0.38);
 }
 
+/* ---------- Arabic: the header is mirrored, logo on the right and language button on the left ---------- */
+html[dir='rtl'] .ao-hd--full .ao-hd__in {
+  direction: rtl;
+}
+@media (min-width: 768px) {
+  html[dir='rtl'] .ao-hd--full .ao-hd__in {
+    padding: 0 calc(30 * var(--hu)) 0 calc(40 * var(--hu));
+  }
+  html[dir='rtl'] .ao-hd--full .mx-lang {
+    right: auto;
+    left: calc(40 * var(--hu));
+  }
+}
+
 /* ---------- Phone menu: full screen, 22px links, language button at the bottom ---------- */
 .ao-menu__lang {
   display: none;
@@ -67,7 +81,8 @@
     background: none;
     color: #252729;
     font:
-      800 calc(22 * var(--hm)) / 1.21 'Alexandria',
+      800 calc(22 * var(--hm)) / 1.21 'Inter',
+      'Alexandria',
       sans-serif;
     letter-spacing: -0.01em;
     opacity: 0;
@@ -75,6 +90,9 @@
     transition:
       opacity 0.4s,
       translate 0.4s;
+  }
+  html[lang='ar'] .ao-hd--full .ao-menu a:not(.ao-menu__lang) {
+    font-family: 'Alexandria', sans-serif;
   }
   .ao-hd--full .ao-menu.is-open a:not(.ao-menu__lang) {
     opacity: 1;

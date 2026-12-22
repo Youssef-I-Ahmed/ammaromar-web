@@ -259,10 +259,57 @@
 
 /* Arabic glyphs: Inter / Poppins / Alexandria have no Arabic, so Arabic characters fall back
    to Alexandria Arabic automatically (unicode-range: only downloaded on Arabic pages). */
+/* One face per weight, matching the Latin files in site.css: Chrome picks the face with the exact weight first,
+   so a single '100 900' face was never used and Arabic fell to the system font. */
 @font-face {
   font-family: 'Inter';
   src: url('/fonts/alexandria-arabic.woff2') format('woff2');
-  font-weight: 100 900;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range:
+    U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F,
+    U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/alexandria-arabic.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+  unicode-range:
+    U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F,
+    U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/alexandria-arabic.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+  unicode-range:
+    U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F,
+    U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/alexandria-arabic.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+  unicode-range:
+    U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F,
+    U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/alexandria-arabic.woff2') format('woff2');
+  font-weight: 800;
+  font-display: swap;
+  unicode-range:
+    U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F,
+    U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/alexandria-arabic.woff2') format('woff2');
+  font-weight: 900;
   font-display: swap;
   unicode-range:
     U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F,
@@ -271,7 +318,16 @@
 @font-face {
   font-family: 'Poppins';
   src: url('/fonts/alexandria-arabic.woff2') format('woff2');
-  font-weight: 100 900;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range:
+    U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F,
+    U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/alexandria-arabic.woff2') format('woff2');
+  font-weight: 500;
   font-display: swap;
   unicode-range:
     U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F,
@@ -280,7 +336,25 @@
 @font-face {
   font-family: 'Alexandria';
   src: url('/fonts/alexandria-arabic.woff2') format('woff2');
-  font-weight: 100 900;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range:
+    U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F,
+    U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: 'Alexandria';
+  src: url('/fonts/alexandria-arabic.woff2') format('woff2');
+  font-weight: 800;
+  font-display: swap;
+  unicode-range:
+    U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F,
+    U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: 'Alexandria';
+  src: url('/fonts/alexandria-arabic.woff2') format('woff2');
+  font-weight: 900;
   font-display: swap;
   unicode-range:
     U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F,
