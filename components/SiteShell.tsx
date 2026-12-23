@@ -45,7 +45,7 @@ export default function SiteShell({
     }
     const entering = !firstPage;
     const cleanups = [
-      mountSite(root, { typewriter: !MOTION.textReveal }),
+      mountSite(root, { navFold: MOTION.standard.navFold, typewriter: !MOTION.textReveal }),
       mountScroll(root, {
         ink: MOTION.inkReveal,
         hsAlign: MOTION.sectionTransitions ? 'top' : 'center',
