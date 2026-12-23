@@ -192,13 +192,21 @@ html[dir='rtl'] .ao-hd--full .ao-hd__in {
   }
 }
 
-/* ---------- Big wordmark: same letter size as CONNECTED GROUP, not the same width ---------- */
+/* ---------- Big wordmark: one letter size for every site, 117 and never past 8.09vw.
+   The name stays English on /ar, so its spacing stays too ---------- */
 .mx-foot--word .mx-wordmark {
-  font-size: calc(117 * var(--u));
+  font-size: min(calc(117 * var(--u)), 8.09vw);
+}
+/* the moving pattern is the same word drawn again: always the size of the word under it */
+.mx-foot--word .mx-wordmark::after {
+  font-size: inherit;
+}
+html[dir='rtl'] .mx-foot--word .mx-wordmark {
+  letter-spacing: -0.035em !important;
 }
 @media (max-width: 767px) {
   .mx-foot--word .mx-wordmark {
-    font-size: calc(30.3 * var(--u));
+    font-size: min(calc(30.3 * var(--u)), 8.09vw);
   }
   .mx-foot--word .ao-ft__brand {
     font-size: calc(12.4 * var(--u));
