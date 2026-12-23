@@ -365,6 +365,10 @@ html[dir='rtl'] .mx-foot--word .mx-wordmark {
     height: auto;
     overflow: visible;
   }
+  .ao-hd[data-folds] .fold-btn svg.left {
+    width: 52%;
+    margin-top: -7%;
+  }
   .ao-hd[data-folds] .fold-btn path {
     fill: var(--light);
     stroke: var(--light);
