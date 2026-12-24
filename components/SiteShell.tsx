@@ -47,7 +47,7 @@ export default function SiteShell({
     const cleanups = [
       mountSite(root, {
         navFold: MOTION.standard.navFold,
-        leftSide: MOTION.standard.leftSide,
+        foldMark: MOTION.standard.foldMark,
         typewriter: !MOTION.textReveal,
       }),
       mountScroll(root, {
