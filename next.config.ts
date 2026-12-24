@@ -35,11 +35,23 @@ const legacy: { source: string; destination: string }[] = [
   { source: '/home', destination: '/' },
 ];
 
+// Short links used in ads. 302 so browsers don't cache them and the target can change.
+const SHORT_LINKS: { source: string; destination: string }[] = [
+  {
+    source: '/aprytl1',
+    destination:
+      'https://form.typeform.com/to/dqTf2VVD?utm_source=youtube&utm_medium=paid_video&utm_campaign=YTL1-VSL-EDU-POF&utm_term=%7B%7Badset.name%7D%7D&utm_content=%7B%7Bad.name%7D%7D#fbclid=xxxxx&fbc=xxxxx&fbp=xxxxx&campaign_id=%7B%7Bcampaign.id%7D%7D&adset_id=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&ua=xxxxx',
+  },
+];
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   experimental: { globalNotFound: true },
   async redirects() {
-    return legacy.map((r) => ({ ...r, permanent: true }));
+    return [
+      ...SHORT_LINKS.map((r) => ({ ...r, statusCode: 302 as const })),
+      ...legacy.map((r) => ({ ...r, permanent: true })),
+    ];
   },
   async headers() {
     return [
