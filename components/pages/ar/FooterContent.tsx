@@ -8,7 +8,7 @@ export default function FooterContent() {
       <div className="ao-ft__in">
         {'\n'}
         <div className="ao-ft__left">
-          <div className="ao-ft__brand">عمار عمر</div>
+          <div className="ao-ft__brand">AMMAR OMAR</div>
           <p className="ao-ft__tag">فُكّ شفرة الحياة، واتصل بالمزيد!</p>
           {'\n'}
           <div className="ao-ft__social">

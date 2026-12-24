@@ -20,6 +20,8 @@ export const MOTION = {
    * fullMenu: phone menu fills the screen, the burger turns into an X, the language button is at its bottom. false = the old small card.
    * navFold: from 768px up, past the top the header folds into one round button in the corner and the pages pour out of it. false = headerAutoHide there too.
    * footerSizes: top row of the desktop footer in the shared sizes (name 49px, columns 268 / 55).
+   * footerRtl: Arabic footer from 768px up mirrored like Connected Flow's: brand far right, companies, Support far left; copyright right, Back to top left. false = the English order.
+   * footerRtlPhone: the same order on phones.
    * footerWord: the big AMMAR OMAR has the same letter size as Connected Group's (117 desktop, 30.3 phone, name 12.4 on phones). false = as wide as it (158 / 41 / 17).
    * hoverLoop8: touch screens play the wordmark light and the company colours every 8s. false = the light only, every 5s.
    */
@@ -28,6 +30,8 @@ export const MOTION = {
     fullMenu: true,
     navFold: true,
     footerSizes: true,
+    footerRtl: true,
+    footerRtlPhone: true,
     footerWord: true,
     hoverLoop8: true,
   },

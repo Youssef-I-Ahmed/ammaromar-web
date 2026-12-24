@@ -24,7 +24,7 @@ const T = {
     ctaText: 'أخبرنا إلى أين تريد أن تصل، وسنساعدك على فكّ شفرة الطريق إليه.',
     cta: 'ابدأ رحلتك',
     rights: 'جميع الحقوق محفوظة.',
-    name: 'عمار عمر',
+    name: 'Ammar Omar',
     top: 'العودة للأعلى',
   },
 } as const;
@@ -40,6 +40,8 @@ export default function SiteFooter({ lang, page }: { lang: Lang; page: PageKey }
     f.extras && 'mx-foot--extras',
     f.boldBrand && 'mx-foot--bold',
     MOTION.standard.footerSizes && 'mx-foot--std',
+    MOTION.standard.footerRtl && 'mx-foot--rtl',
+    MOTION.standard.footerRtlPhone && 'mx-foot--rtl-m',
     MOTION.standard.footerWord && 'mx-foot--word',
     MOTION.standard.hoverLoop8 && 'mx-foot--loop8',
   ]
@@ -61,7 +63,13 @@ export default function SiteFooter({ lang, page }: { lang: Lang; page: PageKey }
         {lang === 'ar' ? <FooterAr /> : <FooterEn />}
         {f.extras && (
           <div className="mx-fbar">
-            <span>{lang === 'ar' ? `${t.rights} © ${year} ${t.name}` : `© ${year} ${t.name}. ${t.rights}`}</span>
+            {lang === 'ar' ? (
+              <span>
+                {t.rights} <span className="mx-fbar__own">{`© ${year} ${t.name}`}</span>
+              </span>
+            ) : (
+              <span>{`© ${year} ${t.name}. ${t.rights}`}</span>
+            )}
             <button type="button" className="mx-totop" data-mx-totop="">
               {t.top}
               <svg viewBox="0 0 24 24" aria-hidden="true">
