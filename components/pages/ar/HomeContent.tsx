@@ -29,7 +29,7 @@ export default function HomeContent() {
             decoding="async"
             data-a="vector-abcaf9cb17.svg"
             style={{
-              left: 'calc(73 * var(--u))',
+              right: 'calc(73 * var(--u))',
               top: 'calc(196 * var(--u))',
               width: 'calc(1203 * var(--u))',
               height: 'calc(621 * var(--u))',
@@ -40,7 +40,7 @@ export default function HomeContent() {
             className="ao-t"
             data-tw="50,0,1"
             style={{
-              left: 'calc(69 * var(--u))',
+              right: 'calc(69 * var(--u))',
               top: 'calc(292.2 * var(--u))',
               width: 'calc(792 * var(--u))',
               fontFamily: "'Inter',sans-serif",
@@ -49,7 +49,7 @@ export default function HomeContent() {
               lineHeight: '1.1',
               textTransform: 'uppercase',
               color: '#252729',
-              textAlign: 'left',
+              textAlign: 'start',
               whiteSpace: 'pre-wrap',
             }}
           >
@@ -59,7 +59,7 @@ export default function HomeContent() {
           <div
             className="ao-t"
             style={{
-              left: 'calc(69 * var(--u))',
+              right: 'calc(69 * var(--u))',
               top: 'calc(431 * var(--u))',
               width: 'calc(885 * var(--u))',
               fontFamily: "'Inter',sans-serif",
@@ -67,7 +67,7 @@ export default function HomeContent() {
               fontSize: 'calc(19.5 * var(--u))',
               lineHeight: '1.45',
               color: 'rgba(0,0,0,0.55)',
-              textAlign: 'left',
+              textAlign: 'start',
               whiteSpace: 'pre-wrap',
             }}
           >
@@ -78,7 +78,7 @@ export default function HomeContent() {
             className="ao-btn ao-btn--pri"
             href="/ar/contact"
             style={{
-              left: 'calc(69 * var(--u))',
+              right: 'calc(69 * var(--u))',
               top: 'calc(501.03 * var(--u))',
               width: 'calc(360.86 * var(--u))',
               height: 'calc(62.97 * var(--u))',
@@ -109,7 +109,7 @@ export default function HomeContent() {
             <i
               className="ao-ap__s"
               style={{
-                left: 'calc(83 * var(--u))',
+                right: 'calc(83 * var(--u))',
                 top: 'calc(835 * var(--u))',
                 width: 'calc(1115 * var(--u))',
                 height: 'calc(598 * var(--u))',
@@ -120,7 +120,7 @@ export default function HomeContent() {
               className="ao-t"
               data-tw="50,0,1"
               style={{
-                left: 'calc(616 * var(--u))',
+                right: 'calc(628 * var(--u))',
                 top: 'calc(953 * var(--u))',
                 width: 'calc(453 * var(--u))',
                 fontFamily: "'Inter',sans-serif",
@@ -128,7 +128,7 @@ export default function HomeContent() {
                 fontSize: 'calc(46.74 * var(--u))',
                 lineHeight: '1.45',
                 color: '#000000',
-                textAlign: 'center',
+                textAlign: 'start',
                 whiteSpace: 'pre-wrap',
                 height: 'calc(91 * var(--u))',
                 display: 'flex',
@@ -136,13 +136,13 @@ export default function HomeContent() {
                 justifyContent: 'center',
               }}
             >
-              <span>عن د. عمار</span>
+              <span>عن د. Ammar</span>
             </h2>
             {'\n'}
             <div
               className="ao-t"
               style={{
-                left: 'calc(628 * var(--u))',
+                right: 'calc(628 * var(--u))',
                 top: 'calc(1083 * var(--u))',
                 width: 'calc(557 * var(--u))',
                 fontFamily: "'Inter',sans-serif",
@@ -159,7 +159,7 @@ export default function HomeContent() {
               }}
             >
               <span>
-                عمار عمر مُفكِّك لشفرات الحياة، أتقن فن العودة إلى المصدر وفهم كيف تعمل أبعاد الحياة فعلاً. بخبرة متعمقة
+                Ammar Omar مُفكِّك لشفرات الحياة، أتقن فن العودة إلى المصدر وفهم كيف تعمل أبعاد الحياة فعلاً. بخبرة متعمقة
                 تمتد 14 عاماً كمدرب في الأعمال والقيادة التنفيذية والثروة، يعمل مع المؤسسين والتنفيذيين والمهنيين على فك
                 شفرة المبادئ والأنماط والروابط الكامنة وراء أفكارهم ومشاعرهم وأهدافهم، ليصلوا إلى إشباع دائم. ومن خلال
                 التدريب الفردي والبرامج المصممة خصيصاً، يساعدهم على اتخاذ قرارات أوضح، وتنمية أعمالهم وثرواتهم، وربط
@@ -174,7 +174,7 @@ export default function HomeContent() {
               decoding="async"
               data-a="layer-1-284b3d4d1b.webp"
               style={{
-                left: 'calc(82 * var(--u))',
+                right: 'calc(82 * var(--u))',
                 top: 'calc(827 * var(--u))',
                 width: 'calc(538 * var(--u))',
                 height: 'calc(584 * var(--u))',
@@ -186,13 +186,13 @@ export default function HomeContent() {
           {'\n\n'}
           <img
             src="/assets/dr-amaar-1-1cc5e45a7f.webp"
-            alt="د. عمار عمر"
+            alt="د. Ammar Omar"
             className="ao-i"
             data-ao-hero=""
             decoding="async"
             data-a="dr-amaar-1-1cc5e45a7f.webp"
             style={{
-              left: 'calc(578.74 * var(--u))',
+              right: 'calc(578.74 * var(--u))',
               top: 'calc(119 * var(--u))',
               width: 'calc(697.59 * var(--u))',
               height: 'calc(697.59 * var(--u))',
@@ -209,7 +209,7 @@ export default function HomeContent() {
             decoding="async"
             data-a="vector-11-7d0afd1551.svg"
             style={{
-              left: 'calc(314 * var(--u))',
+              right: 'calc(314 * var(--u))',
               top: 'calc(1449 * var(--u))',
               width: 'calc(666.5 * var(--u))',
               height: 'calc(2 * var(--u))',
@@ -219,7 +219,7 @@ export default function HomeContent() {
           <div
             className="ao-t"
             style={{
-              left: 'calc(229 * var(--u))',
+              right: 'calc(229 * var(--u))',
               top: 'calc(1490 * var(--u))',
               width: 'calc(822 * var(--u))',
               fontFamily: "'Inter',sans-serif",
@@ -235,7 +235,7 @@ export default function HomeContent() {
               justifyContent: 'center',
             }}
           >
-            <span>يمتلك د. عمار عمر عدداً من الشركات المتميزة في مجالات متنوعة، رسّخت مكانتها بثبات.</span>
+            <span>يمتلك د. Ammar Omar عدداً من الشركات المتميزة في مجالات متنوعة، رسّخت مكانتها بثبات.</span>
           </div>
           <div
             className="ao-ap"
@@ -252,7 +252,7 @@ export default function HomeContent() {
             <i
               className="ao-ap__s"
               style={{
-                left: 'calc(34 * var(--u))',
+                right: 'calc(34 * var(--u))',
                 top: 'calc(1640 * var(--u))',
                 width: 'calc(1217 * var(--u))',
                 height: 'calc(364 * var(--u))',
@@ -287,7 +287,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#group"
                     style={{
-                      left: 'calc(39.44 * var(--u))',
+                      right: 'calc(39.44 * var(--u))',
                       top: 'calc(276.98 * var(--u))',
                       width: 'calc(289 * var(--u))',
                       height: 'calc(50 * var(--u))',
@@ -317,7 +317,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#capital"
                     style={{
-                      left: 'calc(39.44 * var(--u))',
+                      right: 'calc(39.44 * var(--u))',
                       top: 'calc(276.98 * var(--u))',
                       width: 'calc(289 * var(--u))',
                       height: 'calc(50 * var(--u))',
@@ -347,7 +347,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#ventures"
                     style={{
-                      left: 'calc(39.44 * var(--u))',
+                      right: 'calc(39.44 * var(--u))',
                       top: 'calc(276.98 * var(--u))',
                       width: 'calc(289 * var(--u))',
                       height: 'calc(50 * var(--u))',
@@ -377,7 +377,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#systems"
                     style={{
-                      left: 'calc(39.44 * var(--u))',
+                      right: 'calc(39.44 * var(--u))',
                       top: 'calc(276.98 * var(--u))',
                       width: 'calc(289 * var(--u))',
                       height: 'calc(50 * var(--u))',
@@ -407,7 +407,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#flow"
                     style={{
-                      left: 'calc(39.44 * var(--u))',
+                      right: 'calc(39.44 * var(--u))',
                       top: 'calc(276.98 * var(--u))',
                       width: 'calc(289 * var(--u))',
                       height: 'calc(50 * var(--u))',
@@ -437,7 +437,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#identity"
                     style={{
-                      left: 'calc(39.44 * var(--u))',
+                      right: 'calc(39.44 * var(--u))',
                       top: 'calc(276.98 * var(--u))',
                       width: 'calc(289 * var(--u))',
                       height: 'calc(50 * var(--u))',
@@ -467,7 +467,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#potential"
                     style={{
-                      left: 'calc(39.44 * var(--u))',
+                      right: 'calc(39.44 * var(--u))',
                       top: 'calc(276.98 * var(--u))',
                       width: 'calc(289 * var(--u))',
                       height: 'calc(50 * var(--u))',
@@ -497,7 +497,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#knowledge"
                     style={{
-                      left: 'calc(39.44 * var(--u))',
+                      right: 'calc(39.44 * var(--u))',
                       top: 'calc(276.98 * var(--u))',
                       width: 'calc(289 * var(--u))',
                       height: 'calc(50 * var(--u))',
@@ -527,7 +527,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#conversions"
                     style={{
-                      left: 'calc(39.44 * var(--u))',
+                      right: 'calc(39.44 * var(--u))',
                       top: 'calc(276.98 * var(--u))',
                       width: 'calc(289 * var(--u))',
                       height: 'calc(50 * var(--u))',
@@ -596,7 +596,7 @@ export default function HomeContent() {
             <i
               className="ao-ap__s"
               style={{
-                left: 'calc(21 * var(--u))',
+                right: 'calc(21 * var(--u))',
                 top: 'calc(816 * var(--u))',
                 width: 'calc(334 * var(--u))',
                 height: 'calc(688 * var(--u))',
@@ -607,7 +607,7 @@ export default function HomeContent() {
               className="ao-t"
               data-tw="50,0,1"
               style={{
-                left: 'calc(54.41 * var(--u))',
+                right: 'calc(54.41 * var(--u))',
                 top: 'calc(1187.14 * var(--u))',
                 width: 'calc(267.66 * var(--u))',
                 fontFamily: "'Inter',sans-serif",
@@ -623,13 +623,13 @@ export default function HomeContent() {
                 justifyContent: 'center',
               }}
             >
-              <span>عن د. عمار</span>
+              <span>عن د. Ammar</span>
             </h2>
             {'\n'}
             <div
               className="ao-t"
               style={{
-                left: 'calc(24.41 * var(--u))',
+                right: 'calc(24.41 * var(--u))',
                 top: 'calc(1234.14 * var(--u))',
                 width: 'calc(327 * var(--u))',
                 fontFamily: "'Inter',sans-serif",
@@ -646,7 +646,7 @@ export default function HomeContent() {
               }}
             >
               <span>
-                عمار عمر مُفكِّك لشفرات الحياة، أتقن فن العودة إلى المصدر وفهم كيف تعمل أبعاد الحياة فعلاً. بخبرة متعمقة
+                Ammar Omar مُفكِّك لشفرات الحياة، أتقن فن العودة إلى المصدر وفهم كيف تعمل أبعاد الحياة فعلاً. بخبرة متعمقة
                 تمتد 14 عاماً كمدرب في الأعمال والقيادة التنفيذية والثروة، يعمل مع المؤسسين والتنفيذيين والمهنيين على فك
                 شفرة المبادئ والأنماط والروابط الكامنة وراء أفكارهم ومشاعرهم وأهدافهم، ليصلوا إلى إشباع دائم. ومن خلال
                 التدريب الفردي والبرامج المصممة خصيصاً، يساعدهم على اتخاذ قرارات أوضح، وتنمية أعمالهم وثرواتهم، وربط
@@ -661,7 +661,7 @@ export default function HomeContent() {
               decoding="async"
               data-a="layer-1-64ebddc5fd.webp"
               style={{
-                left: 'calc(25 * var(--u))',
+                right: 'calc(25 * var(--u))',
                 top: 'calc(825.65 * var(--u))',
                 width: 'calc(331.41 * var(--u))',
                 height: 'calc(359.48 * var(--u))',
@@ -673,7 +673,7 @@ export default function HomeContent() {
           {'\n\n\n'}
           <img
             src="/assets/dr-amaar-1-1cc5e45a7f.webp"
-            alt="د. عمار عمر"
+            alt="د. Ammar Omar"
             className="ao-i ao-bl"
             data-ao-hero=""
             decoding="async"
@@ -692,7 +692,7 @@ export default function HomeContent() {
           <div
             className="ao-t"
             style={{
-              left: 'calc(45.37 * var(--u))',
+              right: 'calc(45.37 * var(--u))',
               top: 'calc(155.53 * var(--u))',
               width: 'calc(294.12 * var(--u))',
               fontFamily: "'Inter',sans-serif",
@@ -711,7 +711,7 @@ export default function HomeContent() {
             className="ao-btn ao-btn--pri"
             href="/ar/contact"
             style={{
-              left: 'calc(78.5 * var(--u))',
+              right: 'calc(78.5 * var(--u))',
               top: 'calc(214 * var(--u))',
               width: 'calc(218 * var(--u))',
               height: 'calc(38 * var(--u))',
@@ -731,7 +731,7 @@ export default function HomeContent() {
             className="ao-t"
             data-tw="50,0,1"
             style={{
-              left: 'calc(6 * var(--u))',
+              right: 'calc(6 * var(--u))',
               top: 'calc(85.44 * var(--u))',
               width: 'calc(363.54 * var(--u))',
               fontFamily: "'Inter',sans-serif",
@@ -754,7 +754,7 @@ export default function HomeContent() {
             decoding="async"
             data-a="vector-11-02e975dcb3.svg"
             style={{
-              left: 'calc(64 * var(--u))',
+              right: 'calc(64 * var(--u))',
               top: 'calc(1540 * var(--u))',
               width: 'calc(249 * var(--u))',
               height: 'calc(2 * var(--u))',
@@ -764,7 +764,7 @@ export default function HomeContent() {
           <div
             className="ao-t"
             style={{
-              left: 'calc(25 * var(--u))',
+              right: 'calc(25 * var(--u))',
               top: 'calc(1586 * var(--u))',
               width: 'calc(326 * var(--u))',
               fontFamily: "'Inter',sans-serif",
@@ -780,7 +780,7 @@ export default function HomeContent() {
               justifyContent: 'center',
             }}
           >
-            <span>يمتلك د. عمار عمر عدداً من الشركات المتميزة في مجالات متنوعة، رسّخت مكانتها بثبات.</span>
+            <span>يمتلك د. Ammar Omar عدداً من الشركات المتميزة في مجالات متنوعة، رسّخت مكانتها بثبات.</span>
           </div>
           <div
             className="ao-ap"
@@ -797,7 +797,7 @@ export default function HomeContent() {
             <i
               className="ao-ap__s"
               style={{
-                left: 'calc(27 * var(--u))',
+                right: 'calc(27 * var(--u))',
                 top: 'calc(1683 * var(--u))',
                 width: 'calc(322 * var(--u))',
                 height: 'calc(274 * var(--u))',
@@ -832,7 +832,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#group"
                     style={{
-                      left: 'calc(29.69 * var(--u))',
+                      right: 'calc(29.69 * var(--u))',
                       top: 'calc(208.07 * var(--u))',
                       width: 'calc(217.54 * var(--u))',
                       height: 'calc(38.07 * var(--u))',
@@ -862,7 +862,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#capital"
                     style={{
-                      left: 'calc(29.69 * var(--u))',
+                      right: 'calc(29.69 * var(--u))',
                       top: 'calc(208.07 * var(--u))',
                       width: 'calc(217.54 * var(--u))',
                       height: 'calc(38.07 * var(--u))',
@@ -892,7 +892,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#ventures"
                     style={{
-                      left: 'calc(29.69 * var(--u))',
+                      right: 'calc(29.69 * var(--u))',
                       top: 'calc(208.07 * var(--u))',
                       width: 'calc(217.54 * var(--u))',
                       height: 'calc(38.07 * var(--u))',
@@ -922,7 +922,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#systems"
                     style={{
-                      left: 'calc(29.69 * var(--u))',
+                      right: 'calc(29.69 * var(--u))',
                       top: 'calc(208.07 * var(--u))',
                       width: 'calc(217.54 * var(--u))',
                       height: 'calc(38.07 * var(--u))',
@@ -952,7 +952,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#flow"
                     style={{
-                      left: 'calc(29.69 * var(--u))',
+                      right: 'calc(29.69 * var(--u))',
                       top: 'calc(208.07 * var(--u))',
                       width: 'calc(217.54 * var(--u))',
                       height: 'calc(38.07 * var(--u))',
@@ -982,7 +982,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#identity"
                     style={{
-                      left: 'calc(29.69 * var(--u))',
+                      right: 'calc(29.69 * var(--u))',
                       top: 'calc(208.07 * var(--u))',
                       width: 'calc(217.54 * var(--u))',
                       height: 'calc(38.07 * var(--u))',
@@ -1012,7 +1012,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#potential"
                     style={{
-                      left: 'calc(29.69 * var(--u))',
+                      right: 'calc(29.69 * var(--u))',
                       top: 'calc(208.07 * var(--u))',
                       width: 'calc(217.54 * var(--u))',
                       height: 'calc(38.07 * var(--u))',
@@ -1042,7 +1042,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#knowledge"
                     style={{
-                      left: 'calc(29.69 * var(--u))',
+                      right: 'calc(29.69 * var(--u))',
                       top: 'calc(208.07 * var(--u))',
                       width: 'calc(217.54 * var(--u))',
                       height: 'calc(38.07 * var(--u))',
@@ -1072,7 +1072,7 @@ export default function HomeContent() {
                     className="ao-btn ao-btn--pri"
                     href="/ar/companies#conversions"
                     style={{
-                      left: 'calc(29.69 * var(--u))',
+                      right: 'calc(29.69 * var(--u))',
                       top: 'calc(208.07 * var(--u))',
                       width: 'calc(217.54 * var(--u))',
                       height: 'calc(38.07 * var(--u))',
@@ -1098,7 +1098,7 @@ export default function HomeContent() {
             decoding="async"
             data-a="vector-12-0cc0b1d29f.svg"
             style={{
-              left: 'calc(38 * var(--u))',
+              right: 'calc(38 * var(--u))',
               top: 'calc(1985 * var(--u))',
               width: 'calc(300 * var(--u))',
               height: 'calc(2 * var(--u))',

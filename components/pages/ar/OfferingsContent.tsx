@@ -12,7 +12,7 @@ export default function OfferingsContent() {
         <div className="ofs__head">
           <div>
             <span className="ofs__kicker">الخدمات</span>
-            <h2 className="ofs__title">طرق العمل مع د. عمار</h2>
+            <h2 className="ofs__title">طرق العمل مع د. Ammar</h2>
           </div>
           <p className="ofs__lede">
             دورات وتدريب وبرامج، كلٌّ منها طريقة لفك شفرة أعمالك وثروتك وحياتك. مرّر لتكتشفها واحدة تلو الأخرى.
@@ -208,7 +208,7 @@ export default function OfferingsContent() {
               whiteSpace: 'pre',
             }}
           >
-            كتب د. عمار عمر
+            كتب د. Ammar Omar
           </div>
           {'\n'}
           <div
@@ -253,7 +253,7 @@ export default function OfferingsContent() {
             }}
           >
             <span>
-              لخّص د. عمار عمر خلاصة خبرته وثمار تجربته في هذه الكتب، لتكون مرجعاً قيّماً لكل من يطمح إلى النجاح في أعماله
+              لخّص د. Ammar Omar خلاصة خبرته وثمار تجربته في هذه الكتب، لتكون مرجعاً قيّماً لكل من يطمح إلى النجاح في أعماله
               والتقدم في حياته المهنية.
             </span>
           </div>
@@ -474,10 +474,10 @@ export default function OfferingsContent() {
             }}
           ></div>
           <hr className="ao-mrule" />
-          <h2 className="ao-mh2">كتب د. عمار عمر</h2>
+          <h2 className="ao-mh2">كتب د. Ammar Omar</h2>
           <p className="ao-msub">دليلك نحو حياة أفضل ومساعٍ أكثر نجاحاً.</p>
           <p className="ao-mintro">
-            لخّص د. عمار عمر خلاصة خبرته وثمار تجربته في هذه الكتب، لتكون مرجعاً قيّماً لكل من يطمح إلى النجاح في أعماله
+            لخّص د. Ammar Omar خلاصة خبرته وثمار تجربته في هذه الكتب، لتكون مرجعاً قيّماً لكل من يطمح إلى النجاح في أعماله
             والتقدم في حياته المهنية.
           </p>
           <div className="ao-mbooks">

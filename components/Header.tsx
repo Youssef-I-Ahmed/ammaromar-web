@@ -25,7 +25,7 @@ export default function Header({ current, lang }: { current: PageKey; lang: Lang
             decoding="async"
             src="/assets/logo-mark.svg"
             data-a="logo-mark.svg"
-            alt={lang === 'ar' ? 'عمار عمر' : 'Ammar Omar'}
+            alt={lang === 'ar' ? 'Ammar Omar' : 'Ammar Omar'}
           />
         </Link>
         <nav className="ao-hd__nav" aria-label={t.main}>

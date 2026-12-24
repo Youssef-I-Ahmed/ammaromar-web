@@ -28,7 +28,7 @@ export default function ContactContent() {
             alt=""
             data-a="rectangle-3841-7393825bc3.svg"
             style={{
-              left: 'calc(-39.86 * var(--u))',
+              right: 'calc(-39.86 * var(--u))',
               top: 'calc(-24 * var(--u))',
               width: 'calc(559.16 * var(--u))',
               height: 'calc(856.1 * var(--u))',
@@ -69,7 +69,7 @@ export default function ContactContent() {
               className="ao-t"
               htmlFor="ao-f-contact-name"
               style={{
-                left: 'calc(568 * var(--u))',
+                right: 'calc(568 * var(--u))',
                 top: 'calc(208 * var(--u))',
                 fontFamily: "'Poppins',sans-serif",
                 fontWeight: '500',
@@ -89,7 +89,7 @@ export default function ContactContent() {
               autoComplete="name"
               required
               style={{
-                left: 'calc(568 * var(--u))',
+                right: 'calc(568 * var(--u))',
                 top: 'calc(230 * var(--u))',
                 width: 'calc(300.51 * var(--u))',
                 height: 'calc(38.53 * var(--u))',
@@ -103,7 +103,7 @@ export default function ContactContent() {
               className="ao-t"
               htmlFor="ao-f-contact-email"
               style={{
-                left: 'calc(568 * var(--u))',
+                right: 'calc(568 * var(--u))',
                 top: 'calc(316.1 * var(--u))',
                 fontFamily: "'Poppins',sans-serif",
                 fontWeight: '500',
@@ -123,7 +123,7 @@ export default function ContactContent() {
               autoComplete="email"
               required
               style={{
-                left: 'calc(568 * var(--u))',
+                right: 'calc(568 * var(--u))',
                 top: 'calc(338.1 * var(--u))',
                 width: 'calc(300.51 * var(--u))',
                 height: 'calc(38.53 * var(--u))',
@@ -137,7 +137,7 @@ export default function ContactContent() {
               className="ao-t"
               htmlFor="ao-f-contact-phone"
               style={{
-                left: 'calc(910.66 * var(--u))',
+                right: 'calc(910.66 * var(--u))',
                 top: 'calc(208 * var(--u))',
                 fontFamily: "'Poppins',sans-serif",
                 fontWeight: '500',
@@ -156,7 +156,7 @@ export default function ContactContent() {
               type="tel"
               autoComplete="tel"
               style={{
-                left: 'calc(910.66 * var(--u))',
+                right: 'calc(910.66 * var(--u))',
                 top: 'calc(230 * var(--u))',
                 width: 'calc(300.51 * var(--u))',
                 height: 'calc(38.53 * var(--u))',
@@ -170,7 +170,7 @@ export default function ContactContent() {
               className="ao-t"
               htmlFor="ao-f-contact-interest"
               style={{
-                left: 'calc(568 * var(--u))',
+                right: 'calc(568 * var(--u))',
                 top: 'calc(436 * var(--u))',
                 fontFamily: "'Poppins',sans-serif",
                 fontWeight: '500',
@@ -189,7 +189,7 @@ export default function ContactContent() {
               type="text"
               autoComplete="off"
               style={{
-                left: 'calc(568 * var(--u))',
+                right: 'calc(568 * var(--u))',
                 top: 'calc(458 * var(--u))',
                 width: 'calc(643.17 * var(--u))',
                 height: 'calc(38.61 * var(--u))',
@@ -203,7 +203,7 @@ export default function ContactContent() {
               className="ao-t"
               htmlFor="ao-f-contact-message"
               style={{
-                left: 'calc(568 * var(--u))',
+                right: 'calc(568 * var(--u))',
                 top: 'calc(531 * var(--u))',
                 fontFamily: "'Poppins',sans-serif",
                 fontWeight: '500',
@@ -221,7 +221,7 @@ export default function ContactContent() {
               name="message"
               rows={1}
               style={{
-                left: 'calc(568 * var(--u))',
+                right: 'calc(568 * var(--u))',
                 top: 'calc(553 * var(--u))',
                 width: 'calc(643.17 * var(--u))',
                 height: 'calc(43.61 * var(--u))',
@@ -235,7 +235,7 @@ export default function ContactContent() {
               className="ao-t"
               htmlFor="ao-f-contact-company"
               style={{
-                left: 'calc(910.66 * var(--u))',
+                right: 'calc(910.66 * var(--u))',
                 top: 'calc(316.1 * var(--u))',
                 fontFamily: "'Poppins',sans-serif",
                 fontWeight: '500',
@@ -254,7 +254,7 @@ export default function ContactContent() {
               type="text"
               autoComplete="organization"
               style={{
-                left: 'calc(910.66 * var(--u))',
+                right: 'calc(910.66 * var(--u))',
                 top: 'calc(338.1 * var(--u))',
                 width: 'calc(300.51 * var(--u))',
                 height: 'calc(38.53 * var(--u))',
@@ -268,7 +268,7 @@ export default function ContactContent() {
               type="submit"
               className="ao-btn ao-btn--pri"
               style={{
-                left: 'calc(978 * var(--u))',
+                right: 'calc(978 * var(--u))',
                 top: 'calc(656 * var(--u))',
                 width: 'calc(233.08 * var(--u))',
                 height: 'calc(45.36 * var(--u))',
@@ -284,7 +284,7 @@ export default function ContactContent() {
             <p
               className="ao-form__msg"
               role="status"
-              style={{ left: 'calc(568 * var(--u))', top: 'calc(713.36 * var(--u))', width: 'calc(643.17 * var(--u))' }}
+              style={{ right: 'calc(568 * var(--u))', top: 'calc(713.36 * var(--u))', width: 'calc(643.17 * var(--u))' }}
             ></p>
           </form>
           {'\n'}
@@ -300,7 +300,7 @@ export default function ContactContent() {
               className="ao-t"
               htmlFor="ao-f-contact-m-name"
               style={{
-                left: 'calc(30 * var(--u))',
+                right: 'calc(30 * var(--u))',
                 top: 'calc(374 * var(--u))',
                 fontFamily: "'Poppins',sans-serif",
                 fontWeight: '500',
@@ -320,7 +320,7 @@ export default function ContactContent() {
               autoComplete="name"
               required
               style={{
-                left: 'calc(30 * var(--u))',
+                right: 'calc(30 * var(--u))',
                 top: 'calc(389 * var(--u))',
                 width: 'calc(201.73 * var(--u))',
                 height: 'calc(16.95 * var(--u))',
@@ -334,7 +334,7 @@ export default function ContactContent() {
               className="ao-t"
               htmlFor="ao-f-contact-m-email"
               style={{
-                left: 'calc(30 * var(--u))',
+                right: 'calc(30 * var(--u))',
                 top: 'calc(430.31 * var(--u))',
                 fontFamily: "'Poppins',sans-serif",
                 fontWeight: '500',
@@ -354,7 +354,7 @@ export default function ContactContent() {
               autoComplete="email"
               required
               style={{
-                left: 'calc(30 * var(--u))',
+                right: 'calc(30 * var(--u))',
                 top: 'calc(445.31 * var(--u))',
                 width: 'calc(201.73 * var(--u))',
                 height: 'calc(16.95 * var(--u))',
@@ -368,7 +368,7 @@ export default function ContactContent() {
               className="ao-t"
               htmlFor="ao-f-contact-m-phone"
               style={{
-                left: 'calc(30 * var(--u))',
+                right: 'calc(30 * var(--u))',
                 top: 'calc(492.96 * var(--u))',
                 fontFamily: "'Poppins',sans-serif",
                 fontWeight: '500',
@@ -387,7 +387,7 @@ export default function ContactContent() {
               type="tel"
               autoComplete="tel"
               style={{
-                left: 'calc(30 * var(--u))',
+                right: 'calc(30 * var(--u))',
                 top: 'calc(507.96 * var(--u))',
                 width: 'calc(201.73 * var(--u))',
                 height: 'calc(23.8 * var(--u))',
@@ -401,7 +401,7 @@ export default function ContactContent() {
               className="ao-t"
               htmlFor="ao-f-contact-m-interest"
               style={{
-                left: 'calc(30 * var(--u))',
+                right: 'calc(30 * var(--u))',
                 top: 'calc(617.9 * var(--u))',
                 fontFamily: "'Poppins',sans-serif",
                 fontWeight: '500',
@@ -420,7 +420,7 @@ export default function ContactContent() {
               type="text"
               autoComplete="off"
               style={{
-                left: 'calc(30 * var(--u))',
+                right: 'calc(30 * var(--u))',
                 top: 'calc(632.9 * var(--u))',
                 width: 'calc(201.97 * var(--u))',
                 height: 'calc(27.53 * var(--u))',
@@ -434,7 +434,7 @@ export default function ContactContent() {
               className="ao-t"
               htmlFor="ao-f-contact-m-message"
               style={{
-                left: 'calc(30 * var(--u))',
+                right: 'calc(30 * var(--u))',
                 top: 'calc(683.8 * var(--u))',
                 fontFamily: "'Poppins',sans-serif",
                 fontWeight: '500',
@@ -452,7 +452,7 @@ export default function ContactContent() {
               name="message"
               rows={1}
               style={{
-                left: 'calc(30 * var(--u))',
+                right: 'calc(30 * var(--u))',
                 top: 'calc(698.8 * var(--u))',
                 width: 'calc(201.97 * var(--u))',
                 height: 'calc(28.8 * var(--u))',
@@ -466,7 +466,7 @@ export default function ContactContent() {
               className="ao-t"
               htmlFor="ao-f-contact-m-company"
               style={{
-                left: 'calc(30 * var(--u))',
+                right: 'calc(30 * var(--u))',
                 top: 'calc(552.86 * var(--u))',
                 fontFamily: "'Poppins',sans-serif",
                 fontWeight: '500',
@@ -485,7 +485,7 @@ export default function ContactContent() {
               type="text"
               autoComplete="organization"
               style={{
-                left: 'calc(30 * var(--u))',
+                right: 'calc(30 * var(--u))',
                 top: 'calc(567.86 * var(--u))',
                 width: 'calc(201.73 * var(--u))',
                 height: 'calc(29.25 * var(--u))',
@@ -499,7 +499,7 @@ export default function ContactContent() {
               type="submit"
               className="ao-btn ao-btn--pri"
               style={{
-                left: 'calc(30 * var(--u))',
+                right: 'calc(30 * var(--u))',
                 top: 'calc(780.55 * var(--u))',
                 width: 'calc(156.47 * var(--u))',
                 height: 'calc(30.45 * var(--u))',
@@ -515,7 +515,7 @@ export default function ContactContent() {
             <p
               className="ao-form__msg"
               role="status"
-              style={{ left: 'calc(30 * var(--u))', top: 'calc(823 * var(--u))', width: 'calc(201.97 * var(--u))' }}
+              style={{ right: 'calc(30 * var(--u))', top: 'calc(823 * var(--u))', width: 'calc(201.97 * var(--u))' }}
             ></p>
           </form>
           {'\n'}
@@ -537,7 +537,7 @@ export default function ContactContent() {
             alt=""
             data-a="rectangle-3841-e2899a4bac.svg"
             style={{
-              left: 'calc(-92 * var(--u))',
+              right: 'calc(-92 * var(--u))',
               top: 'calc(-1 * var(--u))',
               width: 'calc(559 * var(--u))',
               height: 'calc(333 * var(--u))',
@@ -575,7 +575,7 @@ export default function ContactContent() {
           <div
             className="ao-r"
             style={{
-              left: 'calc(82 * var(--u))',
+              right: 'calc(82 * var(--u))',
               top: 'calc(887 * var(--u))',
               width: 'calc(211 * var(--u))',
               height: 'calc(1 * var(--u))',

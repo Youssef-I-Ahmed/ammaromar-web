@@ -5,6 +5,7 @@ import '../site.css';
 import '../fixes.css';
 import '../footer.css';
 import '../standard.css';
+import '../ar.css';
 
 export const metadata = rootMetadata('ar');
 export const viewport = rootViewport;

@@ -40,7 +40,7 @@ const LABELS: Record<Lang, Record<PageKey, string>> = {
   },
   ar: {
     home: 'الرئيسية',
-    about: 'عن د. عمار',
+    about: 'عن د. Ammar',
     story: 'القصة',
     companies: 'الشركات',
     offerings: 'الخدمات',
@@ -61,7 +61,7 @@ export const UI = {
     switchLabel: 'اقرأ الموقع بالعربية',
   },
   ar: {
-    home: 'عمار عمر — الرئيسية',
+    home: 'Ammar Omar — الرئيسية',
     main: 'القائمة الرئيسية',
     mobile: 'قائمة الموبايل',
     open: 'فتح القائمة',
@@ -98,8 +98,8 @@ export const PAGES: Record<PageKey, { bg: string; className: string } & Record<L
         'Dr. Ammar Omar — entrepreneur, coach and author. Decode life, connect to more: his story, the Connected group of companies, coaching programs and books.',
     },
     ar: {
-      title: 'عمار عمر — فُكّ شفرة الحياة، واتصل بالمزيد',
-      description: 'د. عمار عمر، رائد أعمال ومدرب ومؤلف. قصته، ومجموعة شركات Connected، وبرامج التدريب والكتب.',
+      title: 'Ammar Omar — فُكّ شفرة الحياة، واتصل بالمزيد',
+      description: 'د. Ammar Omar، رائد أعمال ومدرب ومؤلف. قصته، ومجموعة شركات Connected، وبرامج التدريب والكتب.',
     },
   },
   about: {
@@ -111,8 +111,8 @@ export const PAGES: Record<PageKey, { bg: string; className: string } & Record<L
         'Who Dr. Ammar Omar is: a life decoder and business, executive and wealth coach with 14 years of experience.',
     },
     ar: {
-      title: 'عن د. عمار عمر',
-      description: 'من هو د. عمار عمر: مُفكِّك شفرات الحياة ومدرب أعمال وقيادة وثروة بخبرة 14 عاماً.',
+      title: 'عن د. Ammar Omar',
+      description: 'من هو د. Ammar Omar: مُفكِّك شفرات الحياة ومدرب أعمال وقيادة وثروة بخبرة 14 عاماً.',
     },
   },
   story: {
@@ -124,8 +124,8 @@ export const PAGES: Record<PageKey, { bg: string; className: string } & Record<L
         'The story of Dr. Ammar Omar, from a first course of 68 people to a mission of helping people decode life.',
     },
     ar: {
-      title: 'القصة — عمار عمر',
-      description: 'قصة د. عمار عمر، من أول دورة حضرها 68 شخصاً إلى رسالة لمساعدة الناس على فك شفرة الحياة.',
+      title: 'القصة — Ammar Omar',
+      description: 'قصة د. Ammar Omar، من أول دورة حضرها 68 شخصاً إلى رسالة لمساعدة الناس على فك شفرة الحياة.',
     },
   },
   companies: {
@@ -137,7 +137,7 @@ export const PAGES: Record<PageKey, { bg: string; className: string } & Record<L
         'The Connected group: Connected Capital, Ventures, Systems, Identity, Potential, Conversions, Knowledge and Flow.',
     },
     ar: {
-      title: 'الشركات — عمار عمر',
+      title: 'الشركات — Ammar Omar',
       description:
         'مجموعة Connected: Connected Capital وVentures وSystems وIdentity وPotential وConversions وKnowledge وFlow.',
     },
@@ -151,14 +151,14 @@ export const PAGES: Record<PageKey, { bg: string; className: string } & Record<L
         'Courses, coaching, done-for-you and done-with-you e-commerce, digital innovations, The Connected Coach program and books by Dr. Ammar Omar.',
     },
     ar: {
-      title: 'الخدمات — عمار عمر',
-      description: 'دورات وتدريب ومتاجر إلكترونية وابتكارات رقمية وبرنامج المدرب المتصل وكتب د. عمار عمر.',
+      title: 'الخدمات — Ammar Omar',
+      description: 'دورات وتدريب ومتاجر إلكترونية وابتكارات رقمية وبرنامج المدرب المتصل وكتب د. Ammar Omar.',
     },
   },
   contact: {
     bg: '#ece7df',
     className: 'ao-site ao-page',
     en: { title: 'Contact — Ammar Omar', description: 'Get in touch with Dr. Ammar Omar and his team.' },
-    ar: { title: 'تواصل — عمار عمر', description: 'تواصل مع د. عمار عمر وفريقه.' },
+    ar: { title: 'تواصل — Ammar Omar', description: 'تواصل مع د. Ammar Omar وفريقه.' },
   },
 };
