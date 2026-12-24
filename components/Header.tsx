@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { MOTION } from '@/lib/motion-config';
+import { FOLD_MARKS } from '@/lib/fx/nav-fold';
 import { nav, pathOf, UI, type Lang, type PageKey } from '@/lib/site';
 
 export default function Header({ current, lang }: { current: PageKey; lang: Lang }) {
@@ -16,7 +17,9 @@ export default function Header({ current, lang }: { current: PageKey; lang: Lang
     </a>
   );
   const std = MOTION.standard;
-  const cls = ['ao-hd', std.activeTab === 'soft' && 'ao-hd--soft', std.fullMenu && 'ao-hd--full'].filter(Boolean).join(' ');
+  const cls = ['ao-hd', std.activeTab === 'soft' && 'ao-hd--soft', std.fullMenu && 'ao-hd--full']
+    .filter(Boolean)
+    .join(' ');
   return (
     <header className={cls}>
       <div className="ao-hd__in">
@@ -33,7 +36,7 @@ export default function Header({ current, lang }: { current: PageKey; lang: Lang
         </nav>
         {switcher}
         <button
-          className="ao-hd__burger"
+          className={std.menuIcon ? 'ao-hd__burger has-icon' : 'ao-hd__burger'}
           type="button"
           aria-label={t.open}
           aria-expanded="false"
@@ -42,12 +45,19 @@ export default function Header({ current, lang }: { current: PageKey; lang: Lang
           <span></span>
           <span></span>
           <span></span>
+          {std.menuIcon && <i dangerouslySetInnerHTML={{ __html: FOLD_MARKS.lines }} />}
         </button>
         <nav className="ao-menu" id={`ao-menu-${current}`} aria-label={t.mobile}>
           <button className="ao-menu__close" type="button" aria-label={t.close} data-open={t.open}></button>
           {links}
           {std.fullMenu && (
-            <a className="ao-menu__lang" href={pathOf(current, other)} hrefLang={other} lang={other} aria-label={t.switchLabel}>
+            <a
+              className="ao-menu__lang"
+              href={pathOf(current, other)}
+              hrefLang={other}
+              lang={other}
+              aria-label={t.switchLabel}
+            >
               {other === 'ar' ? t.switchTo : 'English'}
             </a>
           )}

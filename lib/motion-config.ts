@@ -20,6 +20,7 @@ export const MOTION = {
    * fullMenu: phone menu fills the screen, the burger turns into an X, the language button is at its bottom. false = the old small card.
    * navFold: from 768px up, past the top the header folds into one round button in the corner and the pages pour out of it. false = headerAutoHide there too.
    * foldMark: what the menu button shows: 'lines' = a menu icon of three lines, the peak of the A, marching down for as long as it is open (as the waves run on Connected Flow); 'bars' = a menu icon of three stripes drawn from the logo, the peak of the A upside down; 'left' = its triangle A; 'logo' = the whole AO.
+   * menuIcon: the phone's menu button shows the same moving icon as the desktop's (it plays every 8s) and turns into the X when open. false = three plain lines.
    * footerSizes: top row of the desktop footer in the shared sizes (name 49px, columns 268 / 55).
    * footerRtl: Arabic footer from 768px up mirrored like Connected Flow's: brand far right, companies, Support far left; copyright right, Back to top left. false = the English order.
    * footerRtlPhone: the same order on phones.
@@ -31,6 +32,7 @@ export const MOTION = {
     fullMenu: true,
     navFold: true,
     foldMark: 'lines' as 'lines' | 'bars' | 'left' | 'logo',
+    menuIcon: true,
     footerSizes: true,
     footerRtl: true,
     footerRtlPhone: true,
