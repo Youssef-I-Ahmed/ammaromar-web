@@ -199,6 +199,11 @@ html[dir='rtl'] .ao-hd--full .ao-hd__in {
     direction: rtl;
   }
 }
+@media (max-width: 767px) {
+  html[dir='rtl'] .mx-foot--rtl-m :is(.ao-ft__in, .mx-fbar) {
+    direction: rtl;
+  }
+}
 
 /* ---------- Big wordmark: one letter size for every site, 117 and never past 8.09vw.
    The name stays English on /ar, so its spacing stays too ---------- */

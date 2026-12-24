@@ -41,6 +41,7 @@ export default function SiteFooter({ lang, page }: { lang: Lang; page: PageKey }
     f.boldBrand && 'mx-foot--bold',
     MOTION.standard.footerSizes && 'mx-foot--std',
     MOTION.standard.footerRtl && 'mx-foot--rtl',
+    MOTION.standard.footerRtlPhone && 'mx-foot--rtl-m',
     MOTION.standard.footerWord && 'mx-foot--word',
     MOTION.standard.hoverLoop8 && 'mx-foot--loop8',
   ]
