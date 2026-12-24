@@ -205,6 +205,11 @@ html[dir='rtl'] .ao-hd--full .ao-hd__in {
   }
 }
 
+/* the name stays English on /ar, so its spacing stays too */
+html[dir='rtl'] .mx-foot--bold .ao-ft__brand {
+  letter-spacing: -0.03em !important;
+}
+
 /* ---------- Big wordmark: one letter size for every site, 117 and never past 8.09vw.
    The name stays English on /ar, so its spacing stays too ---------- */
 .mx-foot--word .mx-wordmark {
