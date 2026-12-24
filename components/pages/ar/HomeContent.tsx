@@ -136,7 +136,7 @@ export default function HomeContent() {
                 justifyContent: 'center',
               }}
             >
-              <span>عن د. عمار</span>
+              <span>عن د. Ammar</span>
             </h2>
             {'\n'}
             <div
@@ -159,7 +159,7 @@ export default function HomeContent() {
               }}
             >
               <span>
-                عمار عمر مُفكِّك لشفرات الحياة، أتقن فن العودة إلى المصدر وفهم كيف تعمل أبعاد الحياة فعلاً. بخبرة متعمقة
+                Ammar Omar مُفكِّك لشفرات الحياة، أتقن فن العودة إلى المصدر وفهم كيف تعمل أبعاد الحياة فعلاً. بخبرة متعمقة
                 تمتد 14 عاماً كمدرب في الأعمال والقيادة التنفيذية والثروة، يعمل مع المؤسسين والتنفيذيين والمهنيين على فك
                 شفرة المبادئ والأنماط والروابط الكامنة وراء أفكارهم ومشاعرهم وأهدافهم، ليصلوا إلى إشباع دائم. ومن خلال
                 التدريب الفردي والبرامج المصممة خصيصاً، يساعدهم على اتخاذ قرارات أوضح، وتنمية أعمالهم وثرواتهم، وربط
@@ -186,7 +186,7 @@ export default function HomeContent() {
           {'\n\n'}
           <img
             src="/assets/dr-amaar-1-1cc5e45a7f.webp"
-            alt="د. عمار عمر"
+            alt="د. Ammar Omar"
             className="ao-i"
             data-ao-hero=""
             decoding="async"
@@ -235,7 +235,7 @@ export default function HomeContent() {
               justifyContent: 'center',
             }}
           >
-            <span>يمتلك د. عمار عمر عدداً من الشركات المتميزة في مجالات متنوعة، رسّخت مكانتها بثبات.</span>
+            <span>يمتلك د. Ammar Omar عدداً من الشركات المتميزة في مجالات متنوعة، رسّخت مكانتها بثبات.</span>
           </div>
           <div
             className="ao-ap"
@@ -623,7 +623,7 @@ export default function HomeContent() {
                 justifyContent: 'center',
               }}
             >
-              <span>عن د. عمار</span>
+              <span>عن د. Ammar</span>
             </h2>
             {'\n'}
             <div
@@ -646,7 +646,7 @@ export default function HomeContent() {
               }}
             >
               <span>
-                عمار عمر مُفكِّك لشفرات الحياة، أتقن فن العودة إلى المصدر وفهم كيف تعمل أبعاد الحياة فعلاً. بخبرة متعمقة
+                Ammar Omar مُفكِّك لشفرات الحياة، أتقن فن العودة إلى المصدر وفهم كيف تعمل أبعاد الحياة فعلاً. بخبرة متعمقة
                 تمتد 14 عاماً كمدرب في الأعمال والقيادة التنفيذية والثروة، يعمل مع المؤسسين والتنفيذيين والمهنيين على فك
                 شفرة المبادئ والأنماط والروابط الكامنة وراء أفكارهم ومشاعرهم وأهدافهم، ليصلوا إلى إشباع دائم. ومن خلال
                 التدريب الفردي والبرامج المصممة خصيصاً، يساعدهم على اتخاذ قرارات أوضح، وتنمية أعمالهم وثرواتهم، وربط
@@ -673,7 +673,7 @@ export default function HomeContent() {
           {'\n\n\n'}
           <img
             src="/assets/dr-amaar-1-1cc5e45a7f.webp"
-            alt="د. عمار عمر"
+            alt="د. Ammar Omar"
             className="ao-i ao-bl"
             data-ao-hero=""
             decoding="async"
@@ -780,7 +780,7 @@ export default function HomeContent() {
               justifyContent: 'center',
             }}
           >
-            <span>يمتلك د. عمار عمر عدداً من الشركات المتميزة في مجالات متنوعة، رسّخت مكانتها بثبات.</span>
+            <span>يمتلك د. Ammar Omar عدداً من الشركات المتميزة في مجالات متنوعة، رسّخت مكانتها بثبات.</span>
           </div>
           <div
             className="ao-ap"
