@@ -392,6 +392,10 @@ html[dir='rtl'] .mx-foot--word .mx-wordmark {
     height: auto;
     overflow: visible;
   }
+  .ao-hd[data-folds] .fold-btn svg.left {
+    width: 52%;
+    margin-top: -7%;
+  }
   .ao-hd[data-folds] .fold-btn path {
     fill: var(--light);
     stroke: var(--light);
@@ -403,6 +407,34 @@ html[dir='rtl'] .mx-foot--word .mx-wordmark {
   }
   .ao-hd[data-folds][data-fold-open] .fold-btn path {
     animation: mx-fold-draw-2 1.1s var(--fold-out) both;
+  }
+  /* three lines, the peak of the A, marching down (switch: foldMark 'lines'); nav-fold.js runs and rests them */
+  .ao-hd[data-folds] .fold-btn svg.lines {
+    width: 56%;
+    overflow: hidden;
+    -webkit-mask: linear-gradient(transparent, #000 4%, #000 96%, transparent);
+    mask: linear-gradient(transparent, #000 4%, #000 96%, transparent);
+  }
+  .ao-hd[data-folds] .fold-btn .lines path {
+    stroke: none;
+    animation: none;
+  }
+  .ao-hd[data-folds] .fold-btn .lines .m {
+    animation: mx-fold-march 0.8s linear infinite paused;
+  }
+  /* the three stripes drop in from above, one after the other (switch: foldMark) */
+  .ao-hd[data-folds] .fold-btn svg.bars {
+    width: 56%;
+  }
+  .ao-hd[data-folds] .fold-btn .bars .b path {
+    stroke: none;
+    animation: none;
+  }
+  .ao-hd[data-folds][data-folded] .fold-btn .b {
+    animation: mx-fold-drop 0.5s var(--fold-out) calc(0.3s + var(--p) * 0.12s) both;
+  }
+  .ao-hd[data-folds][data-fold-open] .fold-btn .b {
+    animation: mx-fold-drop-2 0.5s var(--fold-out) calc(var(--p) * 0.12s) both;
   }
   /* the logo leaves */
   .ao-hd[data-folds] .ao-hd__logo {
@@ -506,6 +538,23 @@ html[dir='rtl'] .mx-foot--word .mx-wordmark {
   .ao-hd[data-folds] .fold-btn * {
     transition: none !important;
     animation: none !important;
+  }
+}
+@keyframes mx-fold-march {
+  to {
+    transform: translateY(7.4px);
+  }
+}
+@keyframes mx-fold-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+@keyframes mx-fold-drop-2 {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
   }
 }
 @keyframes mx-fold-draw {

@@ -19,6 +19,7 @@ export const MOTION = {
    * activeTab: 'soft' = soft tinted pill behind the current tab, 'line' = the old 1.5px line. 'soft' also sets hover to 1.1 (was 1.15).
    * fullMenu: phone menu fills the screen, the burger turns into an X, the language button is at its bottom. false = the old small card.
    * navFold: from 768px up, past the top the header folds into one round button in the corner and the pages pour out of it. false = headerAutoHide there too.
+   * foldMark: what the menu button shows: 'lines' = a menu icon of three lines, the peak of the A, marching down for as long as it is open (as the waves run on Connected Flow); 'bars' = a menu icon of three stripes drawn from the logo, the peak of the A upside down; 'left' = its triangle A; 'logo' = the whole AO.
    * footerSizes: top row of the desktop footer in the shared sizes (name 49px, columns 268 / 55).
    * footerRtl: Arabic footer from 768px up mirrored like Connected Flow's: brand far right, companies, Support far left; copyright right, Back to top left. false = the English order.
    * footerRtlPhone: the same order on phones.
@@ -29,6 +30,7 @@ export const MOTION = {
     activeTab: 'soft' as 'soft' | 'line',
     fullMenu: true,
     navFold: true,
+    foldMark: 'lines' as 'lines' | 'bars' | 'left' | 'logo',
     footerSizes: true,
     footerRtl: true,
     footerRtlPhone: true,
