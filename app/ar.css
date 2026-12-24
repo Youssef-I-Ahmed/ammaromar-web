@@ -1,0 +1,36 @@
+/* Arabic pages only (imported by app/ar/layout.tsx).
+   The pages in components/pages/ar place everything with `right` where the English ones use `left`,
+   so each composition is the exact mirror of the design. Photos and logos are never flipped. */
+
+/* Contact: the gold panel stands on the right, under the logo; the form is on the left */
+.ao-canvas > .ao-fill-l {
+  left: auto;
+  right: calc(-1 * var(--gut));
+}
+[data-page='contact'] .ao-view .ao-bl {
+  left: auto !important;
+  right: calc(-14.68 * var(--u));
+  transform: translateX(var(--gut)) scaleX(-1); /* the line pattern fades towards the form */
+}
+[data-page='contact'] .ao-view--m .ao-bl {
+  right: calc(-1 * var(--u));
+}
+[data-page='contact'] .ao-contact-details {
+  left: auto;
+  right: 0;
+}
+/* icon first, then the number / email, which keep reading left to right */
+[data-page='contact'] .ao-contact-details__links {
+  direction: rtl;
+}
+[data-page='contact'] .ao-contact-details__row span {
+  direction: ltr;
+}
+
+/* Offerings: title on the right, its text on the left; the small line sits on the title's side */
+.ofs__head {
+  direction: rtl;
+}
+.ofs__kicker {
+  direction: rtl;
+}

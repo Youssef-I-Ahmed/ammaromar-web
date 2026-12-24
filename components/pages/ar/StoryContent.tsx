@@ -68,7 +68,7 @@ export default function StoryContent() {
             <i
               className="ao-ap__s"
               style={{
-                left: 'calc(92 * var(--u))',
+                right: 'calc(92 * var(--u))',
                 top: 'calc(791 * var(--u))',
                 width: 'calc(1095.72 * var(--u))',
                 height: 'calc(495.68 * var(--u))',
@@ -78,7 +78,7 @@ export default function StoryContent() {
             <div
               className="ao-r"
               style={{
-                left: 'calc(92 * var(--u))',
+                right: 'calc(92 * var(--u))',
                 top: 'calc(817.94 * var(--u))',
                 width: 'calc(1095.53 * var(--u))',
                 height: 'calc(468.74 * var(--u))',
@@ -95,7 +95,7 @@ export default function StoryContent() {
               alt=""
               data-a="group-1000001769-f2b9a92925.svg"
               style={{
-                left: 'calc(756 * var(--u))',
+                right: 'calc(756 * var(--u))',
                 top: 'calc(816.56 * var(--u))',
                 width: 'calc(436 * var(--u))',
                 height: 'calc(471 * var(--u))',
@@ -106,7 +106,7 @@ export default function StoryContent() {
             <div
               className="ao-t"
               style={{
-                left: 'calc(136.48 * var(--u))',
+                right: 'calc(136.48 * var(--u))',
                 top: 'calc(875.91 * var(--u))',
                 width: 'calc(487.21 * var(--u))',
                 fontFamily: "'Inter',sans-serif",
@@ -141,7 +141,7 @@ export default function StoryContent() {
               alt=""
               data-a="ammar-1-859d379467.webp"
               style={{
-                left: 'calc(734 * var(--u))',
+                right: 'calc(734 * var(--u))',
                 top: 'calc(715 * var(--u))',
                 width: 'calc(478.8 * var(--u))',
                 height: 'calc(598 * var(--u))',
@@ -166,7 +166,7 @@ export default function StoryContent() {
             <i
               className="ao-ap__s"
               style={{
-                left: 'calc(92 * var(--u))',
+                right: 'calc(92 * var(--u))',
                 top: 'calc(1415 * var(--u))',
                 width: 'calc(1096 * var(--u))',
                 height: 'calc(495.77 * var(--u))',
@@ -176,7 +176,7 @@ export default function StoryContent() {
             <div
               className="ao-r"
               style={{
-                left: 'calc(92 * var(--u))',
+                right: 'calc(92 * var(--u))',
                 top: 'calc(1441.94 * var(--u))',
                 width: 'calc(1095.72 * var(--u))',
                 height: 'calc(468.82 * var(--u))',
@@ -193,7 +193,7 @@ export default function StoryContent() {
               decoding="async"
               data-a="group-1000001770-11f77810d3.svg"
               style={{
-                left: 'calc(91 * var(--u))',
+                right: 'calc(91 * var(--u))',
                 top: 'calc(1440.57 * var(--u))',
                 width: 'calc(513.27 * var(--u))',
                 height: 'calc(471.13 * var(--u))',
@@ -208,7 +208,7 @@ export default function StoryContent() {
               decoding="async"
               data-a="story-seated.webp"
               style={{
-                left: 'calc(92 * var(--u))',
+                right: 'calc(92 * var(--u))',
                 top: 'calc(1399.5 * var(--u))',
                 width: 'calc(510 * var(--u))',
                 height: 'calc(512 * var(--u))',
@@ -221,7 +221,7 @@ export default function StoryContent() {
             <div
               className="ao-t"
               style={{
-                left: 'calc(641.88 * var(--u))',
+                right: 'calc(641.88 * var(--u))',
                 top: 'calc(1447.35 * var(--u))',
                 width: 'calc(501.36 * var(--u))',
                 fontFamily: "'Inter',sans-serif",
@@ -266,7 +266,7 @@ export default function StoryContent() {
             <i
               className="ao-ap__s"
               style={{
-                left: 'calc(92 * var(--u))',
+                right: 'calc(92 * var(--u))',
                 top: 'calc(167.47 * var(--u))',
                 width: 'calc(1095.83 * var(--u))',
                 height: 'calc(495.82 * var(--u))',
@@ -276,7 +276,7 @@ export default function StoryContent() {
             <div
               className="ao-r"
               style={{
-                left: 'calc(92 * var(--u))',
+                right: 'calc(92 * var(--u))',
                 top: 'calc(194.41 * var(--u))',
                 width: 'calc(1095.83 * var(--u))',
                 height: 'calc(468.87 * var(--u))',
@@ -289,7 +289,7 @@ export default function StoryContent() {
               className="ao-t"
               data-tw="50,0,1"
               style={{
-                left: 'calc(638 * var(--u))',
+                right: 'calc(639.97 * var(--u))',
                 top: 'calc(263 * var(--u))',
                 width: 'calc(152 * var(--u))',
                 fontFamily: "'Inter',sans-serif",
@@ -298,7 +298,7 @@ export default function StoryContent() {
                 lineHeight: '1.45',
                 textTransform: 'uppercase',
                 color: '#252729',
-                textAlign: 'center',
+                textAlign: 'start',
                 whiteSpace: 'pre-wrap',
                 height: 'calc(81 * var(--u))',
                 display: 'flex',
@@ -317,7 +317,7 @@ export default function StoryContent() {
               alt=""
               data-a="group-1000001770-11f77810d3.svg"
               style={{
-                left: 'calc(91 * var(--u))',
+                right: 'calc(91 * var(--u))',
                 top: 'calc(193.04 * var(--u))',
                 width: 'calc(513.27 * var(--u))',
                 height: 'calc(471.13 * var(--u))',
@@ -327,7 +327,7 @@ export default function StoryContent() {
             <div
               className="ao-t"
               style={{
-                left: 'calc(639.97 * var(--u))',
+                right: 'calc(639.97 * var(--u))',
                 top: 'calc(303.93 * var(--u))',
                 width: 'calc(502.37 * var(--u))',
                 fontFamily: "'Inter',sans-serif",
@@ -359,7 +359,7 @@ export default function StoryContent() {
               alt=""
               data-a="hero-ammar.webp"
               style={{
-                left: 'calc(92 * var(--u))',
+                right: 'calc(92 * var(--u))',
                 top: 'calc(152 * var(--u))',
                 width: 'calc(510 * var(--u))',
                 height: 'calc(512 * var(--u))',
@@ -427,7 +427,7 @@ export default function StoryContent() {
             alt=""
             data-a="group-1000001795-ba0154b8bf.svg"
             style={{
-              left: 'calc(18 * var(--u))',
+              right: 'calc(18 * var(--u))',
               top: 'calc(110 * var(--u))',
               width: 'calc(339 * var(--u))',
               height: 'calc(1137 * var(--u))',
@@ -438,7 +438,7 @@ export default function StoryContent() {
             className="ao-t"
             data-tw="50,0,1"
             style={{
-              left: 'calc(51 * var(--u))',
+              right: 'calc(58 * var(--u))',
               top: 'calc(304 * var(--u))',
               width: 'calc(67 * var(--u))',
               fontFamily: "'Inter',sans-serif",
@@ -446,7 +446,7 @@ export default function StoryContent() {
               fontSize: 'calc(16.58 * var(--u))',
               lineHeight: '1.45',
               color: '#000000',
-              textAlign: 'center',
+              textAlign: 'start',
               whiteSpace: 'pre-wrap',
               height: 'calc(20 * var(--u))',
               display: 'flex',
@@ -460,7 +460,7 @@ export default function StoryContent() {
           <div
             className="ao-t"
             style={{
-              left: 'calc(58 * var(--u))',
+              right: 'calc(58 * var(--u))',
               top: 'calc(334 * var(--u))',
               width: 'calc(259 * var(--u))',
               fontFamily: "'Inter',sans-serif",
@@ -492,7 +492,7 @@ export default function StoryContent() {
             alt=""
             data-a="story-m-photo.webp"
             style={{
-              left: 'calc(18 * var(--u))',
+              right: 'calc(18 * var(--u))',
               top: 'calc(60 * var(--u))',
               width: 'calc(338 * var(--u))',
               height: 'calc(231 * var(--u))',

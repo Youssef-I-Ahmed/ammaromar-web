@@ -38,7 +38,7 @@ export default function AboutContent() {
             <i
               className="ao-ap__s"
               style={{
-                left: 'calc(91 * var(--u))',
+                right: 'calc(91 * var(--u))',
                 top: 'calc(147 * var(--u))',
                 width: 'calc(1099 * var(--u))',
                 height: 'calc(526 * var(--u))',
@@ -49,7 +49,7 @@ export default function AboutContent() {
               className="ao-t"
               data-tw="50,0,1"
               style={{
-                left: 'calc(635 * var(--u))',
+                right: 'calc(650 * var(--u))',
                 top: 'calc(220 * var(--u))',
                 width: 'calc(481 * var(--u))',
                 fontFamily: "'Inter',sans-serif",
@@ -57,7 +57,7 @@ export default function AboutContent() {
                 fontSize: 'calc(46.74 * var(--u))',
                 lineHeight: '1.45',
                 color: '#000000',
-                textAlign: 'center',
+                textAlign: 'start',
                 whiteSpace: 'pre-wrap',
                 height: 'calc(90 * var(--u))',
                 display: 'flex',
@@ -72,7 +72,7 @@ export default function AboutContent() {
               className="ao-t"
               data-fx="ink"
               style={{
-                left: 'calc(650 * var(--u))',
+                right: 'calc(650 * var(--u))',
                 top: 'calc(255 * var(--u))',
                 width: 'calc(513 * var(--u))',
                 fontFamily: "'Inter',sans-serif",
@@ -105,7 +105,7 @@ export default function AboutContent() {
               decoding="async"
               data-a="group-7-a53fd43592.webp"
               style={{
-                left: 'calc(92.65 * var(--u))',
+                right: 'calc(92.65 * var(--u))',
                 top: 'calc(153 * var(--u))',
                 width: 'calc(517.71 * var(--u))',
                 height: 'calc(502 * var(--u))',
@@ -149,7 +149,7 @@ export default function AboutContent() {
             <i
               className="ao-ap__s"
               style={{
-                left: 'calc(18 * var(--u))',
+                right: 'calc(18 * var(--u))',
                 top: 'calc(58 * var(--u))',
                 width: 'calc(339 * var(--u))',
                 height: 'calc(621 * var(--u))',
@@ -164,7 +164,7 @@ export default function AboutContent() {
               decoding="async"
               data-a="group-7-5bc75f409b.webp"
               style={{
-                left: 'calc(34 * var(--u))',
+                right: 'calc(34 * var(--u))',
                 top: 'calc(58 * var(--u))',
                 width: 'calc(300.08 * var(--u))',
                 height: 'calc(291 * var(--u))',
@@ -175,7 +175,7 @@ export default function AboutContent() {
               className="ao-t"
               data-tw="50,0,1"
               style={{
-                left: 'calc(46 * var(--u))',
+                right: 'calc(46 * var(--u))',
                 top: 'calc(354 * var(--u))',
                 width: 'calc(272 * var(--u))',
                 fontFamily: "'Inter',sans-serif",
@@ -198,7 +198,7 @@ export default function AboutContent() {
               className="ao-t"
               data-fx="ink"
               style={{
-                left: 'calc(35 * var(--u))',
+                right: 'calc(35 * var(--u))',
                 top: 'calc(410.14 * var(--u))',
                 width: 'calc(305 * var(--u))',
                 fontFamily: "'Inter',sans-serif",
