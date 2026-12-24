@@ -63,7 +63,13 @@ export default function SiteFooter({ lang, page }: { lang: Lang; page: PageKey }
         {lang === 'ar' ? <FooterAr /> : <FooterEn />}
         {f.extras && (
           <div className="mx-fbar">
-            <span>{lang === 'ar' ? `${t.rights} © ${year} ${t.name}` : `© ${year} ${t.name}. ${t.rights}`}</span>
+            {lang === 'ar' ? (
+              <span>
+                {t.rights} <span className="mx-fbar__own">{`© ${year} ${t.name}`}</span>
+              </span>
+            ) : (
+              <span>{`© ${year} ${t.name}. ${t.rights}`}</span>
+            )}
             <button type="button" className="mx-totop" data-mx-totop="">
               {t.top}
               <svg viewBox="0 0 24 24" aria-hidden="true">

@@ -205,6 +205,15 @@ html[dir='rtl'] .ao-hd--full .ao-hd__in {
   }
 }
 
+/* narrow phones: the button stays on one line, and the copyright breaks before the ©, never inside the name */
+html[dir='rtl'] .mx-foot--rtl-m .mx-totop {
+  flex: none;
+  white-space: nowrap;
+}
+.mx-fbar__own {
+  white-space: nowrap;
+}
+
 /* the name stays English on /ar, so its spacing stays too */
 html[dir='rtl'] .mx-foot--bold .ao-ft__brand {
   letter-spacing: -0.03em !important;
