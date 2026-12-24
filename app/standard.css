@@ -192,6 +192,14 @@ html[dir='rtl'] .ao-hd--full .ao-hd__in {
   }
 }
 
+/* ---------- Arabic footer: the same order as Connected Flow's, read from the right: brand, companies, Support;
+   copyright, Back to top. (The page body itself stays left-to-right on /ar, app/fixes.css.) ---------- */
+@media (min-width: 768px) {
+  html[dir='rtl'] .mx-foot--rtl :is(.ao-ft__in, .mx-fbar) {
+    direction: rtl;
+  }
+}
+
 /* ---------- Big wordmark: one letter size for every site, 117 and never past 8.09vw.
    The name stays English on /ar, so its spacing stays too ---------- */
 .mx-foot--word .mx-wordmark {
