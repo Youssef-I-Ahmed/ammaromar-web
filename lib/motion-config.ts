@@ -18,6 +18,7 @@ export const MOTION = {
    * Shared site standard (docs/SITE-STANDARDS.md in connectedgroup-web), in app/standard.css:
    * activeTab: 'soft' = soft tinted pill behind the current tab, 'line' = the old 1.5px line. 'soft' also sets hover to 1.1 (was 1.15).
    * fullMenu: phone menu fills the screen, the burger turns into an X, the language button is at its bottom. false = the old small card.
+   * smallMenu: the phone menu is a small card that drops out under the round button, with the language beside the button and the page still in view, as on Connected Flow and Connected Identity. false = the menu over the whole screen (fullMenu).
    * navFold: from 768px up, past the top the header folds into one round button in the corner and the pages pour out of it. false = headerAutoHide there too.
    * foldMark: what the menu button shows: 'lines' = a menu icon of three lines, the peak of the A, marching down for as long as it is open (as the waves run on Connected Flow); 'bars' = a menu icon of three stripes drawn from the logo, the peak of the A upside down; 'left' = its triangle A; 'logo' = the whole AO.
    * menuIcon: the phone's menu button shows the same moving icon as the desktop's (it plays every 8s) and turns into the X when open. false = three plain lines.
@@ -30,6 +31,7 @@ export const MOTION = {
   standard: {
     activeTab: 'soft' as 'soft' | 'line',
     fullMenu: true,
+    smallMenu: true,
     navFold: true,
     foldMark: 'lines' as 'lines' | 'bars' | 'left' | 'logo',
     menuIcon: true,

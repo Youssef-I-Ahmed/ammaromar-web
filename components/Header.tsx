@@ -13,11 +13,19 @@ export default function Header({ current, lang }: { current: PageKey; lang: Lang
   ));
   const switcher = (
     <a className="mx-lang" href={pathOf(current, other)} hrefLang={other} lang={other} aria-label={t.switchLabel}>
-      {t.switchTo}
+      {other === 'en' && MOTION.standard.smallMenu ? (
+        <>
+          <span className="mx-lang__short">{t.switchTo}</span>
+          <span className="mx-lang__whole">English</span>
+        </>
+      ) : (
+        t.switchTo
+      )}
     </a>
   );
   const std = MOTION.standard;
-  const cls = ['ao-hd', std.activeTab === 'soft' && 'ao-hd--soft', std.fullMenu && 'ao-hd--full']
+  const small = std.fullMenu && std.smallMenu;
+  const cls = ['ao-hd', std.activeTab === 'soft' && 'ao-hd--soft', std.fullMenu && 'ao-hd--full', small && 'ao-hd--mini']
     .filter(Boolean)
     .join(' ');
   return (
@@ -50,7 +58,7 @@ export default function Header({ current, lang }: { current: PageKey; lang: Lang
         <nav className="ao-menu" id={`ao-menu-${current}`} aria-label={t.mobile}>
           <button className="ao-menu__close" type="button" aria-label={t.close} data-open={t.open}></button>
           {links}
-          {std.fullMenu && (
+          {std.fullMenu && !small && (
             <a
               className="ao-menu__lang"
               href={pathOf(current, other)}
