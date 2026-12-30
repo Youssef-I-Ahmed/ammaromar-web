@@ -20,9 +20,23 @@
   text-underline-offset: 3px;
 }
 
-/* Form status message */
-.ao-form__msg[data-state='error'] {
-  color: #a3261b;
+/* A contact field that needs another look: a clay line and a short note under it (lib/fx/site.js) */
+.ao-input[aria-invalid='true'] {
+  border-bottom-color: #a9532f !important;
+}
+.ao-form__err {
+  position: absolute;
+  margin: 0;
+  padding-top: 3px;
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(11px, calc(11 * var(--u)), 15px);
+  line-height: 1.3;
+  color: #8c4021;
+  pointer-events: none;
+}
+html[dir='rtl'] .ao-form__err {
+  font-family: 'Alexandria', sans-serif;
+  text-align: right;
 }
 .ao-form button[type='submit']:disabled {
   opacity: 0.6;
@@ -1219,12 +1233,13 @@ html[dir='rtl'] .mx-foot--bold .ao-ft__tag {
   height: calc(4850 * var(--u)) !important;
 }
 
-/* ---------- Contact form toast (sent / failed) ---------- */
+/* ---------- Contact form toast (check the fields / sending / sent / failed) ---------- */
 .mx-toast {
   position: fixed;
   left: 50%;
   bottom: 28px;
   z-index: 9999;
+  box-sizing: border-box;
   width: min(440px, calc(100vw - 32px));
   display: flex;
   align-items: flex-start;
@@ -1584,6 +1599,12 @@ html .mx-split .mx-ps__fill {
     margin-top: clamp(3px, 1dvh, 10px);
     font-size: clamp(12px, min(2.2vw, 3.6dvh), 25px);
     line-height: 1.25;
+  }
+  .aod-on .aod__visit {
+    top: calc(var(--arc) + 9px);
+    padding: clamp(4px, 1.5dvh, 10px) 16px;
+    font-size: 13px;
+    line-height: 18px;
   }
   .aod-on .aod__hint {
     bottom: 2.5dvh;
