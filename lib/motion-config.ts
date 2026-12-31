@@ -93,6 +93,11 @@ export const MOTION = {
    * - false     : no transition.
    */
   pageTransition: 'split' as 'split' | 'stairs' | 'curtain' | false,
+  /**
+   * iPhones only: the company cards and the sections move exactly with the page instead of 0.6 to 0.8 seconds behind it,
+   * and the header is a plain tint instead of a blur of what runs under it. false = as on every other phone.
+   */
+  iphoneLight: true,
   /** Footer brand and links reveal. */
   footerReveal: true,
   /**
