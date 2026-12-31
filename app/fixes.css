@@ -1750,3 +1750,14 @@ html .mx-split .mx-ps__fill {
   width: calc(18.06 * var(--u));
   height: calc(18.06 * var(--u));
 }
+
+/* iPhones (switch: iphoneLight): nothing behind the header has to be blurred again on every frame of a scroll */
+@media (max-width: 767px) {
+  .ao-iphone :is(.ao-hd, .ao-hd__burger) {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  .ao-iphone .ao-hd__burger {
+    background: rgba(246, 243, 238, 0.86);
+  }
+}
