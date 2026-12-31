@@ -49,6 +49,7 @@ export default function SiteShell({
         navFold: MOTION.standard.navFold,
         foldMark: MOTION.standard.foldMark,
         loop: MOTION.standard.mobileLoop,
+        rail: MOTION.standard.menuRail,
         typewriter: !MOTION.textReveal,
       }),
       mountScroll(root, {

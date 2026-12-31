@@ -677,3 +677,11 @@ html[dir='rtl'] .mx-foot--word .mx-wordmark {
 }
 @media (prefers-reduced-motion: reduce) { .ao-hd--mini.ao-hd--full .ao-menu, .ao-hd--mini.ao-hd--full .ao-menu a, .ao-hd--mini.ao-hd--full .mx-lang { transition: none !important; } }
 @media (min-width: 768px) { .mx-lang__whole { display: none; } }
+
+/* ===== Phones: the drawing beside the links of the small menu (switch: menuRail; lib/fx/menu-rail.js). The words move over to give it room. ===== */
+@media (max-width: 767px) {
+  .ao-hd--mini.ao-hd--full .ao-menu[data-rail] { min-width: 208px; padding-inline-start: 50px; }
+  .ao-hd--mini.ao-hd--full .ao-menu[data-rail] a { padding-inline: 16px; }
+  .menu-rail { position: absolute; top: 0; inset-inline-start: 0; max-width: none; pointer-events: none; }
+  [dir="rtl"] .menu-rail { transform: scaleX(-1); }
+}

@@ -24,6 +24,7 @@ export const MOTION = {
    * navFold: from 768px up, past the top the header folds into one round button in the corner and the pages pour out of it. false = headerAutoHide there too.
    * foldMark: what the menu button shows: 'lines' = a menu icon of three lines, the peak of the A, marching down for as long as it is open (as the waves run on Connected Flow); 'bars' = a menu icon of three stripes drawn from the logo, the peak of the A upside down; 'left' = its triangle A; 'logo' = the whole AO.
    * menuIcon: the phone's menu button shows the same moving icon as the desktop's (it plays every mobileLoop seconds) and turns into the X when open. false = three plain lines.
+   * menuRail: a moving drawing beside the links of the small phone menu: the triangle of the A for each page, filled one by one by a gold light every mobileLoop seconds (lib/fx/menu-rail.js). false = links only.
    * footerSizes: top row of the desktop footer in the shared sizes (name 49px, columns 268 / 55).
    * footerRtl: Arabic footer from 768px up mirrored like Connected Flow's: brand far right, companies, Support far left; copyright right, Back to top left. false = the English order.
    * footerRtlPhone: the same order on phones.
@@ -39,6 +40,7 @@ export const MOTION = {
     navFold: true,
     foldMark: 'lines' as 'lines' | 'bars' | 'left' | 'logo',
     menuIcon: true,
+    menuRail: true,
     footerSizes: true,
     footerRtl: true,
     footerRtlPhone: true,
