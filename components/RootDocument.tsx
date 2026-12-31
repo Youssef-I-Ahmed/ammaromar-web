@@ -4,6 +4,11 @@ import Preloader from './Preloader';
 import { MOTION } from '@/lib/motion-config';
 import { SITE, type Lang } from '@/lib/site';
 
+/** Runs before the first paint: the browser must not put a refreshed page back where it was. */
+const refreshToTop = `history.scrollRestoration='manual';
+var n=performance.getEntriesByType('navigation')[0];
+if(n&&n.type==='reload'&&location.hash)history.replaceState(history.state,'',location.pathname+location.search);`;
+
 const personLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
@@ -20,6 +25,7 @@ export default function RootDocument({ lang, children }: { lang: Lang; children:
   return (
     <html lang={lang} dir={lang === 'ar' ? 'rtl' : 'ltr'} suppressHydrationWarning>
       <head>
+        {MOTION.refreshToTop && <script dangerouslySetInnerHTML={{ __html: refreshToTop }} />}
         <link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         {lang === 'ar' ? (
           <link

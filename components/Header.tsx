@@ -25,7 +25,7 @@ export default function Header({ current, lang }: { current: PageKey; lang: Lang
   );
   const std = MOTION.standard;
   const small = std.fullMenu && std.smallMenu;
-  const cls = ['ao-hd', std.activeTab === 'soft' && 'ao-hd--soft', std.fullMenu && 'ao-hd--full', small && 'ao-hd--mini']
+  const cls = ['ao-hd', std.activeTab === 'soft' && 'ao-hd--soft', std.fullMenu && 'ao-hd--full', small && 'ao-hd--mini', std.menuStays && 'ao-hd--stay']
     .filter(Boolean)
     .join(' ');
   return (

@@ -48,12 +48,14 @@ export default function SiteShell({
       mountSite(root, {
         navFold: MOTION.standard.navFold,
         foldMark: MOTION.standard.foldMark,
+        loop: MOTION.standard.mobileLoop,
         typewriter: !MOTION.textReveal,
       }),
       mountScroll(root, {
         ink: MOTION.inkReveal,
         hsAlign: MOTION.sectionTransitions ? 'top' : 'center',
         deck: MOTION.companiesLayout === 'deck',
+        menuStays: MOTION.standard.menuStays,
       }),
     ];
     if (root.classList.contains('aoc-page')) cleanups.push(mountDial(root));
@@ -96,7 +98,7 @@ export default function SiteShell({
   }, []);
 
   return (
-    <div ref={ref} className={className} data-page={page} style={{ '--page-bg': bg } as CSSProperties}>
+    <div ref={ref} className={className} data-page={page} style={{ '--page-bg': bg, '--mx-loop': `${MOTION.standard.mobileLoop}s` } as CSSProperties}>
       {children}
     </div>
   );

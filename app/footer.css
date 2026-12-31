@@ -50,9 +50,11 @@
   pointer-events: none;
   user-select: none;
 }
-.ao-ft__co:is(:hover, :focus-visible) .ao-ft__co-name {
-  font-weight: 800;
-  color: var(--c);
+@media (hover: hover) {
+  .ao-ft__co:is(:hover, :focus-visible) .ao-ft__co-name {
+    font-weight: 800;
+    color: var(--c);
+  }
 }
 
 /* ---------- 3. Big AMMAR OMAR: plain letters; the geometric pattern shows only under the mouse ---------- */

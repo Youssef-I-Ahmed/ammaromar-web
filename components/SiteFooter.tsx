@@ -43,7 +43,7 @@ export default function SiteFooter({ lang, page }: { lang: Lang; page: PageKey }
     MOTION.standard.footerRtl && 'mx-foot--rtl',
     MOTION.standard.footerRtlPhone && 'mx-foot--rtl-m',
     MOTION.standard.footerWord && 'mx-foot--word',
-    MOTION.standard.hoverLoop8 && 'mx-foot--loop8',
+    MOTION.standard.mobileLoop && 'mx-foot--loop',
   ]
     .filter(Boolean)
     .join(' ');
