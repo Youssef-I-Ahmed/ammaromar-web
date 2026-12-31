@@ -1,7 +1,6 @@
-/* Companies list in the footer: on hover each name turns bold in its company colour.
+/* Companies list in the footer: on hover each name turns bold in its company colour. Each name opens that company's own site.
    `line` (one-line description) is kept as data but not shown. */
-import Link from 'next/link';
-import type { Lang } from '@/lib/site';
+import { COMPANY_SITES } from '@/lib/site';
 
 export const FOOTER_COMPANIES = [
   { id: 'group', name: 'Connected Group', line: 'Holding Company' },
@@ -15,16 +14,22 @@ export const FOOTER_COMPANIES = [
   { id: 'flow', name: 'Connected Flow', line: 'Business Automation & Integration' },
 ] as const;
 
-export default function FooterCompanies({ lang }: { lang: Lang }) {
-  const base = lang === 'ar' ? '/ar/companies' : '/companies';
+export default function FooterCompanies() {
   return (
     <>
       {FOOTER_COMPANIES.map((c) => (
-        <Link key={c.id} className="ao-ft__co" data-co={c.id} href={`${base}#${c.id}`} prefetch={false}>
+        <a
+          key={c.id}
+          className="ao-ft__co"
+          data-co={c.id}
+          href={COMPANY_SITES[c.id]}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           <span className="ao-ft__co-name" data-text={c.name}>
             {c.name}
           </span>
-        </Link>
+        </a>
       ))}
     </>
   );

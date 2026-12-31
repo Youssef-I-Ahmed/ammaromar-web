@@ -26,7 +26,7 @@ export const MOTION = {
    * footerRtl: Arabic footer from 768px up mirrored like Connected Flow's: brand far right, companies, Support far left; copyright right, Back to top left. false = the English order.
    * footerRtlPhone: the same order on phones.
    * footerWord: the big AMMAR OMAR has the same letter size as Connected Group's (117 desktop, 30.3 phone, name 12.4 on phones). false = as wide as it (158 / 41 / 17).
-   * hoverLoop8: touch screens play the wordmark light and the company colours every 8s. false = the light only, every 5s.
+   * hoverLoop8: touch screens play the wordmark light every 8s. false = every 5s.
    */
   standard: {
     activeTab: 'soft' as 'soft' | 'line',

@@ -937,6 +937,7 @@
 }
 .aod__svg,
 .aod__items,
+.aod__visit,
 .aod__hint {
   display: none;
 }
@@ -1079,6 +1080,52 @@
   height: 100%;
   object-fit: contain;
   pointer-events: none;
+}
+.aod-on .aod__visit {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  position: absolute;
+  left: 50%;
+  top: calc(var(--arc) + clamp(12px, 3.2vh, 34px));
+  z-index: 3;
+  transform: translateX(-50%);
+  padding: 12px 22px;
+  border-radius: 12px;
+  background: #252729;
+  color: #fff;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  white-space: nowrap;
+  transition: background 0.3s;
+}
+.aod__visit svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@media (hover: hover) {
+  .aod-on .aod__visit:hover {
+    background: var(--c, #252729);
+  }
+}
+.aod__link {
+  display: block;
+  width: fit-content;
+  margin-top: 10px;
+  padding: 6px 0;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+/* the dial is on: its own button is the link, so the hidden list keeps no focus stops */
+.aod-on .aod__link {
+  display: none;
 }
 .aod-on .aod__hint {
   display: block;

@@ -74,7 +74,7 @@ export default function FooterContent() {
         <nav className="ao-ft__nav" aria-label="تذييل الصفحة">
           <div className="ao-ft__col">
             <h4>الشركات</h4>
-            <FooterCompanies lang="ar" />
+            <FooterCompanies />
           </div>
           <div className="ao-ft__col">
             <h4>الدعم</h4>

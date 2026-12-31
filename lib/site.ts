@@ -20,6 +20,19 @@ export const SITE = {
   },
 } as const;
 
+/** Every Connected company's own site: the footer and the Companies page link here. */
+export const COMPANY_SITES = {
+  group: 'https://www.connected.group',
+  capital: 'https://www.connected-capital.co',
+  ventures: 'https://www.connected-ventures.co',
+  systems: 'https://www.connected-systems.co',
+  identity: 'https://www.connected-identity.co',
+  potential: 'https://www.connected-potential.co',
+  conversions: 'https://www.connectedconversions.co',
+  knowledge: 'https://www.connectedknowledge.co',
+  flow: 'https://www.connectedflow.co',
+} as const;
+
 export type PageKey = 'home' | 'about' | 'story' | 'companies' | 'offerings' | 'contact';
 export const PAGE_KEYS: PageKey[] = ['home', 'about', 'story', 'companies', 'offerings', 'contact'];
 

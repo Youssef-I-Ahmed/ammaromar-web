@@ -240,7 +240,7 @@ html[dir='rtl'] .mx-foot--word .mx-wordmark {
   }
 }
 
-/* ---------- Touch screens: what hover plays on desktop plays by itself every 8 seconds ---------- */
+/* ---------- Touch screens: the wordmark light plays by itself every 8 seconds; the company names stay still ---------- */
 @keyframes mx-wm-sweep-8 {
   0% {
     --wx: -25%;
@@ -261,49 +261,9 @@ html[dir='rtl'] .mx-foot--word .mx-wordmark {
     opacity: 0;
   }
 }
-@keyframes mx-co-pass {
-  0%,
-  9%,
-  100% {
-    color: inherit;
-    font-weight: inherit;
-  }
-  2%,
-  7% {
-    color: var(--c);
-    font-weight: 800;
-  }
-}
 @media (hover: none) and (prefers-reduced-motion: no-preference) {
   .mx-foot--loop8 .mx-wordmark::after {
     animation: mx-wm-sweep-8 8s ease-in-out 1s infinite;
-  }
-  .mx-foot--loop8 .ao-ft__co-name {
-    animation: mx-co-pass 8s ease calc(4.2s + var(--i, 0) * 0.45s) infinite;
-  }
-  .ao-ft__co:nth-of-type(2) {
-    --i: 1;
-  }
-  .ao-ft__co:nth-of-type(3) {
-    --i: 2;
-  }
-  .ao-ft__co:nth-of-type(4) {
-    --i: 3;
-  }
-  .ao-ft__co:nth-of-type(5) {
-    --i: 4;
-  }
-  .ao-ft__co:nth-of-type(6) {
-    --i: 5;
-  }
-  .ao-ft__co:nth-of-type(7) {
-    --i: 6;
-  }
-  .ao-ft__co:nth-of-type(8) {
-    --i: 7;
-  }
-  .ao-ft__co:nth-of-type(9) {
-    --i: 8;
   }
 }
 
